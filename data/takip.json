@@ -2622,7 +2622,7 @@
    "neden": "Ulusoy hesabında engel kararı 21 Eylül, platform uygulaması 26 Eylül; karar ile uygulama arasındaki gecikme ve platformun rolü ayrı bir veri hattı oluşturuyor.",
    "acildi": "2026-09-27",
    "durum": "açık",
-   "son_hareket": "2026-11-23",
+   "son_hareket": "2026-11-29",
    "kayitlar": [
     "cbac04a267",
     "0148433813"
@@ -2779,6 +2779,14 @@
      "kayitlar": [
       "c7f5fa45c3",
       "3f18d277f7"
+     ]
+    },
+    {
+     "gun": "2026-11-29",
+     "not": "İFÖD, Ağustos 2026'da engellenen Haluk Levent'in 3,4 milyon takipçili ve Eylül 2026'da engellenen Mika Can Raun'un 1,7 milyon takipçili Instagram hesaplarının Instagram tarafından Türkiye'den görünmez kılındığını duyurdu. Engelleme kararı ile platformun görünmez kılma işlemi arasındaki gecikme bu iki dosyada aylarla ölçülüyor; pratiğin X dışında Instagram'da da sürdüğü tespit ediliyor.",
+     "kayitlar": [
+      "a70d3182b9",
+      "5bd5385f92"
      ]
     }
    ]
@@ -4263,7 +4271,7 @@
    "alan": "İade, adli yardım ve iltica",
    "neden": "İçişleri Bakanı'nın Yunan makamlarıyla görüşmesinde iade talebini gündeme getirdiği, Yunan yetkililerin ise 'örgütlü ağ' tanımını reddettiği bildiriliyor; aynı pencerede sekiz askerin iltica mücadelesine ilişkin belgesel kayda girdi. İade baskısının kurumsal kanalı ve iltica korumasının seyri izlenmeli.",
    "acildi": "2026-10-13",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-14",
    "kayitlar": [
     "828680be0d",
@@ -4278,7 +4286,9 @@
       "8473f412df"
      ]
     }
-   ]
+   ],
+   "kapandi": "2026-11-29",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t102",
@@ -4387,12 +4397,14 @@
    "alan": "AİHM başvuruları ve kararların icrası",
    "neden": "Karar, kötüye kullanma ölçütünü ilk kez geçici tedbir aşamasındaki beyanlara genişletiyor; merkezin sınır dışı ve iade dosyalarında Rule 39 talepleriyle çalışırken doğrudan etkili bir usul içtihadı.",
    "acildi": "2026-10-14",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-14",
    "kayitlar": [
     "b7a358bdb5"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kapandi": "2026-11-29",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t106",
@@ -4464,12 +4476,14 @@
    "alan": "İfade ve basın özgürlüğü",
    "neden": "Karar, avukatlar hakkındaki soruşturmalarda bakanlık izni usulünün ihlal sonucu doğurduğunu söylüyor; benzer isnatlarda iç hukuk yolu tartışmaları için izlenmeli.",
    "acildi": "2026-10-14",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-14",
    "kayitlar": [
     "7f169faa04"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kapandi": "2026-11-29",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t108",
@@ -4477,12 +4491,14 @@
    "alan": "İade, adli yardım ve iltica",
    "neden": "AB üyesi bir devletin tanınmayan bir yönetimle geri gönderme görüşmesi yürütmesi, non-refoulement tartışmasında emsal oluşturabilir; kayıtta yalnızca başlık ve kısa özet düzeyinde bilgi var.",
    "acildi": "2026-10-14",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-14",
    "kayitlar": [
     "a197200025"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kapandi": "2026-11-29",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t109",
@@ -5643,7 +5659,7 @@
    "neden": "Rapor, cezaevi sağlık erişimi dosyasına çocuklu anneler boyutunu ekliyor; merkezin CPT ve md. 3 argümanlarında kullanılabilecek yeni bir veri kümesi. Raporu yayımlayan kuruluşun adı kayıtta kesik, tam metnin görülmesi gerekiyor.",
    "acildi": "2026-10-29",
    "durum": "açık",
-   "son_hareket": "2026-11-24",
+   "son_hareket": "2026-11-29",
    "kayitlar": [
     "8a1da943ed"
    ],
@@ -5660,6 +5676,13 @@
      "not": "Bursa Yenişehir Kadın Cezaevi'nde 2020'de çıplak arama yapıldığı ve emzirdiği kızının kısmen soyulduğu beyanı ilk kez kamuya açıklandı (Leyla Kaya). Beyan tek kaynaklı ve altı yıl sonra aktarılıyor.",
      "kayitlar": [
       "ddeef82278"
+     ]
+    },
+    {
+     "gun": "2026-11-29",
+     "not": "Solidarity with OTHERS, cezaevindeki kadınlara ilişkin serisinde 'Pregnant Women in Prisons – Esma Bozgeyik' başlıklı yeni bir dosya yayımladı. Kayıtta yalnızca başlık düzeyinde bilgi var; dosyanın içeriği, tutulma yeri ve sağlık erişimi ayrıntıları görünmüyor.",
+     "kayitlar": [
+      "b2c3287480"
      ]
     }
    ]
@@ -5853,7 +5876,7 @@
    "neden": "Kayıtta yalnızca başlık var; harç tutarlarındaki bir değişiklik iç hukuk yollarına erişim ve AİHM önündeki iç hukuk yolu tüketme tartışmalarını etkileyebileceği için içeriğin belirlenmesi gerekiyor.",
    "acildi": "2026-11-01",
    "durum": "açık",
-   "son_hareket": "2026-11-27",
+   "son_hareket": "2026-11-29",
    "kayitlar": [
     "673dd445f6",
     "9a1503b893"
@@ -5985,6 +6008,13 @@
     {
      "gun": "2026-11-27",
      "not": "Resmî Gazete akışında 'Yargı Harçları' başlıklı kayıt yeniden görüldü; içerik yine başlık düzeyinde, düzenlemenin kapsamı kayıttan belirlenemiyor.",
+     "kayitlar": [
+      "673dd445f6"
+     ]
+    },
+    {
+     "gun": "2026-11-29",
+     "not": "29 Kasım 2026 tarihli Resmî Gazete'de yine başlık düzeyinde bir 'Yargı Harçları' kaydı var; içerik kayıtta belirtilmemiş. Madde, içeriği belirlenemeyen yinelenen kayıt olarak açık kalıyor.",
      "kayitlar": [
       "673dd445f6"
      ]
@@ -7439,7 +7469,7 @@
    "neden": "Kayıt yalnızca başlık düzeyinde; son haftalarda yayımlanan 7595, 7596 ve 7597 sayılı kanunlar merkezin dosyalarıyla kesiştiği için bu metnin de içeriğinin belirlenmesi gerekiyor.",
    "acildi": "2026-11-19",
    "durum": "açık",
-   "son_hareket": "2026-11-26",
+   "son_hareket": "2026-11-29",
    "kayitlar": [
     "116facc78c"
    ],
@@ -7468,6 +7498,13 @@
     {
      "gun": "2026-11-26",
      "not": "25 Kasım tarihli Resmî Gazete kaydında '7531 sayılı Kanun' başlığı yeniden geçiyor; içerik yine belirlenemedi, kayıt başlık düzeyinde.",
+     "kayitlar": [
+      "116facc78c"
+     ]
+    },
+    {
+     "gun": "2026-11-29",
+     "not": "28 Kasım 2026 tarihli bir Resmî Gazete kaydı yeniden '7531 sayılı Kanun' başlığıyla geldi; metin ya da kapsam kayıtta yok.",
      "kayitlar": [
       "116facc78c"
      ]
@@ -7977,8 +8014,21 @@
     "7cb2c2bbe4"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t265",
+   "baslik": "Tahir Elçi'nin 28 Kasım 2015'te öldürülmesine ilişkin dosyanın 11. yılında etkili soruşturma durumu",
+   "alan": "AİHM başvuruları ve kararların icrası / etkili soruşturma",
+   "neden": "İHOP'un 28 Kasım 2026 tarihli açıklaması dosyayı yıl dönümünde yeniden gündeme getirdi; kayıtta yalnızca anma düzeyinde bilgi var, yargısal seyir belirsiz. Avukat güvenliği ve etkili soruşturma yükümlülüğü merkezin izlediği başlıklarla doğrudan bağlantılı.",
+   "acildi": "2026-11-29",
+   "durum": "açık",
+   "son_hareket": "2026-11-29",
+   "kayitlar": [
+    "93962fc254"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-11-28T09:49+00:00",
- "acik": 209
+ "guncelleme": "2026-11-29T09:50+00:00",
+ "acik": 206
 }

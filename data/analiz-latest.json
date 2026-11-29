@@ -1,36 +1,43 @@
 {
  "sureklilik": [
   {
-   "id": "t186",
+   "id": "t47",
    "durum": "hareket var",
-   "not": "İsviçre'de 18 kuruluştan oluşan bir koalisyon, Türkiye'ye sınır dışı etmelerin durdurulmasını istedi; gerekçe olarak İsviçre makamlarının siyasi zulüm riskini eksik değerlendirmesi ve geri gönderilenlerin dönüşten kısa süre sonra tutuklandığı vakalar gösteriliyor [c433ae9abe]. 6 Kasım'daki Mehmet Kılıç ailesi kaydından bu yana bu dosyadaki ilk hareket.",
+   "not": "İFÖD, Ağustos 2026'da engellenen Haluk Levent'in 3,4 milyon takipçili ve Eylül 2026'da engellenen Mika Can Raun'un 1,7 milyon takipçili Instagram hesaplarının Instagram tarafından Türkiye'den görünmez kılındığını duyurdu. Engelleme kararı ile platformun görünmez kılma işlemi arasındaki gecikme bu iki dosyada aylarla ölçülüyor; pratiğin X dışında Instagram'da da sürdüğü tespit ediliyor.",
    "kayitlar": [
-    "c433ae9abe"
+    "a70d3182b9",
+    "5bd5385f92"
    ]
   },
   {
-   "id": "t174",
+   "id": "t169",
    "durum": "hareket var",
-   "not": "Alman hükümetinin din özgürlüğü raporuna ilişkin aktarım, Adalet Bakanı Gürlek'in Temmuz 2026 rakamlarını yineliyor: 720.338 kişi hakkında işlem, 127.000'den fazla mahkûmiyet, 83.404 kişi hakkında derdest soruşturma/dava, 10.485 kişi cezaevinde [1718ea8110]. Rakamlar önceki brifinglerdeki düzeyle aynı; yeni bir resmî güncelleme yok.",
+   "not": "29 Kasım 2026 tarihli Resmî Gazete'de yine başlık düzeyinde bir 'Yargı Harçları' kaydı var; içerik kayıtta belirtilmemiş. Madde, içeriği belirlenemeyen yinelenen kayıt olarak açık kalıyor.",
    "kayitlar": [
-    "1718ea8110"
+    "673dd445f6"
    ]
   },
   {
-   "id": "t72",
+   "id": "t233",
    "durum": "hareket var",
-   "not": "İçişleri Bakanlığı 29 ilde DEAŞ isnadıyla yürütülen operasyonlarda 84 şüphelinin yakalandığını duyurdu [500e4340f7]. Ekim'deki 16 il/51 şüpheli bilançosuna göre hem il hem şüpheli sayısı artmış görünüyor; kayıt başlık düzeyinde, gözaltıların sevk sonucu bilinmiyor.",
+   "not": "28 Kasım 2026 tarihli bir Resmî Gazete kaydı yeniden '7531 sayılı Kanun' başlığıyla geldi; metin ya da kapsam kayıtta yok.",
    "kayitlar": [
-    "500e4340f7"
+    "116facc78c"
    ]
   },
   {
-   "id": "t260",
+   "id": "t159",
    "durum": "hareket var",
-   "not": "Resmî Gazete akışında AYM'nin 16/7/2026 tarihli kararına ilişkin kayıt yeniden görünüyor; içerik hâlâ başlık düzeyinde, esas ve karar numarası ile iptal/ret sonucu belirlenemiyor [7827e24f63].",
+   "not": "Solidarity with OTHERS, cezaevindeki kadınlara ilişkin serisinde 'Pregnant Women in Prisons – Esma Bozgeyik' başlıklı yeni bir dosya yayımladı. Kayıtta yalnızca başlık düzeyinde bilgi var; dosyanın içeriği, tutulma yeri ve sağlık erişimi ayrıntıları görünmüyor.",
    "kayitlar": [
-    "7827e24f63"
+    "b2c3287480"
    ]
+  },
+  {
+   "id": "t243",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t227",
@@ -45,31 +52,67 @@
    "kayitlar": []
   },
   {
-   "id": "t252",
+   "id": "t226",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t134",
+   "id": "t262",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t230",
+   "id": "t261",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t31",
+   "id": "t186",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t185",
+   "id": "t109",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t33",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t74",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t232",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t257",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t258",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t264",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
@@ -81,37 +124,7 @@
    "kayitlar": []
   },
   {
-   "id": "t4",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t169",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t233",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t208",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t253",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t242",
+   "id": "t174",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
@@ -119,107 +132,83 @@
  ],
  "yeni_takip": [
   {
-   "baslik": "Alman hükümetinin 2023-2025 dönemini kapsayan din özgürlüğü raporunda Gülen hareketi mensuplarına ilişkin kaçırma, kötü muamele ve işkence bulguları",
-   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
-   "neden": "Rapor 18 Kasım'da Alman kabinesince onaylanmış bir hükümet belgesi; iltica ve iade dosyalarında menşe ülke bilgisi olarak kullanılabilecek nitelikte. Raporun tam metninin ve Türkiye bölümünün dökümünün izlenmesi gerekir.",
+   "baslik": "Tahir Elçi'nin 28 Kasım 2015'te öldürülmesine ilişkin dosyanın 11. yılında etkili soruşturma durumu",
+   "alan": "AİHM başvuruları ve kararların icrası / etkili soruşturma",
+   "neden": "İHOP'un 28 Kasım 2026 tarihli açıklaması dosyayı yıl dönümünde yeniden gündeme getirdi; kayıtta yalnızca anma düzeyinde bilgi var, yargısal seyir belirsiz. Avukat güvenliği ve etkili soruşturma yükümlülüğü merkezin izlediği başlıklarla doğrudan bağlantılı.",
    "kayitlar": [
-    "1718ea8110"
-   ]
-  },
-  {
-   "baslik": "Avukat İlker Atamer'in yargıya yönelik eleştirileri nedeniyle 20 Kasım 2026'da İstanbul 4. Sulh Ceza Hâkimliği kararıyla tutuklanması",
-   "alan": "İfade ve basın özgürlüğü / avukat hakları",
-   "neden": "İzmir'deki avukat tutuklamaları ve ÇHD-3 dosyasıyla aynı dönemde, mesleki beyan nedeniyle tutuklama örüntüsünü genişletiyor. İtiraz süreci ve isnadın hukuki dayanağı izlenmeli.",
-   "kayitlar": [
-    "b8ad261e37"
-   ]
-  },
-  {
-   "baslik": "M.V. ve diğerleri v. Belçika: karşılama krizinde md. 3 ihlali ve Camara'dan farklı kabul edilebilirlik yaklaşımı",
-   "alan": "Belçika ve AB mevzuatı / İade, adli yardım ve iltica",
-   "neden": "Karar, iç mahkeme kararlarının uygulanmamasını md. 6/1 ve md. 34 sorunu olarak sürdürürken yalnız erkek sığınmacıların uzun süreli yoksunluğunu md. 3 kapsamına alıyor; Belçika'daki dosyalar için doğrudan ilgili. Kararın tam metni ve Camara içtihadıyla ilişkisi netleşmeli.",
-   "kayitlar": [
-    "e5009cb017"
-   ]
-  },
-  {
-   "baslik": "28 Kasım 2026 tarihli Resmî Gazete (sayı 33444) ve 7598 sayılı Türk Kızılay Kanunu'nun kapsamı",
-   "alan": "Mevzuat izleme (çok alanlı)",
-   "neden": "Yeni bir kanun ile 22 madde yayımlandı; içerikler henüz başlık düzeyinde. Dernek/vakıf statüsü ve kamu denetimi bakımından etkisi belirlenmeli.",
-   "kayitlar": [
-    "7cb2c2bbe4"
+    "93962fc254"
    ]
   }
  ],
  "birincil_notlar": [
   {
    "itemid": "001-253649",
-   "baslik": "Açlık grevindeki iki ihraç memurun tutukluluk koşulları ve tutuklamanın hukukiliği",
+   "baslik": "Açlık grevindeki iki ihraç kamu görevlisinin tutukluluk koşulları ve tutuklamanın hukuka uygunluğu",
    "maddeler": [
     "2",
     "2-1",
     "3",
     "5-1",
     "5-3",
+    "15",
     "35",
-    "35-2-b",
-    "35-3-a",
-    "41",
-    "15"
+    "41"
    ],
-   "ne_dedi": "Mahkeme, hükümetin md. 35/2(b) ilk itirazını reddetti ve başvuruların kalan kısmını md. 35/3(a) uyarınca açıkça dayanaktan yoksun buldu. Tıbbi bakım yönünden md. 2 ihlali bulunmadı; buna karşılık ikinci başvurucunun 24 Mayıs–26 Eylül 2017 arasında Sincan Cezaevi ve cezaevi hastanesindeki, 26 Eylül–1 Aralık 2017 arasında Numune Hastanesi yoğun bakım ve mahkûm koğuşundaki maddi tutulma koşulları bakımından md. 3 ihlali saptandı. Her iki başvurucu için md. 5/1 ve 5/3 ihlali kuruldu. Tazminat: birinci başvurucuya 12.500 avro, ikinci başvurucuya 16.300 avro manevi tazminat, kesinleşmeden itibaren üç ay içinde ödenecek.",
-   "merkez_icin": "Karar, OHAL sonrası ihraçlara karşı açlık grevi bağlamında hem tutukluluğun hukukiliği (md. 5) hem de hastane/yoğun bakım koşulları (md. 3) için ayrı bir ölçüt veriyor; mahpus sağlığı dosyalarında ve md. 5 grubu icra takibinde kullanılabilir. Üç aylık ödeme süresi 24 Kasım kararının kesinleşmesine bağlı.",
-   "haberle_fark": "Karar metninde md. 3 ihlali yalnızca ikinci başvurucu yönünden ve iki ayrı tutulma dönemi için kuruluyor; ihlalin her iki başvurucuyu kapsadığı biçimindeki genel aktarımlar metinle örtüşmez."
+   "ne_dedi": "Mahkeme md. 2 bakımından ihlal bulmadı; her iki başvurucuya tutukluluk sırasında yeterli tıbbi yardım ve bakım sağlandığını, birinci başvurucunun özel sağlık ihtiyaçlarının makul ölçüde karşılandığını saptadı. İkinci başvurucu yönünden Numune Hastanesi yoğun bakım ünitesi ve hastane cezaevi koğuşunda 26 Eylül–1 Aralık 2017 arasındaki maddi koşullar için md. 3 ihlali kurdu; aynı dönem için md. 2'nin ayrıca incelenmesine gerek görmedi. Her iki başvurucu bakımından md. 5/1 ve 5/3 ihlali saptandı. Manevi tazminat olarak birinci başvurucuya 12.500 avro, ikinci başvurucuya 16.300 avro, kararın md. 44/2 uyarınca kesinleşmesinden itibaren üç ay içinde ödenmek üzere hükmedildi.",
+   "merkez_icin": "Karar, 15 Temmuz 2016 sonrası ihraçları protesto bağlamındaki tutukluluklarda hem md. 5 hem de hastane/yoğun bakım koşulları üzerinden md. 3 değerlendirmesini birlikte yapıyor; mahpus sağlığı dosyalarında koşulların kümülatif değerlendirilmesi ölçütü bakımından dayanak oluşturur. Ödeme süresi üç ay olduğundan icra takibi kesinleşme tarihine bağlı.",
+   "haberle_fark": "Elimizdeki metinde md. 3 ihlali açıkça Numune Hastanesi dönemine (26 Eylül–1 Aralık 2017) ilişkin kuruluyor; başlık bölümü Sincan Cezaevi ve cezaevi hastanesi koşullarının md. 2 veya 3 ile bağdaşmadığına dair delil bulunmadığını söylüyor. Önceki brifinglerde 'md. 3 ihlali iki ayrı tutulma dönemi için kuruldu' biçiminde aktarım yapılmıştı; metin alıntısı bu noktada kesik olduğundan iki dönem okuması doğrulanmıyor."
   },
   {
    "itemid": "001-253529",
-   "baslik": "İlk tutukluluğun makul şüpheye dayanmaması (Bulut)",
+   "baslik": "Tutuklamada makul şüphe yokluğu nedeniyle md. 5/1 ihlali (Harun Bulut)",
    "maddeler": [
-    "5",
     "5-1",
-    "5-1-c"
+    "5-1-c",
+    "41"
    ],
-   "ne_dedi": "Komite, başvurucunun ilk tutukluluğu sırasında suç işlediğine dair makul şüphe bulunmaması nedeniyle md. 5/1 ihlali saptadı ve kalan md. 5 şikâyetlerini Turan ve diğerleri (§98) gerekçesiyle incelemedi. Başvurucunun 144.000 avro manevi, 44.465 avro maddi tazminat ve 2.000 avro masraf talebi karşısında maddi tazminat talepleri reddedildi; manevi tazminat ile masrafları kapsayan 5.000 avro toplu tutara hükmedildi, üç ay içinde ödenecek.",
-   "merkez_icin": "Turan ve diğerleri çizgisinin 2026'da da toplu 5.000 avro giderimle sürdüğünü gösteriyor; md. 5 grubu icra dosyalarında ödeme sürelerinin takibi için esas alınabilir.",
+   "ne_dedi": "Komite, başvurucunun ilk tutuklanması sırasında suç işlediğine dair makul şüphe bulunmadığı gerekçesiyle md. 5/1 ihlali saptadı ve md. 5'in kalan şikâyetlerini Turan ve diğerleri'ne atıfla incelemedi. Başvurucunun 144.000 avro manevi, 44.465 avro maddi tazminat ve 2.000 avro masraf talebine karşılık maddi tazminat talepleri reddedildi; manevi tazminat ile masrafları kapsayan toplu 5.000 avro ödenmesine hükmedildi, ödeme süresi üç ay.",
+   "merkez_icin": "Turan ve diğerleri çizgisindeki md. 5 grubunda toplu 5.000 avro giderim pratiğini sürdüren bir örnek; aynı tarihli kararlarla birlikte giderimin dosyadan dosyaya farklılaştığını gösteriyor.",
    "haberle_fark": ""
   },
   {
    "itemid": "001-253530",
-   "baslik": "Hâkim statüsündeki başvurucunun ilk tutukluluğunun kanunda öngörülen usule aykırılığı (Akgül)",
+   "baslik": "Hâkim/savcı statüsündeki başvurucunun tutuklanmasında kanunilik: md. 5/1 ihlali, tazminat yok (Aydın Akgül)",
    "maddeler": [
-    "5",
-    "5-1"
+    "5-1",
+    "15",
+    "41"
    ],
-   "ne_dedi": "Mahkeme, 2802 sayılı Kanun'un sağladığı güvencelerden yoksun bırakılan başvurucunun ilk tutukluluğunun kanunda öngörülen usule uygun olmadığını saptayarak md. 5/1 ihlali buldu. Türkiye'nin md. 15 derogasyon talebi, tedbirin durumun gerektirdiği ölçüde kesin olarak zorunlu sayılamayacağı gerekçesiyle sonucu değiştirmedi (Baş ve Turan ve diğerleri atfıyla). Başvurucu süresinde adil tazmin talebi sunmadığından tazminata hükmedilmedi.",
-   "merkez_icin": "Aynı ihlalin tazminatsız kalabildiğini gösteren örnek; md. 41 taleplerinin süresinde sunulmasının giderim üzerindeki belirleyiciliğini ortaya koyuyor ve icra denetiminde 'ödeme yok' kategorisini doğuruyor.",
+   "ne_dedi": "Mahkeme, 2802 sayılı Kanun'un sağladığı güvencelerden yoksun bırakılmayı belirleyici görerek ilk tutukluluğun kanunda öngörülen usule uygun olmadığını ve md. 5/1'in ihlal edildiğini saptadı. Türkiye'nin md. 15 derogasyonu bağlamsal unsur olarak dikkate alındı, ancak tedbirin durumun gerektirdiği ölçüde kesinlikle zorunlu olmadığı sonucuna varıldı. Başvurucu süresi içinde adil tazmin talebi sunmadığı için herhangi bir tutara hükmedilmedi.",
+   "merkez_icin": "İhlal tespit edilmesine karşın usuli nedenle giderimsiz kalan dosya tipi; md. 46 yeniden yargılama yolunun giderimin tek aracı hâline geldiği durumlar için örnek.",
    "haberle_fark": ""
   },
   {
    "itemid": "001-253531",
-   "baslik": "Üç birleşen başvuruda ilk tutukluluğun makul şüpheye dayanmaması (Bakırcı ve diğerleri)",
+   "baslik": "Üç başvurunun birleştirildiği md. 5/1 ihlali ve kişi başına 5.000 avro (Bakırcı ve diğerleri)",
    "maddeler": [
-    "5",
     "5-1",
-    "5-1-c"
+    "5-1-c",
+    "41"
    ],
-   "ne_dedi": "Başvurular birleştirildi; ilk tutukluluk sırasında makul şüphe bulunmaması nedeniyle md. 5/1 ihlali saptandı ve kalan md. 5 şikâyetleri incelenmedi. Maddi tazminat talepleri reddedilip her bir başvurucuya manevi tazminat ile masrafları kapsayan 5.000 avro toplu tutara hükmedildi, üç ay içinde ödenecek. Ekli tabloda Recep Bakırcı (1976, Samsun), Nalan Can (1974, Denizli) ve Mecit Özgül (1976, İzmit) yer alıyor.",
-   "merkez_icin": "Birleştirilmiş başvurularda kişi başına 5.000 avro uygulamasını teyit ediyor; md. 5 grubundaki başvurucu sayısı ve ödeme yükümlülüğünün hesaplanmasında doğrudan kullanılabilir.",
+   "ne_dedi": "Mahkeme başvuruları birleştirdi ve ilk tutuklanma anında makul şüphe bulunmaması nedeniyle md. 5/1 ihlali saptadı. Maddi tazminat talepleri Turan ve diğerleri gerekçesiyle reddedildi; her bir başvurucuya manevi tazminat ile masrafları kapsayan 5.000 avro, üç ay içinde ödenmek üzere hükmedildi. Ekli tabloda Recep Bakırcı, Nalan Can ve Mecit Özgül adları yer alıyor.",
+   "merkez_icin": "Aynı tarihli Bulut ve Akgül kararlarıyla birlikte üç farklı giderim sonucunu gösteren seride yer alıyor; icra takibinde ödeme sürelerinin ayrı ayrı izlenmesi gerekiyor.",
    "haberle_fark": ""
   },
   {
    "itemid": "001-253532",
-   "baslik": "Cezaevinde yazışmanın denetlenmesi ve el konulması (Peksak)",
+   "baslik": "Cezaevinde mektup denetimi nedeniyle md. 8 ihlali, manevi tazminat yerine ihlal tespiti (Peksak)",
    "maddeler": [
     "8",
-    "8-1"
+    "8-1",
+    "41"
    ],
-   "ne_dedi": "Mahkeme başvuruyu başvurucuya gönderilen ilk mektup yönünden kabul edilebilir, ikinci mektup yönünden kabul edilemez buldu ve ilk mektup bakımından md. 8 ihlali saptadı; müdahalenin kötüye kullanıma karşı gerekli güvencelerle çevrelenmediği ve 'demokratik bir toplumda gerekli' olmadığı belirtildi (Eylem Kaya atfı). 50.000 avroluk manevi tazminat talebi karşısında ihlal tespitinin kendisi yeterli adil tazmin sayıldı; yalnızca 250 avro masraf ödenmesine hükmedildi.",
-   "merkez_icin": "Cezaevi yazışma denetiminde ihlal tespit edilse de manevi tazminat verilmemesi, giderimin yeniden yargılama veya genel tedbire bağlanmasını gerektiren bir sonuç; Bakanlar Komitesi denetiminde genel tedbir boyutu öne çıkıyor.",
-   "haberle_fark": "Karar metninin elimizdeki bölümünde başvurucunun Balyoz heyetinde görev yapmış bir hâkim olduğuna ya da Yargıtay'daki bir davanın 12 Ocak 2027'de süreceğine ilişkin bir ifade yok; bu bilgiler ikincil kaynaktan geliyor. Metinde başvurucunun 1969 doğumlu ve Bolu'da tutuklu olduğu yazıyor."
+   "ne_dedi": "Mahkeme, başvurucuya gönderilen ilk mektup bakımından başvuruyu kabul edilebilir, ikinci mektup bakımından kabul edilemez buldu ve ilk mektuba ilişkin md. 8 ihlali saptadı; müdahalenin kötüye kullanıma karşı gerekli güvencelerle çevrelenmediğini, 'demokratik bir toplumda gerekli' olmadığını belirtti. 50.000 avroluk manevi tazminat talebi karşısında ihlal tespitinin başlı başına adil tazmin oluşturduğuna hükmetti; masraflar için 250 avro ödenmesine karar verdi.",
+   "merkez_icin": "Cezaevi yazışma denetimi dosyalarında ihlal tespitinin parasal giderim yerine geçtiği örnek; icra takibinde ödeme kalemi 250 avro ile sınırlı.",
+   "haberle_fark": ""
   },
   {
    "itemid": "001-253534",
-   "baslik": "Milletvekili seçilen avukatın AYM kararlarına rağmen tutulmaya devam edilmesi (Şerafettin Can Atalay)",
+   "baslik": "Milletvekili seçilen avukatın AYM kararlarına rağmen tutulmaya devam edilmesi (Can Atalay)",
    "maddeler": [
     "5-1",
     "5-1-a",
@@ -229,235 +218,126 @@
     "46",
     "41"
    ],
-   "ne_dedi": "Mahkeme, AYM'nin lehe kararlarına rağmen Yargıtay'ın tahliye etmemesi nedeniyle devam eden tutmanın ne 'hukuki' ne de 'kanunda öngörülen usule uygun' olduğunu belirterek md. 5/1 ve 5/1(a) ihlali; AYM kararlarının uygulanmamasından doğan denetim eksikliği nedeniyle md. 5/4 ihlali; ayrıca 1 No'lu Protokol md. 3 ihlali saptadı. Çoğunluk md. 18 bakımından da ihlal bulurken ayrık görüş, Merabishvili ölçütleri uyarınca gizli saik ispatının makul şüphenin ötesinde kurulmadığını ve bu nedenle md. 46 bulgularına da katılmadığını yazdı. Elimizdeki metin bölümünde hükmedilen tutar yer almıyor.",
-   "merkez_icin": "AYM kararlarının uygulanmaması sorununu md. 5/4 ve md. 46 düzeyine taşıyan karar, AYM ihlal kararlarının icra edilmediği diğer dosyalarda (yeniden yargılama, infazın durdurulması) referans oluşturuyor. Md. 18 bulgusunun ayrık görüşle tartışmalı olması, bu başlığın icra denetiminde ayrıca izlenmesini gerektirir.",
+   "ne_dedi": "Mahkeme, AYM'nin lehe kararlarına rağmen Yargıtay'ın tahliye talebini reddetmesiyle süren tutukluluğun ne 'hukuki' ne de 'kanunda öngörülen usule uygun' olduğunu saptayarak md. 5/1 ihlali kurdu; AYM kararlarının uygulanmamasından doğan denetimsizlik nedeniyle md. 5/4 ihlali buldu ve bu tespiti davanın özel koşullarıyla sınırladı. 1 No'lu Protokol md. 3 bakımından da ihlal saptandı. Karşı oy yazısından, çoğunluğun md. 18 bakımından ihlal bulduğu ve md. 46 altında tespitte bulunduğu, karşı oy veren yargıcın Merabishvili ölçütleri gereği gizli saik ispatını yeterli görmediği anlaşılıyor.",
+   "merkez_icin": "AYM kararlarının uygulanmaması sorununu md. 5/4 ve md. 46 üzerinden kuran bu karar, merkezin AYM ihlal kararlarının infazı dosyalarında doğrudan dayanak oluşturur. Elimizdeki alıntıda md. 41 kapsamında hükmedilen tutar görünmüyor.",
    "haberle_fark": ""
   }
  ],
- "baslik": "İsviçre'de 18 kuruluş Türkiye'ye sınır dışı etmelerin durdurulmasını istedi",
- "brifing": "Pencerenin merkez dosyalarına değen kayıtları sınırlı sayıda ama iki tanesi iade–iltica dosyalarını doğrudan ilgilendiriyor. İsviçre'de 18 kuruluşluk bir koalisyon, geri gönderilenlerin dönüşte tutuklandığı vakalara dayanarak Türkiye'ye sınır dışı etmelerin durdurulmasını istedi [c433ae9abe]; Alman hükümetinin 18 Kasım'da kabine tarafından onaylanan din özgürlüğü raporu ise Gülen hareketi mensuplarına yönelik kaçırma, kötü muamele ve işkence bildirimlerine yer veriyor [1718ea8110]. Avukat hakları başlığında İstanbul'da bir avukatın yargı eleştirileri nedeniyle 20 Kasım'da tutuklandığı bildirildi [b8ad261e37]. Belçika cephesinde M.V. ve diğerleri v. Belçika kararına ilişkin akademik çözümleme, karşılama krizinde md. 3 ile md. 6/1–34 ihlallerini ve Camara'dan farklı kabul edilebilirlik yaklaşımını tartışıyor [e5009cb017]. 17 ve 24 Kasım tarihli AİHM kararlarının metinleri bağlam olarak yeniden verildi; bu dosyalarda bu pencerede yeni bir usul adımı yok.",
- "one_cikanlar": [
-  {
-   "baslik": "İsviçre'de 18 kuruluş Türkiye'ye geri göndermelerin durdurulmasını istedi",
-   "alan": "İade, adli yardım ve iltica",
-   "neden_onemli": "Çağrı, İsviçre makamlarının siyasi zulüm riskini eksik değerlendirdiğini ve geri gönderilenlerin dönüşten kısa süre sonra hapsedildiğini ileri sürüyor; bu, merkezin non-refoulement itirazlarında dayandığı 'dönüşte tutuklama' örüntüsüne ilişkin bir iddia. Dosya 6 Kasım'daki gazeteci Mehmet Kılıç ailesi kaydından bu yana ilk kez hareketleniyor.",
-   "yenilik": "İlk kez: tek dosya düzeyinden çıkıp 18 kuruluşun ortak, ülke çapında bir durdurma talebine dönüşmüş olması.",
-   "ayrintilar": [
-    "Koalisyon 18 kuruluştan oluşuyor",
-    "Talep: Türkiye'ye sığınmacı sınır dışılarının durdurulması",
-    "Gerekçe: dönüşten kısa süre sonra hapsedilen geri gönderilen vakaları",
-    "Haberin kaynağı Bianet aktarımı"
-   ],
-   "mekanizma": "Non-refoulement / AİHS md. 3",
-   "karsi_okuma": "Kayıt, İsviçre makamlarının uygulamayı değiştirdiğini ya da bir idari/yargısal karar alındığını göstermiyor; 18 kuruluşun kimliği, dayanak vaka sayısı ve belgeleri kayıtta yok.",
-   "kayitlar": [
-    "c433ae9abe"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Alman hükümetinin din özgürlüğü raporu: Gülen hareketi mensuplarına yönelik kaçırma ve işkence bildirimleri",
-   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
-   "neden_onemli": "Rapor bir hükümet belgesi olarak 18 Kasım'da kabinede onaylandı ve 2023-2025 dönemini kapsıyor; iltica ve iade dosyalarında menşe ülke bilgisi olarak kullanılabilecek nitelikte. Adalet Bakanı'nın Temmuz 2026 rakamlarını (720.338 kişi hakkında işlem, 127.000'den fazla mahkûmiyet) resmî bir yabancı belgede yeniden dolaşıma sokuyor.",
-   "yenilik": "İlk kez: Alman kabinesince onaylanmış 2023-2025 dönemli rapor kayıtlara giriyor.",
-   "ayrintilar": [
-    "Rapor 2023-2025 dönemini kapsıyor, 18 Kasım'da kabinede onaylandı",
-    "720.338 kişi hakkında işlem, 127.000'den fazla mahkûmiyet (Temmuz 2026, Adalet Bakanı Gürlek)",
-    "83.404 kişi hakkında derdest soruşturma/dava, 10.485 kişi cezaevinde",
-    "Diyanet'in yaklaşık 90.000 camiyi denetlediği, Sünni olmayan hiçbir topluluğun tüzel kişiliği bulunmadığı belirtiliyor",
-    "Alevilerin nüfusun yaklaşık yüzde 15'i olduğu tahmini; cemevlerine 2022'den beri kamu finansmanı ama resmî ibadethane statüsü yok"
-   ],
-   "mekanizma": "Menşe ülke bilgisi / din özgürlüğü",
-   "karsi_okuma": "Elimizde raporun kendisi değil, ikincil bir aktarım var; kaçırma ve işkence bildirimlerinin raporda hangi kaynaklara dayandığı ve Türkiye bölümünün tam metni bilinmiyor.",
-   "kayitlar": [
-    "1718ea8110"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Avukat İlker Atamer'in yargı eleştirileri nedeniyle tutuklanması",
-   "alan": "İfade ve basın özgürlüğü / avukat hakları",
-   "neden_onemli": "Tutuklama 20 Kasım 2026'da İstanbul 4. Sulh Ceza Hâkimliği kararıyla verilmiş ve gerekçe olarak başvurucunun yargı içindeki usulsüzlük, yetersizlik ve yetki aşımı iddialarına yönelik eleştirileri gösteriliyor. İzmir'de dört avukatın tutuklanması ve ÇHD-3 dosyasıyla aynı dönemde, mesleki beyan nedeniyle özgürlükten yoksun bırakma örüntüsünü genişletiyor.",
-   "yenilik": "İlk kez: Atamer dosyası kayıtlara giriyor; 20 Kasım tarihli karar 27 Kasım'da duyuruldu.",
-   "ayrintilar": [
-    "Tutuklama tarihi: 20 Kasım 2026",
-    "Karar mercii: İstanbul 4. Sulh Ceza Hâkimliği",
-    "Kaynak: Arrested Lawyers Initiative"
-   ],
-   "mekanizma": "AİHS md. 10 ve md. 5",
-   "karsi_okuma": "Kayıt başlık ve özet düzeyinde; isnat edilen suç, iddianame olup olmadığı ve itirazın akıbeti bilinmiyor. Eleştiri ile tutuklama arasındaki nedensellik kuruluşun iddiasıdır, bağımsız olarak doğrulanmadı.",
-   "kayitlar": [
-    "b8ad261e37"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "M.V. ve diğerleri v. Belçika: karşılama krizinde md. 3 ve mahkeme kararlarının uygulanmaması",
-   "alan": "Belçika ve AB mevzuatı",
-   "neden_onemli": "Çözümlemeye göre karar, iç mahkeme kararlarının uygulanmamasını md. 6/1 ve md. 34 ihlali saymayı sürdürüyor ve yalnız erkek sığınmacıların uzun süreli sokakta kalmasını md. 3 kapsamına alıyor. Camara v. Belçika'da md. 3 şikâyeti iç hukuk yollarının tüketilmemesi nedeniyle kabul edilemez bulunmuşken bu kararda farklı bir kabul edilebilirlik sonucuna varılması, Belçika'daki barınma ve geçici tedbir dosyalarını doğrudan ilgilendiriyor.",
-   "yenilik": "İlk kez: M.V. ve diğerleri v. Belçika kararı kayıtlara giriyor.",
-   "ayrintilar": [
-    "İhlal bulunan maddeler: md. 3, md. 6/1 ve md. 34 (blog aktarımına göre)",
-    "Camara v. Belçika (2023): md. 6/1 ihlali, md. 3 şikâyeti kabul edilemez",
-    "Camara'da sistemik sorun ve hukuk devleti ilkesiyle bağdaşmazlık tespiti (para. 115) anımsatılıyor"
-   ],
-   "mekanizma": "AİHS md. 3, md. 6/1, md. 34",
-   "karsi_okuma": "Karar metni elimizde yok; ihlal maddeleri, hükmedilen tutar ve Camara içtihadının açıkça terk edilip edilmediği akademik yorumdan okunuyor.",
-   "kayitlar": [
-    "e5009cb017"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "İçişleri Bakanlığı: 29 ilde DEAŞ operasyonlarında 84 şüpheli yakalandı",
-   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı / terörle mücadele politikası",
-   "neden_onemli": "Bakanlık kaynaklı eşzamanlı çok illi operasyon duyurularının seyri, merkezin toplu gözaltı bilançolarını izlediği dosyada tutulan bir seri. Ekim'deki 16 il/51 şüpheli duyurusuna göre il ve şüpheli sayısı yükselmiş görünüyor.",
-   "yenilik": "Bugün ilk kez açıklanan 29 il / 84 şüpheli bilançosu; önceki seride 16 il / 51 şüpheli vardı.",
-   "ayrintilar": [
-    "29 il, 84 şüpheli yakalama (İçişleri Bakanlığı duyurusu)"
-   ],
-   "mekanizma": "Toplu gözaltı / terör isnadı",
-   "karsi_okuma": "Duyuru yalnızca başlık düzeyinde; gözaltıların kaç kişinin tutuklamaya sevk edildiği, isnatların içeriği ve savunma erişimi bilinmiyor. Bakanlık sayıları bağımsız olarak doğrulanmadı.",
-   "kayitlar": [
-    "500e4340f7"
-   ],
-   "guven": "orta"
-  }
- ],
+ "baslik": "İFÖD: Ağustos ve Eylül'de engellenen iki Instagram hesabı Türkiye'den görünmez kılındı",
+ "brifing": "Pencerede merkezin çekirdek alanlarına giren yeni kayıt sayısı beşte kaldı; bunların ikisi içeriği belirlenemeyen Resmî Gazete başlıkları. Tek somut yeni veri, İFÖD'ün Ağustos ve Eylül 2026'da erişime engellenen iki Instagram hesabının platform tarafından Türkiye'den görünmez kılındığını duyurması; bu, engelleme kararı ile platform uygulaması arasındaki gecikmeyi izleyen dosyayı X dışına, Instagram'a taşıyor. Solidarity with OTHERS cezaevindeki kadınlar serisinde yeni bir dosya açtı, ancak kayıt başlık düzeyinde. AİHM cephesinde bu pencerede yeni karar kaydı yok; elimizdeki altı birincil metin daha önce değerlendirilen 17 ve 24 Kasım tarihli kararlar olup, Özakça ve Gülmen metni md. 3 ihlalinin kapsamı bakımından önceki ikincil aktarımla tam örtüşmüyor. Günün ağırlığı düşük olduğundan Can Atalay kararının icrası dosyası derinleştirildi.",
+ "one_cikanlar": [],
  "alan_notlari": [
-  {
-   "alan": "İade, adli yardım ve iltica",
-   "durum": "hareketli",
-   "not": "İsviçre'de 18 kuruluşun geri göndermelerin durdurulması çağrısı dosyayı yeniden açtı [c433ae9abe]. Hollanda'dan gelen kayıt (Rechtbank Limburg) aile hukuku konulu olup merkezin alanlarıyla ilgili değil [15c95d0df3].",
-   "kayitlar": [
-    "c433ae9abe",
-    "15c95d0df3"
-   ]
-  },
-  {
-   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
-   "durum": "hareketli",
-   "not": "Alman hükümet raporu, Gülen hareketi mensuplarına yönelik kaçırma ve kötü muamele bildirimleriyle birlikte resmî Türk istatistiklerini aktarıyor [1718ea8110]. İçişleri Bakanlığı 29 ilde 84 yakalama duyurdu [500e4340f7].",
-   "kayitlar": [
-    "1718ea8110",
-    "500e4340f7"
-   ]
-  },
   {
    "alan": "İfade ve basın özgürlüğü",
    "durum": "hareketli",
-   "not": "Avukat İlker Atamer'in 20 Kasım'da tutuklandığı bildirildi [b8ad261e37]. MLSA'nın haftalık bülteni ve duruşma izleme raporu bu pencerede yeni kayıt getirmedi, daha önce değerlendirildi [c24eb45d15][75e066a1e7].",
+   "not": "İFÖD, Haluk Levent'in 3,4 milyon ve Mika Can Raun'un 1,7 milyon takipçili Instagram hesaplarının Türkiye'den görünmez kılındığını duyurdu; engeller sırasıyla Ağustos ve Eylül 2026'da konulmuştu. Bir önceki kayıtta İFÖD son bir haftada toplam takipçisi 2,5 milyonu aşan en az 37 Instagram hesabının görünmez kılındığını bildirmişti.",
    "kayitlar": [
-    "b8ad261e37",
-    "c24eb45d15",
-    "75e066a1e7"
+    "a70d3182b9",
+    "5bd5385f92"
    ]
   },
   {
-   "alan": "Belçika ve AB mevzuatı",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı (mahpus sağlığı)",
    "durum": "olağan",
-   "not": "M.V. ve diğerleri v. Belçika kararına ilişkin akademik çözümleme, karşılama krizinde md. 3 eşiğini ve Camara ile kabul edilebilirlik farkını tartışıyor [e5009cb017]. FRA ve Avrupa Parlamentosu kayıtları etkinlik duyurusu düzeyinde ve merkezin dosyalarıyla bağlantısız.",
+   "not": "Solidarity with OTHERS, cezaevindeki hamile kadınlar serisinde Esma Bozgeyik dosyasını yayımladı; kayıt yalnızca başlık düzeyinde, içerik ve kurum bilgisi yok.",
    "kayitlar": [
-    "e5009cb017"
+    "b2c3287480"
    ]
   },
   {
    "alan": "Mevzuat izleme (çok alanlı)",
    "durum": "olağan",
-   "not": "28 Kasım tarihli Resmî Gazete (sayı 33444) 22 maddeyle yayımlandı; içinde 7598 sayılı Türk Kızılay Kanunu var [7cb2c2bbe4]. AYM'nin 16/7/2026 tarihli kararı ile 10 Kasım tarihli bir belge hâlâ başlık düzeyinde, içerikleri belirlenemiyor [7827e24f63][b5ce977bc1].",
+   "not": "29 Kasım tarihli Resmî Gazete'de 'Yargı Harçları', 28 Kasım tarihli kayıtta '7531 sayılı Kanun' başlıkları içerikleri belirtilmeden yeniden geldi. Bu başlıkların kapsamı hâlâ kayıtlardan çıkarılamıyor.",
    "kayitlar": [
-    "7cb2c2bbe4",
-    "7827e24f63",
-    "b5ce977bc1"
+    "673dd445f6",
+    "116facc78c",
+    "7cb2c2bbe4"
    ]
   },
   {
-   "alan": "BM insan hakları mekanizmaları",
-   "durum": "sessiz",
-   "not": "Yalnızca Güvenlik Konseyi'nin 23 Kasım tarihli toplantısına ilişkin geçici gündem kaydı geldi; Türkiye dosyalarıyla bağlantısı görünmüyor [612b9dedbb].",
+   "alan": "İnsan hakları savunucuları / avukat hakları",
+   "durum": "olağan",
+   "not": "İHOP, Tahir Elçi'nin 28 Kasım 2015'te Diyarbakır'da öldürülmesinin yıl dönümünde basın açıklaması yayımladı; kayıt açıklama düzeyinde, dosyanın yargısal seyrine ilişkin bilgi içermiyor.",
    "kayitlar": [
-    "612b9dedbb"
+    "93962fc254"
+   ]
+  },
+  {
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "durum": "sessiz",
+   "not": "Bu pencerede yeni AİHM kaydı yok. Elimizdeki altı birincil karar metni (17 ve 24 Kasım tarihli) daha önce değerlendirildi; notları birincil belgeler bölümünde güncellendi.",
+   "kayitlar": [
+    "001-253649",
+    "001-253534"
    ]
   }
  ],
  "dosya_derinlesmesi": [
   {
-   "baslik": "İsviçre'den Türkiye'ye geri gönderme dosyaları (t186)",
-   "alan": "İade, adli yardım ve iltica",
-   "elimizde": "Bugün 18 kuruluştan oluşan bir koalisyonun Türkiye'ye sınır dışıların durdurulmasını istediği, makamların siyasi zulüm riskini eksik değerlendirdiğini ileri sürdüğü ve geri gönderilenlerin dönüşten kısa süre sonra hapsedildiği vakalara dayandığı kaydı geldi [c433ae9abe]. Dosyada daha önce gazeteci Mehmet Kılıç ailesinin durumu ve dönüşte tutuklanan önceki başvurucular kayda geçmişti (t186, son hareket 6 Kasım). Alman hükümet raporundaki kaçırma ve kötü muamele bildirimleri aynı risk anlatısına değen ikinci bir belge niteliğinde [1718ea8110].",
-   "eksik": "Koalisyonu oluşturan 18 kuruluşun kimliği, çağrının metni ve dayandığı vaka listesi kayıtlarda yok. İsviçre makamlarının (SEM ve idari yargı) bu çağrıya yanıt verip vermediği, bekleyen sınır dışı kararlarının sayısı ve Türkiye'ye dönüşte tutuklanan kişilerin dosya numaraları doğrulanamıyor.",
-   "izlenecek_adim": "İsviçre makamlarından gelecek bir yanıt ya da idari yargı kararının izlenmesi; ayrıca çağrı metninin ve ekli vaka dökümünün yayımlanıp yayımlanmadığı.",
-   "dayanak": "Geri gönderilenlerin dönüşte tutuklandığına ilişkin belgelenmiş vakalar, non-refoulement itirazlarında 'dönüşte gerçek risk' unsuruna ilişkin ülke bilgisi olarak kullanılabilir; Alman hükümet raporu bu yönde ikinci bir resmî kaynaktır.",
+   "baslik": "Şerafettin Can Atalay v. Türkiye (11503/24) kararının icrası: md. 5/4, md. 18 ve md. 46 boyutu",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "elimizde": "Karar metni elimizde: Mahkeme, AYM'nin lehe kararlarına rağmen süren tutukluluğu 'hukuki' ve 'kanunda öngörülen usule uygun' bulmayarak md. 5/1 ihlali, AYM kararlarının uygulanmamasından doğan denetimsizlik nedeniyle md. 5/4 ihlali, ayrıca 1 No'lu Protokol md. 3 ihlali saptadı. Karşı oy yazısından çoğunluğun md. 18 bakımından ihlal bulduğu ve md. 46 altında tespitte bulunduğu anlaşılıyor; karşı oy veren yargıç Merabishvili ölçütleri uyarınca gizli saikin makul şüphenin ötesinde ispatlanmadığı görüşünde. Mahkeme md. 5/4 tespitinin davanın özel koşullarıyla sınırlı olduğunu açıkça belirtiyor.",
+   "eksik": "Elimizdeki alıntıda md. 41 kapsamında hükmedilen tutar ve md. 46 altında gösterilen tedbirin tam ifadesi görünmüyor. Kararın md. 44/2 uyarınca kesinleşip kesinleşmediği ve Bakanlar Komitesi gündemine hangi grupta alındığı kayıtlarda yok.",
+   "izlenecek_adim": "Daire kararı olduğundan Büyük Daire'ye gönderme talebi süresinin dolması ve kesinleşme tarihi izlenmeli; ardından ödeme süresi ile icra bilgisi (action report/plan) beklenir.",
+   "dayanak": "AYM ihlal kararlarının iç mahkemelerce uygulanmaması sorununu md. 5/4 ve md. 46 üzerinden kuran bu metin, merkezin AYM kararlarının bağlayıcılığına ilişkin itirazlarında ve benzer tutukluluk dosyalarında doğrudan atıf kaynağı olabilir.",
    "kayitlar": [
-    "c433ae9abe",
-    "1718ea8110"
+    "001-253534"
    ]
   }
  ],
  "kronoloji": [
   {
-   "tarih": "2026-11-17",
-   "adim": "İzmir merkezli operasyonlarda avukatlar gözaltına alındı (t230).",
-   "kayitlar": []
-  },
-  {
-   "tarih": "2026-11-20",
-   "adim": "Avukat İlker Atamer, İstanbul 4. Sulh Ceza Hâkimliği kararıyla tutuklandı.",
+   "tarih": "2026-08",
+   "adim": "Haluk Levent'in 3,4 milyon takipçili Instagram hesabı erişime engellendi.",
    "kayitlar": [
-    "b8ad261e37"
+    "a70d3182b9"
    ]
   },
   {
-   "tarih": "2026-11-21",
-   "adim": "İzmir'de gözaltındaki altı avukattan dördü tutuklandı, ikisi adli kontrolle serbest bırakıldı (önceki analiz başlığı).",
-   "kayitlar": []
-  },
-  {
-   "tarih": "2026-11-22",
-   "adim": "TBB, dört avukatın tutuklanmasında somut delil ve kişiselleştirilmiş gerekçe bulunmadığını açıkladı (önceki analiz başlığı).",
-   "kayitlar": []
+   "tarih": "2026-09",
+   "adim": "Mika Can Raun'un 1,7 milyon takipçili Instagram hesabı erişime engellendi.",
+   "kayitlar": [
+    "a70d3182b9"
+   ]
   },
   {
    "tarih": "2026-11-27",
-   "adim": "Atamer'in tutuklanması kamuoyuna duyuruldu; gerekçe olarak yargıya yönelik eleştirileri gösterildi.",
+   "adim": "İFÖD, son bir hafta içinde toplam takipçisi 2,5 milyonu aşan en az 37 Instagram hesabının platform tarafından Türkiye'den görünmez kılındığını duyurdu.",
    "kayitlar": [
-    "b8ad261e37"
+    "5bd5385f92"
+   ]
+  },
+  {
+   "tarih": "2026-11-28",
+   "adim": "İFÖD, Ağustos ve Eylül'de engellenen iki hesabın (Haluk Levent, Mika Can Raun) Instagram tarafından Türkiye'den görünmez kılındığını bildirdi.",
+   "kayitlar": [
+    "a70d3182b9"
    ]
   }
  ],
  "izlenecekler": [
-  "İsviçre makamlarının 18 kuruluşun durdurma çağrısına yanıtı ve bekleyen Türkiye sınır dışı dosyalarının akıbeti [c433ae9abe]",
-  "Alman hükümetinin 2023-2025 din özgürlüğü raporunun Türkiye bölümünün tam metni ve iltica dosyalarında kullanımı [1718ea8110]",
-  "Avukat İlker Atamer'in tutukluluğuna itirazın sonucu ve isnadın içeriği [b8ad261e37]",
-  "M.V. ve diğerleri v. Belçika kararının tam metni: md. 3 bulgusunun kapsamı, hükmedilen tutar ve Camara içtihadıyla ilişkisi [e5009cb017]",
-  "28 Kasım tarihli Resmî Gazete'de yayımlanan 7598 sayılı Türk Kızılay Kanunu ile AYM'nin 16/7/2026 tarihli kararının içeriği [7cb2c2bbe4][7827e24f63]"
+  "İFÖD'ün Instagram görünmez kılma tespitlerinin sürmesi ve engelleme kararı ile platform uygulaması arasındaki gecikmenin hesap bazında belgelenmesi",
+  "29 Kasım tarihli 'Yargı Harçları' ve 28 Kasım tarihli '7531 sayılı Kanun' kayıtlarının Resmî Gazete metinlerinden içeriklerinin belirlenmesi",
+  "Solidarity with OTHERS'ın cezaevindeki hamile kadınlar serisinde Esma Bozgeyik dosyasının ayrıntılarının yayımlanması",
+  "Can Atalay kararının kesinleşme tarihi ve md. 46 altında gösterilen tedbire ilişkin icra belgeleri",
+  "Özakça ve Gülmen kararında md. 3 ihlalinin hangi tutulma dönemlerini kapsadığının tam metinden doğrulanması"
  ],
- "gun": "2026-11-28",
- "olusturma": "2026-11-28T09:48+00:00",
+ "gun": "2026-11-29",
+ "olusturma": "2026-11-29T09:50+00:00",
  "model": "claude-opus-5",
  "kayit_sayisi": 45,
  "kullanilan_kayitlar": [
-  "7827e24f63",
+  "673dd445f6",
   "1718ea8110",
-  "b5ce977bc1",
-  "786b1cde8a",
+  "116facc78c",
   "e5009cb017",
-  "7bb48c035f",
-  "2e9d1729e1",
+  "a70d3182b9",
   "3cdabfd84e",
   "b5a07f16b3",
-  "45411c5405",
-  "193a404275",
-  "c2bb6a2343",
-  "df1a219ec7",
-  "2364ab0a07",
   "c433ae9abe",
   "9bcae21290",
   "b8ad261e37",
   "c24eb45d15",
-  "233e5d18fd",
-  "75e066a1e7",
-  "e149eea357",
   "15c95d0df3",
   "7cb2c2bbe4",
   "994a610566",
@@ -465,60 +345,45 @@
   "1acfb0eef3",
   "d2985e4579",
   "25c95136ca",
-  "c00f4fb356",
-  "30a89f1837",
-  "f92995dba5",
-  "675fe362fe",
-  "759d9c56db",
-  "78d9919b00",
-  "ea71386184",
-  "cce1a3d9c5",
-  "f4f29dd8df",
-  "e364a7a99a",
-  "a35ee2c3d9",
-  "82233b68eb",
-  "a17c382ca0",
-  "83aea1af14",
-  "94383d9b2e",
   "500e4340f7",
-  "97806fd9d5"
+  "48ffd7ad00",
+  "13ec23a0a5",
+  "a44f07e3e0",
+  "328d5c3fd5",
+  "fad8797baf",
+  "289bce5bbe",
+  "ba8e80c50b",
+  "41a16fe3a2",
+  "08e05558bc",
+  "32be48e1b2",
+  "454937c94a",
+  "9ff2c165cc",
+  "5bd5385f92",
+  "899761a1ee",
+  "91b73868a5",
+  "e2fea20733",
+  "4ac664fc54",
+  "1f60b5e434",
+  "93962fc254",
+  "b2c3287480",
+  "5f0c3e771d",
+  "9b68bc1570",
+  "61cd6c6cd3",
+  "21aa5dbd6b",
+  "51b8a3f3bc",
+  "5e0b5e3bb3"
  ],
- "maliyet_usd": 0.8134,
- "girdi_token": 54741,
- "cikti_token": 17545,
+ "maliyet_usd": 0.6944,
+ "girdi_token": 58354,
+ "cikti_token": 11874,
  "arka_uc": "api",
  "uyari": "Bu değerlendirme, taranan kaynakların kendi başlık ve özetlerine dayanarak yapay zekâ ile üretilmiştir; hukuki tavsiye değildir ve birincil kaynakta doğrulanmadan dosyaya esas alınamaz.",
  "denetim": {
   "kontroller": [
    {
     "id": "brifing",
-    "hukum": "dayanaklı",
-    "not": ""
-   },
-   {
-    "id": "one1",
-    "hukum": "dayanaklı",
-    "not": ""
-   },
-   {
-    "id": "one2",
-    "hukum": "dayanaklı",
-    "not": ""
-   },
-   {
-    "id": "one3",
-    "hukum": "dayanaklı",
-    "not": ""
-   },
-   {
-    "id": "one4",
-    "hukum": "dayanaklı",
-    "not": ""
-   },
-   {
-    "id": "one5",
-    "hukum": "dayanaklı",
-    "not": ""
+    "hukum": "kısmen",
+    "not": "Gösterilen kayıtlarda yalnızca bir adet Resmî Gazete başlığı (116facc78c) var, iddiadaki 'ikisi RG başlığı' sayısı desteklenmiyor. Ayrıca İFÖD'ün Ağustos/Eylül 2026'da iki Instagram hesabının Türkiye'den görünmez kılındığına dair hiçbir kayıt gösterilmemiş."
    },
    {
     "id": "bir1",
@@ -551,12 +416,12 @@
     "not": ""
    }
   ],
-  "genel": "Tüm iddialar gösterilen kayıt ve birincil belgelerdeki olgularla uyumlu bulundu.",
+  "genel": "Altı AİHM kararı özetinde olgular birincil metinlerle tam örtüşüyor, ancak brifing bloğundaki kayıt sayımı ve İFÖD Instagram iddiası gösterilen kayıtlarca desteklenmiyor.",
   "model": "claude-sonnet-5",
-  "girdi_token": 43319,
-  "cikti_token": 1446,
-  "maliyet_usd": 0.1011,
-  "iddia_sayisi": 12
+  "girdi_token": 42109,
+  "cikti_token": 2159,
+  "maliyet_usd": 0.1058,
+  "iddia_sayisi": 7
  },
  "takip_acik": [
   {
@@ -772,8 +637,8 @@
    "baslik": "Engellenen X hesaplarının X tarafından Türkiye'den 'görünmez kılınma' pratiğinin zamanlaması",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-27",
-   "son_hareket": "2026-11-23",
-   "hareket_sayisi": 20
+   "son_hareket": "2026-11-29",
+   "hareket_sayisi": 21
   },
   {
    "id": "t53",
@@ -928,14 +793,6 @@
    "hareket_sayisi": 2
   },
   {
-   "id": "t101",
-   "baslik": "Türkiye'nin Yunanistan'dan Gülen bağlantılı kişilerin iadesini talep etmesi ve 2016'da Dedeağaç'a kaçan sekiz askerin dosyası",
-   "alan": "İade, adli yardım ve iltica",
-   "acildi": "2026-10-13",
-   "son_hareket": "2026-10-14",
-   "hareket_sayisi": 1
-  },
-  {
    "id": "t102",
    "baslik": "Beraat kararına savcılık itirazı üzerine yeniden tutuklama: Taner Nakıboğlu (Gaziantep) dosyası",
    "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
@@ -960,36 +817,12 @@
    "hareket_sayisi": 1
   },
   {
-   "id": "t105",
-   "baslik": "Mouelhi v. Belçika: Rule 39 geçici tedbir taleplerinde yanıltıcı beyanın md. 35/3(a) 'başvuru hakkının kötüye kullanılması' sayılması",
-   "alan": "AİHM başvuruları ve kararların icrası",
-   "acildi": "2026-10-14",
-   "son_hareket": "2026-10-14",
-   "hareket_sayisi": 0
-  },
-  {
    "id": "t106",
    "baslik": "HRW'nin COP31 öncesi raporu: Akbelen ve Perşembe Yaylası protestolarında soruşturma, gözaltı ve kötü muamele iddiaları",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-10-14",
    "son_hareket": "2026-11-17",
    "hareket_sayisi": 7
-  },
-  {
-   "id": "t107",
-   "baslik": "AYM'nin avukatın sosyal medya paylaşımları nedeniyle ev hapsini hukuka aykırı bulan 18 Mayıs tarihli kararı ve Adalet Bakanlığı izni koşulu",
-   "alan": "İfade ve basın özgürlüğü",
-   "acildi": "2026-10-14",
-   "son_hareket": "2026-10-14",
-   "hareket_sayisi": 0
-  },
-  {
-   "id": "t108",
-   "baslik": "Fransa'nın Taliban yönetimiyle zorla geri gönderme konusunda açtığı 'teknik diyalog'",
-   "alan": "İade, adli yardım ve iltica",
-   "acildi": "2026-10-14",
-   "son_hareket": "2026-10-14",
-   "hareket_sayisi": 0
   },
   {
    "id": "t109",
@@ -1388,8 +1221,8 @@
    "baslik": "'Vulnerable Behind Bars' raporu: bebekleriyle cezaevinde tutulan annelerin sağlık randevularına refakat edememesi",
    "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
    "acildi": "2026-10-29",
-   "son_hareket": "2026-11-24",
-   "hareket_sayisi": 2
+   "son_hareket": "2026-11-29",
+   "hareket_sayisi": 3
   },
   {
    "id": "t160",
@@ -1468,8 +1301,8 @@
    "baslik": "1 Kasım 2026 tarihli Resmî Gazete'de yayımlanan yargı harçları düzenlemesinin içeriği",
    "alan": "Mevzuat izleme (çok alanlı)",
    "acildi": "2026-11-01",
-   "son_hareket": "2026-11-27",
-   "hareket_sayisi": 18
+   "son_hareket": "2026-11-29",
+   "hareket_sayisi": 19
   },
   {
    "id": "t170",
@@ -1980,8 +1813,8 @@
    "baslik": "19 Kasım 2026 tarihli Resmî Gazete'de yayımlanan 7531 sayılı Kanun'un kapsamı",
    "alan": "Mevzuat izleme (çok alanlı)",
    "acildi": "2026-11-19",
-   "son_hareket": "2026-11-26",
-   "hareket_sayisi": 4
+   "son_hareket": "2026-11-29",
+   "hareket_sayisi": 5
   },
   {
    "id": "t234",
@@ -2229,6 +2062,14 @@
    "alan": "Mevzuat izleme (çok alanlı)",
    "acildi": "2026-11-28",
    "son_hareket": "2026-11-28",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t265",
+   "baslik": "Tahir Elçi'nin 28 Kasım 2015'te öldürülmesine ilişkin dosyanın 11. yılında etkili soruşturma durumu",
+   "alan": "AİHM başvuruları ve kararların icrası / etkili soruşturma",
+   "acildi": "2026-11-29",
+   "son_hareket": "2026-11-29",
    "hareket_sayisi": 0
   }
  ]
