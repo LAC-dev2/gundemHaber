@@ -1,6 +1,6 @@
 {
  "gun": "2026-11-30",
- "olusturma": "2026-11-30T14:56+00:00",
+ "olusturma": "2026-11-30T16:30+00:00",
  "uyarilar": [
   {
    "id": "takip:2026-11-30:toplu:7",
@@ -27,7 +27,7 @@
    "duzey": "yüksek",
    "baslik": "12 kaynağın akışı hata veriyor",
    "alan": "kaynak sağlığı",
-   "not": "Sessizleşen kaynak, çoğu zaman kırılmış bir akıştır: ProtectDefenders.eu, FIDH - Türkiye, ENNHRI, European Center for Not-for-Profit Law - ECNL, Scholars at Risk, Alomaliye…",
+   "not": "Sessizleşen kaynak, çoğu zaman kırılmış bir akıştır: Human Rights Watch - Türkiye, FIDH - Türkiye, ENNHRI, European Center for Not-for-Profit Law - ECNL, Scholars at Risk, Alomaliye…",
    "kayitlar": [],
    "neden": "Çok sayıda kaynağın akışı hata veriyor; izlemenin kendisi aksıyor."
   }
