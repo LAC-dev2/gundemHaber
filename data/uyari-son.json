@@ -1,30 +1,33 @@
 {
- "gun": "2026-11-29",
- "olusturma": "2026-11-29T18:58+00:00",
+ "gun": "2026-11-30",
+ "olusturma": "2026-11-30T11:04+00:00",
  "uyarilar": [
   {
-   "id": "takip:2026-11-29:toplu:4",
+   "id": "takip:2026-11-30:toplu:7",
    "tur": "izlenen dosyada hareket",
    "duzey": "orta",
-   "baslik": "4 takip dosyasında hareket var",
+   "baslik": "7 takip dosyasında hareket var",
    "alan": "",
-   "not": "Engellenen X hesaplarının X tarafından Türkiye'den 'görünmez kılınma' ; 1 Kasım 2026 tarihli Resmî Gazete'de yayımlanan yargı harçları düzenle; 19 Kasım 2026 tarihli Resmî Gazete'de yayımlanan 7531 sayılı Kanun'un ; 'Vulnerable Behind Bars' raporu: bebekleriyle cezaevinde tutulan annel",
+   "not": "5651 sayılı Kanun'un 8/A maddesiyle ekonomi ve finans içerikli X hesap; Engellenen X hesaplarının X tarafından Türkiye'den 'görünmez kılınma' ; T24 sitesinin ve X hesabının İstanbul 1. Sulh Ceza Hâkimliği'nin 2026/; 1 Kasım 2026'da yürürlüğe girecek 5651 sayılı Kanun'un oyun platformla; Fon soruşturmasının BDDK üst yönetimine uzanması: Erişen, Soysal, Taş ; Avukatların mesleki faaliyet ve beyanları nedeniyle hapis cezasına çar; Cumhurbaşkanlığı İletişim Başkanlığı'nın 'üç ayda 1.072 hesap' sayısı ",
    "kayitlar": [
-    "a70d3182b9",
-    "5bd5385f92",
-    "673dd445f6",
-    "116facc78c",
-    "b2c3287480"
+    "cbc65cf7f7",
+    "55c1c2a0e2",
+    "cbc65cf7f7",
+    "bd2ad3bf7d",
+    "cbc65cf7f7",
+    "55c1c2a0e2",
+    "bd2ad3bf7d",
+    "dfe4248d76"
    ],
    "neden": "Takip listesindeki dosyalarda bugün hareket var."
   },
   {
-   "id": "saglik:2026-11-29:15",
+   "id": "saglik:2026-11-30:12",
    "tur": "kaynak akışı bozuk",
    "duzey": "yüksek",
-   "baslik": "15 kaynağın akışı hata veriyor",
+   "baslik": "12 kaynağın akışı hata veriyor",
    "alan": "kaynak sağlığı",
-   "not": "Sessizleşen kaynak, çoğu zaman kırılmış bir akıştır: Norway Landinfo, FIDH - Türkiye, Opinio Juris, ENNHRI, European Center for Not-for-Profit Law - ECNL, Anadolu Ajansı…",
+   "not": "Sessizleşen kaynak, çoğu zaman kırılmış bir akıştır: FIDH - Türkiye, ENNHRI, European Center for Not-for-Profit Law - ECNL, Scholars at Risk, Alomaliye, Türkiye Gazeteciler Sendikası…",
    "kayitlar": [],
    "neden": "Çok sayıda kaynağın akışı hata veriyor; izlemenin kendisi aksıyor."
   }

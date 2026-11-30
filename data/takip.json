@@ -1538,7 +1538,7 @@
    "neden": "İki ayrı yargı düzeninde, avukatların müvekkillerine ilişkin açıklamaları ve anma etkinlikleri üzerinden 'aşırıcılık' ve 'ulusal güvenlik' isnatlarıyla cezalandırılması, merkezin avukat-müvekkil gizliliği ve ifade özgürlüğü dosyalarıyla kesişiyor.",
    "acildi": "2026-09-22",
    "durum": "açık",
-   "son_hareket": "2026-11-25",
+   "son_hareket": "2026-11-30",
    "kayitlar": [
     "9a2b0db963",
     "09211e119a"
@@ -1681,6 +1681,13 @@
      "kayitlar": [
       "7f9d12c760"
      ]
+    },
+    {
+     "gun": "2026-11-30",
+     "not": "OIAD, Tunuslu avukat Ayachi Hammami için tahliye kampanyası başlattı: 'komplo davası' savunma ekibine katıldıktan sonra aynı dosyada suçlanan Hammami beş yıl hapse mahkûm edildi, 2 Aralık 2025'te evinde gözaltına alındı ve 3 Eylül 2026'da Yargıtay'ın son temyizi reddetmesiyle ceza kesinleşti. Bu, dosyadaki Belarus ve Hong Kong örneklerine üçüncü bir ülke pratiği ekliyor.",
+     "kayitlar": [
+      "e408f5e73e"
+     ]
     }
    ]
   },
@@ -1742,7 +1749,7 @@
    "neden": "İstanbul ve Ankara başsavcılıklarının 'sermaye piyasası araçları hakkında spekülasyon' iddiasıyla millî güvenlik/kamu düzeni gerekçeli 8/A tedbirini ekonomistlere, gazetecilere ve bir siyasi parti kurucusuna uygulaması, engelleme rejiminin yeni bir içerik alanına genişlediğini gösteriyor. İFÖD listesinin aktif olarak güncellendiği belirtiliyor.",
    "acildi": "2026-09-23",
    "durum": "açık",
-   "son_hareket": "2026-11-24",
+   "son_hareket": "2026-11-30",
    "kayitlar": [
     "6f6f67b478"
    ],
@@ -1961,6 +1968,14 @@
      "kayitlar": [
       "8e91e7a836"
      ]
+    },
+    {
+     "gun": "2026-11-30",
+     "not": "MLSA'nın 23-29 Kasım haftalık bülteni, Ankara 1. Sulh Ceza Hâkimliği'nin 24 Kasım tarihli 2026/18061 D. İş sayılı kararıyla tarım haberciliği yapan Tarımdan Haber'in @tarimdanhaber X hesabının tamamına 5651 sayılı Kanun'un 8/A maddesi uyarınca erişim engeli getirildiğini aktarıyor. Hâkimlik, paylaşımların sayısı ve benzer niteliği nedeniyle tek tek çıkarmanın yeterli olmayacağını belirtmiş; genel yayın yönetmeni Sadettin İnan kararın paylaşımların kamu düzenini nasıl tehlikeye attığını açıklamadığını söylemiş. Karar parlamento gündemine de taşınmış (DEVA'dan Mehmet Emin Ekmen, İYİ Parti'den Şenol Sunat).",
+     "kayitlar": [
+      "cbc65cf7f7",
+      "55c1c2a0e2"
+     ]
     }
    ]
   },
@@ -2058,7 +2073,7 @@
    "alan": "AİHM başvuruları ve kararların icrası",
    "neden": "Kayıtlarda yalnızca kanunun adı ve yayım bilgisi var; içeriği bilinmiyor. Bakanlar Komitesi'nin Demirtaş–Yüksekdağ dosyasında uygulanabilirliğini sorduğu yeni düzenleme tartışmasıyla ilişkili olup olmadığı metin görülmeden belirlenemez.",
    "acildi": "2026-09-24",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-15",
    "kayitlar": [
     "2ac488c9f0"
@@ -2172,7 +2187,9 @@
       "2ac488c9f0"
      ]
     }
-   ]
+   ],
+   "kapandi": "2026-11-30",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t38",
@@ -2622,7 +2639,7 @@
    "neden": "Ulusoy hesabında engel kararı 21 Eylül, platform uygulaması 26 Eylül; karar ile uygulama arasındaki gecikme ve platformun rolü ayrı bir veri hattı oluşturuyor.",
    "acildi": "2026-09-27",
    "durum": "açık",
-   "son_hareket": "2026-11-29",
+   "son_hareket": "2026-11-30",
    "kayitlar": [
     "cbac04a267",
     "0148433813"
@@ -2788,6 +2805,14 @@
       "a70d3182b9",
       "5bd5385f92"
      ]
+    },
+    {
+     "gun": "2026-11-30",
+     "not": "MLSA bülteni 27 Kasım itibarıyla bir hafta içinde en az 37 Instagram hesabının Türkiye'den erişilemez kılındığını bildiriyor. İFÖD ise Steam örneğinde tersi bir durumu kaydediyor: 1.281 oyun sayfası hakkında sulh ceza hâkimliği kararı bulunmasına rağmen Steam bu sayfaları Türkiye'den görünmez kılmamış; yani kararın teknik olarak uygulanması platformun kendi kısıtlamasıyla aynı şey değil.",
+     "kayitlar": [
+      "cbc65cf7f7",
+      "bd2ad3bf7d"
+     ]
     }
    ]
   },
@@ -2889,7 +2914,7 @@
    "alan": "İfade ve basın özgürlüğü",
    "neden": "Yaklaşık altı aylık tutukluluğun dayanağı olan tanık beyanının, tanığın kendisi tarafından baskı altında alındığı söylenerek reddedilmesi, avukatların mesleki faaliyet nedeniyle tutulması dosyasıyla doğrudan bağlantılı. Tahliye adli kontrolle (yurt dışı yasağı) sürüyor.",
    "acildi": "2026-09-29",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-15",
    "kayitlar": [
     "e64ad63997"
@@ -2902,7 +2927,9 @@
       "84d5287434"
      ]
     }
-   ]
+   ],
+   "kapandi": "2026-11-30",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t54",
@@ -3082,7 +3109,7 @@
    "neden": "Bir ulusal haber sitesinin bütünüyle engellenmesi, 8/A ve müstehcenlik gerekçeli engel pratiğinin tek tek hesaplardan yayın kuruluşuna genişlediğini gösteriyor. Karara karşı itirazın akıbeti ve engelin kapsamı izlenmeli.",
    "acildi": "2026-10-01",
    "durum": "açık",
-   "son_hareket": "2026-11-02",
+   "son_hareket": "2026-11-30",
    "kayitlar": [
     "49a4559fff",
     "ac0df84564"
@@ -3130,6 +3157,14 @@
      "not": "T24 hesabı, İFÖD'ün Ekim 2026 engelleme dökümünde engellenen kuruluş hesapları arasında anılıyor; dosyada yeni karar bilgisi verilmiyor.",
      "kayitlar": [
       "44e97e1221"
+     ]
+    },
+    {
+     "gun": "2026-11-30",
+     "not": "MLSA bültenine göre AYM, T24 haber sitesine uygulanan erişim engeline ilişkin tedbir (geçici tedbir) talebini reddetti. Aynı dönemde AYM dört bireysel başvuruda X hesaplarına uygulanan erişim engellerinin ifade özgürlüğünü ihlal ettiğine hükmetti. Kayıtlarda bu kararların başvuru numaraları ve gerekçeleri yok.",
+     "kayitlar": [
+      "cbc65cf7f7",
+      "55c1c2a0e2"
      ]
     }
    ]
@@ -4610,12 +4645,14 @@
    "alan": "AİHM başvuruları ve kararların icrası",
    "neden": "Karar, Haziran 2021 tarihli mevzuata dayanan genel bir izleme politikasını bireyselleştirme eksikliği nedeniyle sorunlu buluyor; aynı politikaya tabi diğer mahpuslar için genel tedbir sorusu doğuruyor. Karar metni henüz dosyada yok.",
    "acildi": "2026-10-15",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-15",
    "kayitlar": [
     "d26b0b8144"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kapandi": "2026-11-30",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t111",
@@ -5434,7 +5471,7 @@
    "neden": "Google İstanbul Bilgi Teknolojileri Ltd. Şti.'nin ana sözleşmesine Google Play oyun platformu temsilciliğinin eklenmesi, 5651 rejiminin yeni bir içerik alanına yerel temsilcilik yükümlülüğüyle genişlediğini gösteriyor. Erişim engeli ve içerik kaldırma pratiğinin bu alana nasıl taşınacağı izlenmeli.",
    "acildi": "2026-10-27",
    "durum": "açık",
-   "son_hareket": "2026-11-03",
+   "son_hareket": "2026-11-30",
    "kayitlar": [
     "cb4866c6dc"
    ],
@@ -5465,6 +5502,13 @@
      "not": "Yaş doğrulama ve 15 yaş altı sosyal medya yasağının 1 Kasım'da yürürlüğe girdiği SCF tarafından da doğrulandı; oyun platformlarına ilişkin yeni uygulama verisi (Steam sayfa sayısı dışında) bu pencerede gelmedi.",
      "kayitlar": [
       "849402a59e"
+     ]
+    },
+    {
+     "gun": "2026-11-30",
+     "not": "İFÖD, Steam'de sayfası Türkiye'den engellenen oyun sayısının 1.281'e çıktığını açıkladı ve 1 Kasım 2026'da yürürlüğe giren 7578 sayılı Kanun'un 23. maddesiyle 5651'e eklenen Ek Madde 5'e atıf yaptı: günlük erişimi yüz binden fazla olan yurt dışı kaynaklı oyun platformları Türkiye'de temsilci belirlemekle yükümlü.",
+     "kayitlar": [
+      "bd2ad3bf7d"
      ]
     }
    ]
@@ -6628,12 +6672,20 @@
    "neden": "Soruşturma sermaye piyasası kurumlarından bankacılık denetim otoritesinin üst yönetimine geçti; isnatların içeriği açıklanmadı. Kamu denetim kadrolarının toplu tutuklanması merkezin malvarlığı/kayyım dosyalarıyla kesişiyor.",
    "acildi": "2026-11-09",
    "durum": "açık",
-   "son_hareket": "2026-11-09",
+   "son_hareket": "2026-11-30",
    "kayitlar": [
     "7ebbcefc7a",
     "0a49544a13"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-11-30",
+     "not": "Fon soruşturmasında yeni bir gözaltı dalgası bildirildi: 14 kişi gözaltına alındı; aralarında Altınbaş ailesinden Orkun Altınbaş ile eski BDDK Başmurakıbı Sinan Çam var. Haber, operasyonun daha önce kayyım atanan Sümer Varlık Yönetim ve bağlantılı şirketlerdeki işlemlerle ilişkilendirildiğini aktarıyor; tutuklama/sevk sonucu kayıtlarda yok.",
+     "kayitlar": [
+      "dfe4248d76"
+     ]
+    }
+   ]
   },
   {
    "id": "t194",
@@ -7446,7 +7498,7 @@
    "neden": "Resmî kaynak ile izleme kuruluşunun sayıları farklı dönem ve kapsamlara ait; engelleme hacminin doğrulanabilir bir tabana oturması için iki serinin ayrı ayrı izlenmesi gerekiyor.",
    "acildi": "2026-11-19",
    "durum": "açık",
-   "son_hareket": "2026-11-23",
+   "son_hareket": "2026-11-30",
    "kayitlar": [
     "9bf6ff538f",
     "4c95d40660"
@@ -7458,6 +7510,13 @@
      "kayitlar": [
       "c7f5fa45c3",
       "3f18d277f7"
+     ]
+    },
+    {
+     "gun": "2026-11-30",
+     "not": "MLSA'nın haftalık sayımı (bir haftada en az 37 Instagram hesabı) resmî açıklamalarla sivil izleme verileri arasındaki fark tartışmasına yeni bir dönemsel veri ekliyor; karşılaştırılacak resmî bir sayı bu pencerede yok.",
+     "kayitlar": [
+      "cbc65cf7f7"
      ]
     }
    ]
@@ -8027,8 +8086,60 @@
     "93962fc254"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t266",
+   "baslik": "Anayasa Mahkemesi'nde 9 Aralık 2026'da yapılacak başkanlık seçimi ve Kadir Özkaya'nın 22 Aralık'ta dolacak görev süresi",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "neden": "AYM'nin bireysel başvuru pratiği merkezin iç hukuk yolu ve icra dosyalarının doğrudan parçası; başkanlık değişiminin takvimi izlenmeli.",
+   "acildi": "2026-11-30",
+   "durum": "açık",
+   "son_hareket": "2026-11-30",
+   "kayitlar": [
+    "c9c4dfcffa"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t267",
+   "baslik": "İmamoğlu'nun Brüksel Özgür Üniversitesi'nden lisans diploması aldığı iddiası üzerine başlatılan savcılık soruşturması",
+   "alan": "Belçika ve AB mevzuatı",
+   "neden": "İddia bir Belçika üniversitesine ilişkin belgenin Türkiye'de noter onayına sunulmasına dayandırılıyor; Belçika makamlarından bilgi talebi doğurabilir ve İmamoğlu dosyasının AİHM boyutuyla kesişebilir.",
+   "acildi": "2026-11-30",
+   "durum": "açık",
+   "son_hareket": "2026-11-30",
+   "kayitlar": [
+    "54e30f7567"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t268",
+   "baslik": "Bank Sepah International Plc'nin BK'de administration başvurusu ve 2025'te yeniden uygulanan yaptırımların tasfiye sürecine etkisi",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "neden": "Yaptırım uygulanan bir bankanın denetimli tasfiyeye geçişi, dondurulmuş varlıkların yönetimi bakımından emsal oluşturabilir.",
+   "acildi": "2026-11-30",
+   "durum": "açık",
+   "son_hareket": "2026-11-30",
+   "kayitlar": [
+    "6f56d575e6"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t269",
+   "baslik": "Denizde müdahale pratiğinde İspanya ve Türkiye karşılaştırması: kurtarma, önleme ve geri gönderme kategorilerinin iç içe geçmesi",
+   "alan": "İade, adli yardım ve iltica",
+   "neden": "Geri göndermeme (non-refoulement) argümanlarında devlet pratiğine ilişkin akademik kaynak oluşturabilir; kayıtlarda şimdilik özet düzeyinde.",
+   "acildi": "2026-11-30",
+   "durum": "açık",
+   "son_hareket": "2026-11-30",
+   "kayitlar": [
+    "aa448eaa18"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-11-29T09:50+00:00",
- "acik": 206
+ "guncelleme": "2026-11-30T11:04+00:00",
+ "acik": 207
 }

@@ -736,6 +736,9 @@
 "baslik": "İstihbarat operatifleri tarafından tutuklanan ve sınır dışı edilen gazeteciler",
 "dil": "diger"
 },
+"05d2d0b053": {
+"dil": "tr"
+},
 "05d9d5a8cf": {
 "baslik": "StarCompliance yapay zeka uyum riski içgörülerini talep üzerine sunuyor",
 "dil": "diger",
@@ -1414,6 +1417,14 @@
 "dil": "tr"
 },
 "0aec62dfe6": {
+"dil": "tr"
+},
+"0af2188f0e": {
+"baslik": "Gdańsk Forumu İnsan Haklarını Yerel Demokrasinin Merkezine Koyuyor",
+"dil": "diger",
+"ozet": "Gdańsk Şehri ve Avrupa Dayanışması Merkezi, 3-4 Aralık tarihlerinde yerel ve bölgesel yetkililer, sivil toplum kuruluşları, insan hakları uzmanları ve diğer paydaşları 'Şehirler ve Bölgeler için İnsan Hakları Forumu 2026' etkinliğinde bir araya getirecektir."
+},
+"0afcf73cd9": {
 "dil": "tr"
 },
 "0b0f6e3d46": {
@@ -2703,6 +2714,11 @@
 "baslik": "Boran Akyildiz — KU Leuven Hukuk Fakültesi FWO Doktora Bursiyeri Haberi",
 "dil": "diger"
 },
+"14ac041094": {
+"baslik": "AI-washing ends as ISO 42001 becomes a contract must — RegTech Analyst haberi",
+"dil": "diger",
+"ozet": "Theta Lake, Dijital İletişim Yönetişimi ve Arşivleme alanında AI-native çözümler sunan ilk satıcı olarak kendini konumlandırmış ve yapay zeka şeffaflığı ile açıklanabilirliğini ISO/IEC 42001 sertifikasıyla birleştirmiştir. Şirket, AI yönetişimi konusundaki endişelerin artmasıyla birlikte, herhangi bir AI özelliği sağlayıcısının bu standarda uyması gerektiğini savunmaktadır."
+},
 "14adaaed27": {
 "dil": "tr"
 },
@@ -3417,6 +3433,9 @@
 "dil": "diger",
 "ozet": "İstanbul'daki bir mahkeme Pazartesi günü İstanbul Belediye Başkanı Ekrem İmamoğlu'nun tutukluluğuna karşı yapılan protestolardan kaynaklanan iki davada 88 kişi hakkında beraat kararı verirken, iki sanık sosyal medya paylaşımları nedeniyle hapis cezası aldı, ANKA haber ajansı bildirmiştir. İstanbul 65. Ceza Mahkemesi her iki davayı..."
 },
+"195eea2327": {
+"dil": "tr"
+},
 "196f12cc28": {
 "baslik": "Seminer 'Savaş Döneminde Yüksek Öğretim'",
 "dil": "diger"
@@ -4116,6 +4135,9 @@
 "baslik": "Düzenleyici buz dağı: kamu kurallarının sakladığı şeyler",
 "dil": "diger",
 "ozet": "Ücretli düzenleyici istihbarat hizmeti için sık yapılan bir itiraz vardır: bir düzenleyicinin web sitesinde bulunan şeyi neden satın alasınız? Akılcı bir soru. Yönetmelikler, yaptırım bildirimleri, istişare yazıları ve konuşmalar kamuya açıktır ve bunları oturum açısının arkasına koymak bunları mülkiyet yapı yapmaz."
+},
+"1f5bb70a49": {
+"dil": "tr"
 },
 "1f60b5e434": {
 "dil": "tr"
@@ -5277,6 +5299,10 @@
 "274d450b97": {
 "dil": "tr"
 },
+"275a385698": {
+"baslik": "Sürdürülebilirlik Bilgilerinin Dijital Raporlanması (CSRD) ESRS Kapsamında: Güncelleme",
+"dil": "diger"
+},
 "275af69e8b": {
 "dil": "tr"
 },
@@ -5489,6 +5515,11 @@
 "28dba4ff97": {
 "baslik": "Periyodik Birleşmiş Milletler Su Konferanslarının Kurulması :: karar /",
 "dil": "diger"
+},
+"28dc155514": {
+"baslik": "Müşterek Temyiz Kurulu DallBogg: Life and Health AD'nin EIOPA'ya Karşı Belgelere Erişim Konusundaki İtirazını Reddetti",
+"dil": "diger",
+"ozet": "Avrupa Denetim Otoriteleri'nin (EBA, EIOPA ve ESMA) Müşterek Temyiz Kurulu, Sigorta Anonim Şirketi'nin EIOPA'ya karşı belgelere erişim konusundaki başvurusunu reddetmiştir."
 },
 "28e5e26752": {
 "baslik": "Türkiye: LGBT Hakları Baskısı Hukuk Devletini Tehdit Ediyor",
@@ -6646,6 +6677,11 @@
 "dil": "diger",
 "ozet": ""
 },
+"31480cc2cd": {
+"baslik": "AB Temel Haklar Ajansı Daha Güvenli İnternet Forumuna Katılıyor",
+"dil": "diger",
+"ozet": "AB Temel Haklar Ajansı, 3 Aralık tarihinde Brüksel'de düzenlenecek olan Daha Güvenli İnternet Forumuna aktif şekilde katılacaktır."
+},
 "3167de2399": {
 "baslik": "Frank Hendrickx — KU Leuven Hukuk Fakültesi akademik kaydı",
 "dil": "diger"
@@ -7679,6 +7715,11 @@
 "dil": "diger",
 "ozet": "FRA, 23-25 Kasım'da Cenevre'de yapılacak BM İşletmeler ve İnsan Hakları Forumu'na katılacaktır. Olay, dünyadaki paydaşları bir araya toplayarak işletmeler ve insan hakları alanında temel gelişmeleri ve zorlukları tartışmaya devam etmektedir. Yayınlanma tarihi 2026-11-20T10:43:54."
 },
+"395bcfd5c2": {
+"baslik": "Finansal kazançlar üzerindeki vergi ve opt-in/opt-out ayırımının tuzağı",
+"dil": "diger",
+"ozet": "Mali adalet, katkı yeteneğine saygı duymalıdır. Hiçbir şekilde seçilmiş kişilere ayrılmış bir seçenek veya telafi yöntemi olamaz."
+},
 "395e32b76c": {
 "baslik": "Paraguay'da banka çöküşü geniş kapsamlı ceza soruşturmasını tetikledi",
 "dil": "diger",
@@ -8374,6 +8415,11 @@
 "baslik": "Brüksel Başsavcısı Julien Moinil: Düzenli Suçluluk Belçika'yı Alay Ediyor",
 "dil": "diger",
 "ozet": "Adalet Komisyonunda Brüksel'deki çatışmalar hakkında konuşan Brüksel Başsavcısı Julien Moinil ve Brüksel Başsavcılığı Genel Müdürü Frédéric Van Leeuw karanlık bir tablo sunmuşlardır. Genç Genel Müdür başbakan De Wever'ın yönetim eksikliğine işaret etmiştir. Ulusal güvenlik kurulunun eksikliğini dile getirmiştir."
+},
+"3e61c733c5": {
+"cevrilemedi": true,
+"deneme": 2,
+"dil": "diger"
 },
 "3e64623a62": {
 "baslik": "SEC'in Mali Yıl 2027 öncelikleri RegTech ve uyum için ne anlama geliyor",
@@ -10171,6 +10217,11 @@
 "dil": "diger",
 "ozet": ""
 },
+"4bafe68caf": {
+"baslik": "FCA ends tick-box client opt-outs as judgement takes over — RegTech Analyst haberi",
+"dil": "diger",
+"ozet": "Finansal Yönetmelik Otoritesi (FCA), firmaların isteğe bağlı profesyonel müşterileri kategorize etme biçiminde köklü değişiklikler yaptığını doğrulamıştır. Bu değişiklikler PS26/23 Politika Beyannamesi aracılığıyla gerçekleştirilmiş ve çıkar çatışması kuralları basitleştirilmiştir."
+},
 "4bb1464cfd": {
 "baslik": "Genel Sekreter Ürdün'den Samer Abdeljaber'i Yemen'de BM Yerleşik Koordinatörü ve İnsani Yardım Koordinatörü Olarak Atadı",
 "dil": "diger"
@@ -11135,6 +11186,10 @@
 "dil": "diger",
 "ozet": "Sınırların Dışsallaştırılması bülteni'nin bu sayısı Moritanya'da göç kontrolü için yüz milyonlarca euroluk harcamalar ve Frontex sosyal medya izleme planını ortaya koymaktadır."
 },
+"52ff91207c": {
+"baslik": "Onboarding compass - what to do and when — KU Leuven Hukuk Fakültesi personel rehberi",
+"dil": "diger"
+},
 "530d635bd3": {
 "baslik": "TAINA, dış kaynaklanan vergi işlemlerinin firmaları riske maruz bıraktığı konusunda uyarıyor",
 "dil": "diger",
@@ -11217,6 +11272,11 @@
 "53aff1c00b": {
 "baslik": "Güvenlik Konseyi 10263. toplantısının (4 Kasım 2026 Çarşamba günü) geçici gündem maddesi",
 "dil": "diger"
+},
+"53b945f95c": {
+"baslik": "Başarıyı Yeniden Düşün",
+"dil": "diger",
+"ozet": "Başarı avukatlık mesleğinde önemli bir itici güç olmakla birlikte, başarılı bir kariyer konusundaki geleneksel görüşler eleştirel bir bakış açısına değer taşımaktadır."
 },
 "53b97841b2": {
 "baslik": "COP31 Halk Gücünü Güçlendirecek, Petrol Lobisinin Sesini Değil",
@@ -11379,6 +11439,9 @@
 "baslik": "Genel Sekreter Ürdün'de kilise ayininde gerçekleştirilen terör saldırısını kınadı",
 "dil": "diger"
 },
+"54e30f7567": {
+"dil": "tr"
+},
 "54e58bfd0b": {
 "baslik": "Yaşam, Acı ve Yaşamın Değeri Üzerine",
 "dil": "diger",
@@ -11524,6 +11587,11 @@
 "baslik": "Ekvador: Yüksek Profilli ABD İade Davası Göç Kontrol Anlaşmalarının Siyasi Kullanımını ve Ekvador'un Sertleşen Politikalarını Gözler Önüne Seriyor",
 "dil": "diger",
 "ozet": "ABD'nin eski Ekvadorlu İç İşleri Bakanı Jose Serrano'yu iade etme kararı, Trump yönetiminin tartışmalı iade uygulamalarının siyasi manipülasyona karşı ne kadar savunmasız olduğunu ortaya koymaktadır. Mahkemenin Serrano'nun Ekvador'da işkenceye uğrayabileceğini tespit etmesine rağmen gerçekleşen iade, önemli bir siyasi..."
+},
+"55c1c2a0e2": {
+"baslik": "Censorship Bulletin: Nov. 23-29, 2026 — MLSA sansür raporlaması",
+"dil": "diger",
+"ozet": "Tarımsal haberleri kapsayan bir haber kuruluşu olan Tarımdan Haber'in X hesabı altı gönderi nedeniyle kapatılmıştır. Alman kamu yayın kuruluşu ZDF'nin Daltonlar suç örgütü hakkındaki belgesel programına ve kamu sözleşmeleri alan bir şirketin yöneticisini ilgilendiren dava haber raporlarına erişim de engellenmiştir."
 },
 "55c319c3ba": {
 "baslik": "ECLI:NL:RBDHA:2026:33058 — Den Haag Bölge Mahkemesi iltica kararı",
@@ -13104,6 +13172,11 @@
 "dil": "diger",
 "ozet": "Uluslararası Af Örgütü tarafından bugün yayımlanan yeni bir rapora göre, İsrail, 2023 Ekim ayından bu yana, işgal altındaki Gazze Şeridi'ndeki kadın ve kızlara, Filistinlilere karşı devam etmekte olan soykırımının ayrılmaz bir parçası olarak tekrarlayan ve birikimli zararlar vermiştir. Yaşam için Koşullar Yok: Kadınlar, Kızlar ve..."
 },
+"625b2d78af": {
+"baslik": "Nikaragua Kaybolmalar, Gözetleme ve Siyasal Katılıma Kısıtlamalar Arasında Baskıyı Pekiştiriyor",
+"dil": "diger",
+"ozet": "Bu güncelleme, Ağustos-Ekim 2026 döneminde Nikaragua'da ifade, dernek ve barışçıl toplanma özgürlükleriyle ilgili gelişmeleri kapsamaktadır. 2 Ekim 2026'de Bakanlar Konseyi Nikaragua'nın siyasal ve insan hakları krizine ilişkin bir karar kabul etmiştir."
+},
 "62704218ab": {
 "baslik": "Partnerinizi Evlilik Sözleşmesinde Tahsis Şartı Aracılığıyla Mali Açıdan Faydalı Şekilde Koruma",
 "dil": "diger",
@@ -13581,6 +13654,11 @@
 "65ef61f8aa": {
 "dil": "tr"
 },
+"661619a24e": {
+"baslik": "AB Temel Haklar Ajansı Direktörü AB Adalet ve İç İşleri Konseyi Tartışmalarına Katılıyor",
+"dil": "diger",
+"ozet": "AB Temel Haklar Ajansı Direktörü Sirpa Rautio, çocukların adaletle ilgili politika yapımında anlamlı ve kapsayıcı katılımı konusundaki AB Adalet Konseyi toplantısına katkı sunacaktır."
+},
 "6618729069": {
 "baslik": "Basın Açıklaması — 2027 LUX Seyirci Ödülü: Finalistler 25 Kasım'da Açıklanacak",
 "dil": "diger",
@@ -14020,6 +14098,11 @@
 "baslik": "Sumsub, MiniPay ağında tekrarlanan KYC kontrollerini sona erdiriyor",
 "dil": "diger",
 "ozet": "Kimlik doğrulama sağlayıcısı Sumsub, Token2049 Singapore'da Yeniden Kullanılabilir KYC Ağ Geçidini tanıtmış olup, sabit para cüzdanı MiniPay ilk canlı entegratör haline gelmiş ve kullanıcılara düzenlenmiş ortaklar ağı genelinde çalışan tek bir doğrulanmış kimlik sunmuştur. Yeni düzenleme altında MiniPay kullanıcısı kimlik doğrulamasını tamamlar..."
+},
+"69761ca3c2": {
+"baslik": "14 Temmuz 1976 Tarihli Eşlerin Karşılıklı Hak ve Yükümlülükleri ile Evlilik Mal Rejimleri Kanunu'nun 50. Yıldönümü",
+"dil": "diger",
+"ozet": "Bu yıl, evli kadının ayrımcı yasal durumuna son veren 4 Temmuz 1976 tarihli kanunun 50. yıldönümü kutlanmaktadır."
 },
 "69788857a9": {
 "baslik": "Hatayı düzeltmek",
@@ -14832,6 +14915,11 @@
 "dil": "diger",
 "ozet": "Ligue des droits humains tarafından hazırlanan rapor, Belçika'nın sivil toplum kuruluşlarını kısıtlamada Fransa'nın olumsuz örneğini takip ettiğini göstermektedir."
 },
+"6f56d575e6": {
+"baslik": "Bank Sepah International Plc'nin Konkordato Girme Niyeti",
+"dil": "diger",
+"ozet": "Bank Sepah'ın mahkemeye başvurarak konkordato (administration) talebinde bulunma niyeti hakkında bildiri. İngiltere Merkez Bankası ve İhtiyati Denetim Otoritesi (PRA) itiraz etmeyeceklerini belirtmiştir. 28 Eylül 2025 tarihinde BM yaptırımlarından sonra, 1 Kasım 2025'te Sepah için İngiltere yaptırımları yeniden uygulanmıştır."
+},
 "6f6dd2e3db": {
 "baslik": "Dorobantu Davası: Rumen mahkumu'nun hikâyesi",
 "dil": "diger",
@@ -15467,6 +15555,11 @@
 "baslik": "Estonya devlet raporlarının parçası olan ortak temel belge — Uluslararası İnsan Hakları Araçları",
 "dil": "diger"
 },
+"73e29e1868": {
+"baslik": "'Utanç verici bir uygulama': İsviçre mahkemesi tuvalete gidişlerde zaman kayıt tutmakta suçlandı",
+"dil": "diger",
+"ozet": "İsviçre'de bir saat fabrikası, çalışanlarının tuvalete gidişlerinde zaman kayıt tutmalarını zorunlu kılıyordu. Mahkeme, bu uygulamanın ayrımcı niteliğini onaylamıştır."
+},
 "73e893ad0b": {
 "baslik": "Mali Hukuk Kliniği: Ödeme Hizmetleri için Yeni Düzenleme Rejimi",
 "dil": "diger",
@@ -15537,6 +15630,11 @@
 },
 "74997f4ce6": {
 "dil": "tr"
+},
+"74aaa1d076": {
+"baslik": "The (Still) Missing Chapter — Verfassungsblog hukuk devleti analizi",
+"dil": "diger",
+"ozet": "Hukuk Devleti Kliniği, üçüncü kez, Avrupa Birliği'nin kendi hukuk devleti standartlarına uyumunu inceleyen eksik bölümü hazırlamıştır. Avrupa Birliği Adalet Divanı, yolsuzluk karşıtı, medya özgürlüğü ve şeffaflık önlemlerini desteklemiş ve iç pazarın kurallarını TEU 2. madde değerleriyle ilişkilendirmiştir."
 },
 "74afb2756a": {
 "dil": "tr"
@@ -15620,6 +15718,11 @@
 "baslik": "Türkiye 15 yaşından küçük çocukların sosyal medya kullanımını yasaklıyor",
 "dil": "diger",
 "ozet": "Yasa, sosyal medya platformlarında daha katı yaş kısıtlamalarına yönelik küresel baskı ortamında hayata geçiyor."
+},
+"75639f2dc5": {
+"baslik": "Hukuk bilgisi danışmanı (yedek sözleşme) alımı duyurusu",
+"dil": "diger",
+"ozet": "Hukuk diplomasına sahip misiniz ve bunu yararlı kılmak istiyorsanız? Infor Jeunes Federasyonu, Namur'daki hukuk bölümü içinde 3 ile 5 ay süresince yedek sözleşme kapsamında bir hukuk bilgisi danışmanı arıyor."
 },
 "7576c065d0": {
 "dil": "tr"
@@ -17055,6 +17158,9 @@
 "807128e1d2": {
 "dil": "tr"
 },
+"8080c7717e": {
+"dil": "tr"
+},
 "8088169a1e": {
 "baslik": "Kusurlu ama ileriye doğru - Hashim Thaçi ve diğer eski KLA liderleri hakkında karar",
 "dil": "diger",
@@ -17639,6 +17745,9 @@
 "84fa46d167": {
 "dil": "tr"
 },
+"85030fe392": {
+"dil": "tr"
+},
 "8504e7ce6d": {
 "dil": "tr"
 },
@@ -18054,6 +18163,11 @@
 "886c547d62": {
 "baslik": "'Emperors of Nothing' Film Gösterimi — KU Leuven Hukuk Fakültesi etkinliği",
 "dil": "diger"
+},
+"887597eb57": {
+"baslik": "Basın açıklaması — AB Parlamentosu liderler Vilnius'ta Litvanya başkanlığı önceliklerini tartışacak",
+"dil": "diger",
+"ozet": "AB Parlamentosu Başkanı Roberta Metsola ve siyasi grup liderleri, Avrupa Birliği Konseyi'nin yaklaşan Litvanya başkanlığına hazırlanmak üzere Vilnius'a gideceklerdir."
 },
 "887897bb13": {
 "dil": "tr"
@@ -18600,6 +18714,9 @@
 "baslik": "Filip Debelva — KU Leuven Hukuk Fakültesi araştırma haberi",
 "dil": "diger"
 },
+"8c5c2d4865": {
+"dil": "tr"
+},
 "8c6746673a": {
 "dil": "tr"
 },
@@ -19097,6 +19214,11 @@
 "baslik": "Liam Coleman, Finansal Ombudsman başkanlığını sürekli hale getirdi",
 "dil": "diger",
 "ozet": "Finansal Ombudsman Hizmeti, Liam Coleman'ı kalıcı başkan olarak atamıştır; bu, düzenleyicilerin tüketicilerin ve firmaların güvenebileceği bir giderim sisteminin arayışında kuruluşa istikrarlı bir liderlik sağlamıştır. Karar FCA Yönetim Kurulu tarafından alınmış ve Hazine tarafından onaylanmıştır. Coleman resmi olarak görevine başlayacaktır."
+},
+"8f948fe641": {
+"baslik": "ECLI:NL:RBDHA:2026:35515 — Den Haag Asliye Mahkemesi iltica başvurusu reddi kararına karşı itiraz",
+"dil": "diger",
+"ozet": "Bu karar, muhalefet edenin, bakanın belirli bir süre için iltica ikamet izni verme başvurusunu haksız yere reddetmesi nedeniyle açtığı itirazla ilgilidir. Mahkeme, muhalefet edenin itirazını kabul edilemez bulmuştur."
 },
 "8f9564f406": {
 "baslik": "İCJ ve ortakları: Kamboçya insan hakları ihlallerine ve sınır ötesi baskıya karşı cezasızlığa son vermeli",
@@ -20459,6 +20581,11 @@
 "dil": "diger",
 "ozet": "04 Eylül 2026 Pazar Verileri Teknoloji, veri kullanımı ve raporlama gereksinimlerinin basitleştirilmesi, Avrupa Menkul Kıymetler ve Piyasalar Otoritesi (ESMA) Veri Günü 2026'nın merkezinde olacak, 24 Kasım'da..."
 },
+"9932b2f5be": {
+"baslik": "Denizde İnsan Hakları (Birinci Bölüm): Akdeniz'de Hukuk Neyi Talep Ediyor",
+"dil": "diger",
+"ozet": "Akdeniz sıklıkla Avrupa'nın güney sınırı olarak anılmaktadır. Bu metafor siyasi olarak güçlü olmakla birlikte, hukuki açıdan eksiktir. Sınır kimin giriş yapabileceğini sorar; deniz daha temel bir soruyla başlar: kimi kurtarmak gerekir? Bu sıralamayı karıştırmak Akdeniz hukuku açısından merkezi zorluktur."
+},
 "993b2c3525": {
 "baslik": "Birleşik Krallık: İranlı gazetecileri milletlerarası baskıdan koru",
 "dil": "diger",
@@ -21143,6 +21270,9 @@
 "9e5950476e": {
 "baslik": "İsveç Veri Koruma Kurumu, Miljödata i Karlskrona'ya bilgi güvenliğini sağlamak için yetersiz teknik ve organizatif önlemler nedeniyle yaklaşık 160.000 EUR para cezası verdi",
 "dil": "diger"
+},
+"9e64e2ec09": {
+"dil": "tr"
 },
 "9e654699e9": {
 "dil": "tr"
@@ -22454,6 +22584,11 @@
 "dil": "diger",
 "ozet": "Türk mahkemeleri yolsuzluk soruşturmalarında belediyeleri hedef alan davalarında dört belediye başkanı ve bir vali yardımcısını tutuklamış, Salı günü polis eski bir belediye başkanı da dahil olmak üzere 45 kişiyi batı ilçesi İzmir'deki yeni bir operasyonda gözaltına almıştır (Türk medya raporlarına göre). Kararlar üç belediye başkanını içermektedir..."
 },
+"a8230f122c": {
+"baslik": "AiPrise adds LexisNexis data to sharpen AML screening — RegTech Analyst haberi",
+"dil": "diger",
+"ozet": "Kimlik doğrulama ve kurum kimlik doğrulama platformu AiPrise, LexisNexis Risk Solutions verilerini Mali Suç Karşıtı Tarama sistemine entegre etmiş olup, uyum takımlarına yaptırım ve Siyasi Olarak Maruz Kalan Şahıslar kontrolleri için daha güvenilir bir temel sunmaktadır."
+},
 "a8299ab7c8": {
 "baslik": "Amerika Birleşik Devletleri: Yapay Zeka Riskleri ve Sınırötesi Soruşturmalar Ortamında Avukat-İstemci Gizliliğinin Korunması",
 "dil": "diger",
@@ -22473,6 +22608,9 @@
 "ozet": "Çıkarımsal teknolojiler (mevcut verilerdeki desenlere dayalı yeni veriler çıkaran makine öğrenmesi gibi) bir 'ölçülen yardımcı program' olarak ilan edilmiştir — insanlar hakkındaki tahminleri kolaylıkla erişilebilir, kitle pazarı mal haline dönüştürmektedir. Queer insanlar için, onların..."
 },
 "a83c04f30f": {
+"dil": "tr"
+},
+"a83c472643": {
 "dil": "tr"
 },
 "a8471e6e1f": {
@@ -22708,6 +22846,11 @@
 },
 "aa38805f91": {
 "dil": "tr"
+},
+"aa448eaa18": {
+"baslik": "Denizde İnsan Hakları (İkinci Bölüm): Devletlerin Uygulamaları — İspanya ve Türkiye'den Dersler",
+"dil": "diger",
+"ozet": "Bir devlet gemisinin göçmen teknesiyle karşılaşması durumunda kurtarma, durdurma, engelleme ve geri gönderme gibi çeşitli adlandırmalar yapılabilir. Tekne çok hareket etmese de, bir kişi dakikalar içinde tüm bu aşamalardan geçebilir. Her bir kategori gerçek ve her birinin kendine özgü hukuki çıkarımları vardır."
 },
 "aa666c648f": {
 "dil": "tr"
@@ -24521,6 +24664,10 @@
 "b8dbabee88": {
 "dil": "tr"
 },
+"b8e5e08da8": {
+"baslik": "AB Temel Haklar Ajansı Vasi Olma El Kitabını Sunar",
+"dil": "diger"
+},
 "b8ecc78dd3": {
 "baslik": "Dünya Mahkemesi Myanmar Soykırım Davasında Karar Verecek",
 "dil": "diger",
@@ -25652,6 +25799,10 @@
 "dil": "diger",
 "ozet": "İşkence hukuku alanındaki temel bir soru, onu diğer zalim, insanlık dışı ve aşağılayıcı muameleden ayırt etme kriterlerini belirlemektir. Bu blog yazısı, Amerika Arası İnsan Hakları Sisteminin bu zor soruya cevap vermede nasıl katkı yapabileceğini göstermektedir. Bunun bir yolu, kurumlararası devamlılığın dikkate alınması gerekliliğidir."
 },
+"c1e6320b60": {
+"baslik": "AB Temel Haklar Ajansı Açıklayıcı Video Kampanyasını AB Kurum Ağına Sunar",
+"dil": "diger"
+},
 "c1ed50f003": {
 "baslik": "Türkiye Din İşleri Müdürlüğü, Tutuklanan Komedyen Deniz Göktaş'a Destek Veren İmamı İnceliyor",
 "dil": "diger",
@@ -25708,6 +25859,11 @@
 },
 "c22d8467c0": {
 "dil": "tr"
+},
+"c232d2a6e2": {
+"baslik": "AB Temel Haklar Ajansı Holokost Anısına Adanmış Siteler Tanıtım Konferansına Katılıyor",
+"dil": "diger",
+"ozet": "AB Temel Haklar Ajansı, Holokost anısına adanmış siteler hakkında gerçekleştirilen tanıtım konferansına katılmaktadır."
 },
 "c23be3b155": {
 "baslik": "AİHM'nin göç içtihadı hakkında yeni tematik kağıt",
@@ -26372,6 +26528,11 @@
 "c766cef045": {
 "dil": "tr"
 },
+"c766f5420e": {
+"baslik": "AB Temel Haklar Ajansı Avrupa Parlamentosu'nun 2026 Engeli Hakları Haftasına Katkıda Bulunuyor",
+"dil": "diger",
+"ozet": "AB Temel Haklar Ajansı, Parlamentonun 2026 Engeli Hakları Haftası çerçevesinde engeli kişilerin hakları konusundaki iki tartışmaya katkı sunacaktır."
+},
 "c789cbd8f2": {
 "baslik": "Muhalefet milletvekilinin 2016 darbe girişiminden sonra görevden alınan eski asker hakkında endişe duydu",
 "dil": "diger",
@@ -26442,6 +26603,9 @@
 "ozet": "Belge: 'FRA öngörü süreci metodolojisi', İngilizce, 2026."
 },
 "c7d716eb6d": {
+"dil": "tr"
+},
+"c7e1728a07": {
 "dil": "tr"
 },
 "c7e183a59a": {
@@ -26712,6 +26876,9 @@
 "baslik": "Kimlik avı: Yakın tarihli adli karar gerçekten de bankalar üzerinde baskı oluşturuyor mu?",
 "dil": "diger",
 "ozet": "Belçika bankaları, Avrupa Adalet Divanı'nın yakın tarihli kararını dar bir şekilde yorumlayabilir ve böylece geri ödeme yükümlülüklerini sınırlandırabilir."
+},
+"c9c4dfcffa": {
+"dil": "tr"
 },
 "c9d1145e52": {
 "dil": "tr"
@@ -27002,6 +27169,11 @@
 "dil": "diger",
 "ozet": "Irak ilticası, geri dönüşte ırkdaş intikamından korku. Bakan, Irak'taki ırkdaş intikamı sorunlarını haklı olarak inanılmaz saymıştır. Davacı, evliliğinin oluşturulması konusunda kısaca beyan vermiş ve ailesinin aldığı olduğu iddia edilen tehditler konusunda belirsiz şekilde beyan vermiştir. Bildirilenin inanılır kılınmadığı..."
 },
+"cbc65cf7f7": {
+"baslik": "Censorship Bulletin: Nov. 23-29, 2026 — MLSA sansür raporlaması",
+"dil": "diger",
+"ozet": "Tarımsal haberleri kapsayan bir haber kuruluşu olan Tarımdan Haber'in X hesabı altı gönderi nedeniyle kapatılmıştır. Alman kamu yayın kuruluşu ZDF'nin Daltonlar suç örgütü hakkındaki belgesel programına ve kamu sözleşmeleri alan bir şirketin yöneticisini ilgilendiren dava haber raporlarına erişim de engellenmiştir."
+},
 "cbcd2b2fc7": {
 "baslik": "BM Güvenlik Konseyi 10270. toplantısının geçici gündem maddesi, 12 Kasım 2026 Perşembe günü yapılacak",
 "dil": "diger"
@@ -27027,6 +27199,11 @@
 },
 "cbee30c16e": {
 "dil": "tr"
+},
+"cbf356ce18": {
+"baslik": "Why passing KYC no longer means a customer is legitimate — RegTech Analyst haberi",
+"dil": "diger",
+"ozet": "Mali suç hızla gelişmekte ve yeni biçimlerinden biri tamamen normal görünmeye tasarlanmıştır. 'Yeşil dolandırıcılık' olarak bilinen bu teknik, suçluların meşru müşteriler arasında gizlenmesine ve uyum kontrolleri sırasında hiçbir uyarı oluşturmadan geçmelerine izin vermektedir."
 },
 "cbf62132cf": {
 "dil": "tr"
@@ -27699,6 +27876,16 @@
 "dil": "diger",
 "ozet": "Bir avukatlık bürosunun bildiklerinin en önemli kısmı belgeleştirilmez. Bu, görüşmeler sırasında paylaşılır ancak daha sonra çoğunlukla kaybolur."
 },
+"d17eaeff59": {
+"baslik": "Belçika Merkez Bankası Başkan Yardımcısı Tom Dechaene'ye teşekkür",
+"dil": "diger",
+"ozet": "Belçika Merkez Bankası (NBB), Tom Dechaene'nin ayrılışı vesilesiyle, geçtiği on iki yıl boyunca kurumun görevlerine yaptığı katkı ve bağlılığından dolayı onu sıcak bir şekilde kutlamaktadır."
+},
+"d190d4149e": {
+"baslik": "Singapore slashes fund approval times to three months — RegTech Analyst haberi",
+"dil": "diger",
+"ozet": "Singapur Parasal İşler Otoritesi (MAS), şehir-devletin merkez bankası ve mali düzenleyicisi, revize edilmiş Toplu Yatırım Şemaları Kodu'nu yürürlüğe koyarak, perakende yatırımcıların daha geniş yeni fon ürün türlerine erişmesinin yolunu açmıştır."
+},
 "d192a95672": {
 "baslik": "6. Yıllık Pop Kültürü ve Uluslararası Hukuk Sempozyumunun Tanıtımı",
 "dil": "diger",
@@ -28270,6 +28457,10 @@
 "baslik": "Türkiye, Avrupa İnsan Hakları Mahkemesi'ndeki beklemede olan davalarda yüzde 41'i temsil ediyor",
 "dil": "diger",
 "ozet": "Türkiye ile ilgili başvurular, Ağustos ayının sonunda Avrupa İnsan Hakları Mahkemesi (AİHM) öncesinde beklemede olan tüm davaların yüzde 41'ini oluşturmuş olup, bu herhangi bir ülkeyi ilgilendiren davalar arasında önemli ölçüde en büyük orandır. Strasbourg merkezli mahkeme, 31 Ağustos itibarıyla 58.100 beklemede olan başvuriya sahip olup..."
+},
+"d5caaba057": {
+"baslik": "Antisemitizm ve Yahudi Yaşamı Üzerine Avrupa Araştırma Ağı Faaliyete Geçiyor",
+"dil": "diger"
 },
 "d5fb751c1e": {
 "baslik": "Romanya'nın ilk raporuyla ilgili sorunlar listesi :: Engelli Kişilerin Hakları Komitesi",
@@ -29149,6 +29340,9 @@
 "dil": "diger",
 "ozet": "Türk polisi Perşembe günü, mezhepçi Gülen hareketi ile bağlantısından dolayı ihraç edilen 4 eski polis ve asker personelini, ülkeyi terk etmeye hazırlandıkları iddiasıyla Babaeski'de (kuzeybatı Edirne ili) gözaltına aldı. Olay, devlet haber ajansı TRT Haber tarafından bildirilmiştir."
 },
+"dc695c1b9b": {
+"dil": "tr"
+},
 "dc74364413": {
 "dil": "tr"
 },
@@ -29649,6 +29843,9 @@
 "baslik": "ECLI:NL:RBDHA:2026:30164 — Hollanda İltica Kararı (Den Haag Asliye Mahkemesi, 13-10-2026)",
 "dil": "diger",
 "ozet": "Suriye'den iltica başvurusunun reddedilmesi. Raqqa bölgesinden gelen başvurucu. İslamî Devlet ile ilgili kişisel sorunlar tutarsız ve muğlak ifadeler nedeniyle inandırıcı olmadığı değerlendirilmiştir. Dönüşün AİHS 3. madde / Nitelik Yönergesi 15c ile çelişmediği yeterli bir şekilde gerekçelendirilmiştir. İtiraz reddedilmiştir."
+},
+"dfe4248d76": {
+"dil": "tr"
 },
 "dfe62c4828": {
 "dil": "tr"
@@ -30248,6 +30445,11 @@
 "e3fb236140": {
 "baslik": "Genel Sekreter, Frankofoni'yi ortak dili aracılığıyla barış inşa etmeye teşvik ediyor",
 "dil": "diger"
+},
+"e408f5e73e": {
+"baslik": "Ayachi Hammami — Uluslararası Avukatlar Tehlike Gözlemciliği Merkezi özgürlük kampanyası",
+"dil": "diger",
+"ozet": "Tunus Avukatları ve İnsan Hakları Savunucuları Konseyi (OIAD), Tunus avukatı ve insan hakları savunucusu Ayachi Hammami'nin tutukluluktan bir yıl öncesine doğru ilerledikçe, onun derhal ve koşulsuz serbest bırakılmasını talep eden dilekçeleri dağıtmaktadır. Hammami, onlarca yıl boyunca fikir ve aktivizm nedeniyle hakim karşısına çıkarılan kişileri savunmakla uğraşmıştır."
 },
 "e4097fe687": {
 "dil": "tr"
@@ -31069,6 +31271,11 @@
 "dil": "diger",
 "ozet": "Haber Servisleri Hukuku'nun temel reformu çekişmeli tartışmadan sonra Alman Federal Meclisi'nden geçmiştir. Yazı, tasarıda yer alan Haber Servisleri'nin yeni yapay zeka yetkilerine odaklanmaktadır. Temelde, kanun tasarısı \"Zeitenwende\" başlığı altında tartışılan hissedilen aciliyeti bir tür..."
 },
+"e9620c6398": {
+"baslik": "Uluslararası Hukukta Duygular Sempozyumu: Giriş — Opinio Juris",
+"dil": "diger",
+"ozet": "Anne Saab, Cenevre Yüksek Öğrenim Enstitüsü'nde Uluslararası Hukuk Doçenti ve İsviçre Ulusal Bilim Vakfı tarafından finanse edilen 'Uluslararası Hukukta Duygular' başlıklı bir projenin Temel Araştırmacısı'dır. Bu sempozyum, Cenevre Yüksek Öğrenim Enstitüsü'nde 4 ve 5 Kasım'da düzenlenen bir çalıştaya dayanmaktadır."
+},
 "e96be907bd": {
 "baslik": "SEC avukatı Adani ortağına karşı tıkanan FCPA davasından ayrıldı",
 "dil": "diger",
@@ -31888,6 +32095,11 @@
 "dil": "diger",
 "ozet": "Sürgündeki gazetecilere karşı ulus ötesi baskı artış göstermektedir. Mapping Media Freedom, 2020-2026 arasında 12 AB Üye Devleti ve aday ülkeler genelinde 55 saldırı kaydı tutmuştur."
 },
+"efd106cd28": {
+"baslik": "İnsan Hakları Temelli Yaklaşımla Entegrasyon ve Kapsayıcılığın Değerlendirilmesi — Ana Sonuçlar",
+"dil": "diger",
+"ozet": "AB Temel Haklar Ajansı tarafından 2026 yılında yayınlanan, insan hakları temelli bir yaklaşımla entegrasyon ve kapsayıcılığın değerlendirilmesinin ana sonuçlarını içeren rapor."
+},
 "efd4a6f6e1": {
 "baslik": "\"Müvekkilim yumruk yağmuruna maruz kalsaydı, bilançosu daha az ağır olurdu\"",
 "dil": "diger",
@@ -32299,6 +32511,11 @@
 "f268e76b95": {
 "dil": "tr"
 },
+"f27e4e792e": {
+"baslik": "Ulusal İzleme Mekanizmaları Hakkında Sivil Toplumla Tecrübe Paylaşımı",
+"dil": "diger",
+"ozet": "AB Temel Haklar Ajansı tarafından, ulusal izleme mekanizmaları hakkında sivil toplum örgütleriyle tecrübe paylaşımı konusunda düzenlenen etkinlik."
+},
 "f292d96c7b": {
 "baslik": "Trading 212, yasal uyum karışıklığını yönetmek için Cardamon'a güveniyor",
 "dil": "diger",
@@ -32657,6 +32874,11 @@
 "baslik": "Polonya: Populistler Hukuk Devletine Dönüşü Neredeyse İmkânsız Hale Getirecek Kadar Adaleti Nasıl Tuzağa Düşürdü",
 "dil": "diger",
 "ozet": "PiS, düzensiz yargı atamalarını artırarak, Donald Tusk'ın çıkması zor bir kurumsal kriz yaratmıştır. Yasanın uygulanması bugün siyasi ve yargısal kaos yaratabilir."
+},
+"f46b95aad8": {
+"baslik": "Türkiye'ye Ayrılan Milyarlarca Avro AB Tarım Yardımı Yolsuzluk İddialarının Ortasında Denetimden Kaçıyor",
+"dil": "diger",
+"ozet": "Avrupa Birliği tarafından Türkiye'deki tarım ve kırsal kalkınma projeleri için ayrılmış yüzlerce milyon avro, paranın nasıl yönetildiğini ülkenin kamu denetim kurumunun tam olarak incelemesini engelleyen saydam olmayan bir mali raporlama sistemi altında yönetilmektedir."
 },
 "f4872354c9": {
 "baslik": "Gazetecilik ve ifade özgürlüğü bülteni – 12 Ekim 2026 haftası",
@@ -33515,6 +33737,9 @@
 "dil": "diger",
 "ozet": "FRA Müdürü 21 ve 22 Eylül'de Strasbourg'daki Avrupa Konseyi'ni ziyaret edecektir. Ayrıca bkz. Avrupa Konseyi Yayın Tarihi 2026-09-09T13:52:01 Düzenleyen Avrupa Konseyi İşlem Düğmeleri Tarihler 2026-09-21T13:00:00 - 2026-09-22T13:00:00 Şehir Strasbourg Bayrak 0 Arşiv Hayır"
 },
+"fbcef546df": {
+"dil": "tr"
+},
 "fbd48aef3c": {
 "baslik": "Yapay Zeka adalet erişimini demokratikleştirebilir mi?",
 "dil": "diger",
@@ -33590,6 +33815,11 @@
 "baslik": "50 Yıl Önce Anderlecht, Standard ve Thierry Le Luron, Union'u İflastan Kurtardı",
 "dil": "diger",
 "ozet": "Tam 50 yıl önce, Ekim 1976'da Union Saint-Gilloise Adalet tarafından iflas ilan edilmiştir. Taraftarların mobilizasyonu, Belçika futbol çevresinin dayanışması ve kayyımın iyi fikirleri kulübün hayatta kalmasına yardımcı olmuştur. Küçük bir mücizelik anlatısı."
+},
+"fc50cc6234": {
+"baslik": "AB: Platform İşçi Korumaları İçin Acil Önlem Alınması",
+"dil": "diger",
+"ozet": "İnsan Hakları İzleme Örgütü, Avrupa Birliği üye devletlerinin, gig işçilerini sömürüden korumayı amaçlayan AB Platform Çalışması Yönergesi'ni uygulamaya geçmek için ulusal yasalar çıkarması konusunda acil harekete geçmesini çağırmaktadır."
 },
 "fc53ce816f": {
 "baslik": "Ankara'daki NATO zirvesi öncesi tutuklu 4 hak savunucusu 3 ay sonra serbest bırakıldı",
@@ -33668,6 +33898,11 @@
 "fcbbc9a9b4": {
 "baslik": "2026 Genel Seçimleri siyasi katılım ve insan hakları endişeleriyle karşılı",
 "dil": "diger"
+},
+"fcc93e3782": {
+"baslik": "Young investors most exposed as AI fraud reports soar — RegTech Analyst haberi",
+"dil": "diger",
+"ozet": "Finansal Yönetmelik Otoritesi (FCA), yapay zekanın yatırım dolandırıcılığını yeniden şekillendirdiğine dair bir uyarı yayımlamıştır. Araştırma, İngiltere'deki yetişkinlerin üçte birinin son 12 ayda yapay zeka destekli bir yatırım promosyonuyla karşılaştığına inandığını göstermektedir."
 },
 "fcce0ce411": {
 "baslik": "Brezilya Mahkemesi Meta'yı Basın İçeriklerini Yapay Zeka Eğitimi için Kullanmaktan Yasakladı",

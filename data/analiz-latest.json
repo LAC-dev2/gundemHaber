@@ -1,76 +1,72 @@
 {
  "sureklilik": [
   {
+   "id": "t33",
+   "durum": "hareket var",
+   "not": "MLSA'nın 23-29 Kasım haftalık bülteni, Ankara 1. Sulh Ceza Hâkimliği'nin 24 Kasım tarihli 2026/18061 D. İş sayılı kararıyla tarım haberciliği yapan Tarımdan Haber'in @tarimdanhaber X hesabının tamamına 5651 sayılı Kanun'un 8/A maddesi uyarınca erişim engeli getirildiğini aktarıyor. Hâkimlik, paylaşımların sayısı ve benzer niteliği nedeniyle tek tek çıkarmanın yeterli olmayacağını belirtmiş; genel yayın yönetmeni Sadettin İnan kararın paylaşımların kamu düzenini nasıl tehlikeye attığını açıklamadığını söylemiş. Karar parlamento gündemine de taşınmış (DEVA'dan Mehmet Emin Ekmen, İYİ Parti'den Şenol Sunat).",
+   "kayitlar": [
+    "cbc65cf7f7",
+    "55c1c2a0e2"
+   ]
+  },
+  {
    "id": "t47",
    "durum": "hareket var",
-   "not": "İFÖD, Ağustos 2026'da engellenen Haluk Levent'in 3,4 milyon takipçili ve Eylül 2026'da engellenen Mika Can Raun'un 1,7 milyon takipçili Instagram hesaplarının Instagram tarafından Türkiye'den görünmez kılındığını duyurdu. Engelleme kararı ile platformun görünmez kılma işlemi arasındaki gecikme bu iki dosyada aylarla ölçülüyor; pratiğin X dışında Instagram'da da sürdüğü tespit ediliyor.",
+   "not": "MLSA bülteni 27 Kasım itibarıyla bir hafta içinde en az 37 Instagram hesabının Türkiye'den erişilemez kılındığını bildiriyor. İFÖD ise Steam örneğinde tersi bir durumu kaydediyor: 1.281 oyun sayfası hakkında sulh ceza hâkimliği kararı bulunmasına rağmen Steam bu sayfaları Türkiye'den görünmez kılmamış; yani kararın teknik olarak uygulanması platformun kendi kısıtlamasıyla aynı şey değil.",
    "kayitlar": [
-    "a70d3182b9",
-    "5bd5385f92"
+    "cbc65cf7f7",
+    "bd2ad3bf7d"
    ]
   },
   {
-   "id": "t169",
+   "id": "t60",
    "durum": "hareket var",
-   "not": "29 Kasım 2026 tarihli Resmî Gazete'de yine başlık düzeyinde bir 'Yargı Harçları' kaydı var; içerik kayıtta belirtilmemiş. Madde, içeriği belirlenemeyen yinelenen kayıt olarak açık kalıyor.",
+   "not": "MLSA bültenine göre AYM, T24 haber sitesine uygulanan erişim engeline ilişkin tedbir (geçici tedbir) talebini reddetti. Aynı dönemde AYM dört bireysel başvuruda X hesaplarına uygulanan erişim engellerinin ifade özgürlüğünü ihlal ettiğine hükmetti. Kayıtlarda bu kararların başvuru numaraları ve gerekçeleri yok.",
    "kayitlar": [
-    "673dd445f6"
+    "cbc65cf7f7",
+    "55c1c2a0e2"
    ]
   },
   {
-   "id": "t233",
+   "id": "t149",
    "durum": "hareket var",
-   "not": "28 Kasım 2026 tarihli bir Resmî Gazete kaydı yeniden '7531 sayılı Kanun' başlığıyla geldi; metin ya da kapsam kayıtta yok.",
+   "not": "İFÖD, Steam'de sayfası Türkiye'den engellenen oyun sayısının 1.281'e çıktığını açıkladı ve 1 Kasım 2026'da yürürlüğe giren 7578 sayılı Kanun'un 23. maddesiyle 5651'e eklenen Ek Madde 5'e atıf yaptı: günlük erişimi yüz binden fazla olan yurt dışı kaynaklı oyun platformları Türkiye'de temsilci belirlemekle yükümlü.",
    "kayitlar": [
-    "116facc78c"
+    "bd2ad3bf7d"
    ]
   },
   {
-   "id": "t159",
+   "id": "t193",
    "durum": "hareket var",
-   "not": "Solidarity with OTHERS, cezaevindeki kadınlara ilişkin serisinde 'Pregnant Women in Prisons – Esma Bozgeyik' başlıklı yeni bir dosya yayımladı. Kayıtta yalnızca başlık düzeyinde bilgi var; dosyanın içeriği, tutulma yeri ve sağlık erişimi ayrıntıları görünmüyor.",
+   "not": "Fon soruşturmasında yeni bir gözaltı dalgası bildirildi: 14 kişi gözaltına alındı; aralarında Altınbaş ailesinden Orkun Altınbaş ile eski BDDK Başmurakıbı Sinan Çam var. Haber, operasyonun daha önce kayyım atanan Sümer Varlık Yönetim ve bağlantılı şirketlerdeki işlemlerle ilişkilendirildiğini aktarıyor; tutuklama/sevk sonucu kayıtlarda yok.",
    "kayitlar": [
-    "b2c3287480"
+    "dfe4248d76"
    ]
   },
   {
-   "id": "t243",
+   "id": "t31",
+   "durum": "hareket var",
+   "not": "OIAD, Tunuslu avukat Ayachi Hammami için tahliye kampanyası başlattı: 'komplo davası' savunma ekibine katıldıktan sonra aynı dosyada suçlanan Hammami beş yıl hapse mahkûm edildi, 2 Aralık 2025'te evinde gözaltına alındı ve 3 Eylül 2026'da Yargıtay'ın son temyizi reddetmesiyle ceza kesinleşti. Bu, dosyadaki Belarus ve Hong Kong örneklerine üçüncü bir ülke pratiği ekliyor.",
+   "kayitlar": [
+    "e408f5e73e"
+   ]
+  },
+  {
+   "id": "t232",
+   "durum": "hareket var",
+   "not": "MLSA'nın haftalık sayımı (bir haftada en az 37 Instagram hesabı) resmî açıklamalarla sivil izleme verileri arasındaki fark tartışmasına yeni bir dönemsel veri ekliyor; karşılaştırılacak resmî bir sayı bu pencerede yok.",
+   "kayitlar": [
+    "cbc65cf7f7"
+   ]
+  },
+  {
+   "id": "t182",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t227",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t246",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t226",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t262",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t261",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t186",
+   "id": "t42",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
@@ -82,31 +78,61 @@
    "kayitlar": []
   },
   {
-   "id": "t33",
+   "id": "t127",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t74",
+   "id": "t146",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t232",
+   "id": "t248",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t257",
+   "id": "t120",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t258",
+   "id": "t15",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t185",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t236",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t265",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t169",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t233",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
@@ -128,299 +154,412 @@
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
+  },
+  {
+   "id": "t226",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t227",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t246",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t242",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t186",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t261",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t262",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t263",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   }
  ],
  "yeni_takip": [
   {
-   "baslik": "Tahir Elçi'nin 28 Kasım 2015'te öldürülmesine ilişkin dosyanın 11. yılında etkili soruşturma durumu",
-   "alan": "AİHM başvuruları ve kararların icrası / etkili soruşturma",
-   "neden": "İHOP'un 28 Kasım 2026 tarihli açıklaması dosyayı yıl dönümünde yeniden gündeme getirdi; kayıtta yalnızca anma düzeyinde bilgi var, yargısal seyir belirsiz. Avukat güvenliği ve etkili soruşturma yükümlülüğü merkezin izlediği başlıklarla doğrudan bağlantılı.",
+   "baslik": "Anayasa Mahkemesi'nde 9 Aralık 2026'da yapılacak başkanlık seçimi ve Kadir Özkaya'nın 22 Aralık'ta dolacak görev süresi",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "neden": "AYM'nin bireysel başvuru pratiği merkezin iç hukuk yolu ve icra dosyalarının doğrudan parçası; başkanlık değişiminin takvimi izlenmeli.",
    "kayitlar": [
-    "93962fc254"
+    "c9c4dfcffa"
+   ]
+  },
+  {
+   "baslik": "İmamoğlu'nun Brüksel Özgür Üniversitesi'nden lisans diploması aldığı iddiası üzerine başlatılan savcılık soruşturması",
+   "alan": "Belçika ve AB mevzuatı",
+   "neden": "İddia bir Belçika üniversitesine ilişkin belgenin Türkiye'de noter onayına sunulmasına dayandırılıyor; Belçika makamlarından bilgi talebi doğurabilir ve İmamoğlu dosyasının AİHM boyutuyla kesişebilir.",
+   "kayitlar": [
+    "54e30f7567"
+   ]
+  },
+  {
+   "baslik": "Bank Sepah International Plc'nin BK'de administration başvurusu ve 2025'te yeniden uygulanan yaptırımların tasfiye sürecine etkisi",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "neden": "Yaptırım uygulanan bir bankanın denetimli tasfiyeye geçişi, dondurulmuş varlıkların yönetimi bakımından emsal oluşturabilir.",
+   "kayitlar": [
+    "6f56d575e6"
+   ]
+  },
+  {
+   "baslik": "Denizde müdahale pratiğinde İspanya ve Türkiye karşılaştırması: kurtarma, önleme ve geri gönderme kategorilerinin iç içe geçmesi",
+   "alan": "İade, adli yardım ve iltica",
+   "neden": "Geri göndermeme (non-refoulement) argümanlarında devlet pratiğine ilişkin akademik kaynak oluşturabilir; kayıtlarda şimdilik özet düzeyinde.",
+   "kayitlar": [
+    "aa448eaa18"
    ]
   }
  ],
- "birincil_notlar": [
+ "birincil_notlar": [],
+ "baslik": "AYM, X hesabı engellerinde dört ihlal kararı verdi; T24'te tedbir talebini reddetti",
+ "brifing": "Pencerenin merkezle ilgili ağırlığı ifade özgürlüğü alanında: MLSA'nın 23-29 Kasım haftalık bülteni AYM'nin dört bireysel başvuruda X hesabı engellerini ihlal saydığını, buna karşılık T24 dosyasında tedbir talebini reddettiğini aktarıyor [cbc65cf7f7]. Aynı hafta Tarımdan Haber'in X hesabının tamamı 8/A ile engellenmiş, en az 37 Instagram hesabı Türkiye'den erişilemez kılınmış [cbc65cf7f7]. İFÖD, Steam'de engellenen oyun sayfası sayısını 1.281 olarak açıkladı; bir ayda %67 artış [bd2ad3bf7d]. Mali alanda fon soruşturmasında 14 kişilik yeni bir gözaltı dalgası bildirildi ve soruşturma eski bir BDDK başmurakıbına uzandı [dfe4248d76]. Bu pencerede AİHM karar metni gelmedi; Türkiye kaynaklı AİHM dosyalarında yeni kayıt yok. Kayıtların önemli bölümü merkezin alanları dışında kalan Hollanda yerel haberleri ve mali düzenleme duyuruları.",
+ "one_cikanlar": [
   {
-   "itemid": "001-253649",
-   "baslik": "Açlık grevindeki iki ihraç kamu görevlisinin tutukluluk koşulları ve tutuklamanın hukuka uygunluğu",
-   "maddeler": [
-    "2",
-    "2-1",
-    "3",
-    "5-1",
-    "5-3",
-    "15",
-    "35",
-    "41"
+   "baslik": "AYM dört bireysel başvuruda X hesabı engellerini ihlal saydı, T24'te tedbir talebini reddetti",
+   "alan": "İfade ve basın özgürlüğü",
+   "neden_onemli": "Engelleme kararlarına karşı iç hukuk yolunun etkililiği merkezin hem AİHM başvurularında hem de T24 dosyasında (t60) dayandığı tartışma. Aynı kurumun bir yandan ihlal tespit edip diğer yandan derdest bir dosyada tedbir talebini reddetmesi, giderimin zamanlaması sorununu gösteriyor. Kararların numaraları ve gerekçeleri kayıtlarda yok.",
+   "yenilik": "İlk kez: T24 dosyasında AYM'nin tedbir talebini reddettiği ve dört X başvurusunda ihlal bulduğu bu pencerede bildirildi.",
+   "ayrintilar": [
+    "MLSA Free Web haftalık bülteni, 23-29 Kasım 2026 dönemi",
+    "AYM: T24 haber sitesine erişim engeline ilişkin tedbir talebi reddedildi",
+    "AYM: dört bireysel başvuruda X hesabı engellerinin ifade özgürlüğünü ihlal ettiğine karar verildi"
    ],
-   "ne_dedi": "Mahkeme md. 2 bakımından ihlal bulmadı; her iki başvurucuya tutukluluk sırasında yeterli tıbbi yardım ve bakım sağlandığını, birinci başvurucunun özel sağlık ihtiyaçlarının makul ölçüde karşılandığını saptadı. İkinci başvurucu yönünden Numune Hastanesi yoğun bakım ünitesi ve hastane cezaevi koğuşunda 26 Eylül–1 Aralık 2017 arasındaki maddi koşullar için md. 3 ihlali kurdu; aynı dönem için md. 2'nin ayrıca incelenmesine gerek görmedi. Her iki başvurucu bakımından md. 5/1 ve 5/3 ihlali saptandı. Manevi tazminat olarak birinci başvurucuya 12.500 avro, ikinci başvurucuya 16.300 avro, kararın md. 44/2 uyarınca kesinleşmesinden itibaren üç ay içinde ödenmek üzere hükmedildi.",
-   "merkez_icin": "Karar, 15 Temmuz 2016 sonrası ihraçları protesto bağlamındaki tutukluluklarda hem md. 5 hem de hastane/yoğun bakım koşulları üzerinden md. 3 değerlendirmesini birlikte yapıyor; mahpus sağlığı dosyalarında koşulların kümülatif değerlendirilmesi ölçütü bakımından dayanak oluşturur. Ödeme süresi üç ay olduğundan icra takibi kesinleşme tarihine bağlı.",
-   "haberle_fark": "Elimizdeki metinde md. 3 ihlali açıkça Numune Hastanesi dönemine (26 Eylül–1 Aralık 2017) ilişkin kuruluyor; başlık bölümü Sincan Cezaevi ve cezaevi hastanesi koşullarının md. 2 veya 3 ile bağdaşmadığına dair delil bulunmadığını söylüyor. Önceki brifinglerde 'md. 3 ihlali iki ayrı tutulma dönemi için kuruldu' biçiminde aktarım yapılmıştı; metin alıntısı bu noktada kesik olduğundan iki dönem okuması doğrulanmıyor."
+   "mekanizma": "AYM bireysel başvuru; 5651 s. Kanun",
+   "karsi_okuma": "Kayıtlar ihlal kararlarının hangi hesaplara, hangi tarihli engellere ilişkin olduğunu ve tazminat/giderim içerip içermediğini göstermiyor; AYM'nin T24'te esasa ilişkin bir görüş açıkladığı da söylenemez.",
+   "kayitlar": [
+    "cbc65cf7f7",
+    "55c1c2a0e2"
+   ],
+   "guven": "orta"
   },
   {
-   "itemid": "001-253529",
-   "baslik": "Tutuklamada makul şüphe yokluğu nedeniyle md. 5/1 ihlali (Harun Bulut)",
-   "maddeler": [
-    "5-1",
-    "5-1-c",
-    "41"
+   "baslik": "Tarımdan Haber'in X hesabının tamamı altı paylaşım nedeniyle 8/A ile engellendi; haftada en az 37 Instagram hesabı erişilemez",
+   "alan": "İfade ve basın özgürlüğü",
+   "neden_onemli": "Hesabın tümüne yönelik engelin 'paylaşımların sayısı ve benzer niteliği' gerekçesiyle kurulması, t33'teki toplu 8/A pratiğinin tematik haberciliğe (tarım) yayıldığını gösteriyor. Karar milletvekilleri tarafından meclis gündemine taşınmış; bu, iç hukukta itiraz dışında siyasi bir denetim kanalının da işletildiğini gösteriyor.",
+   "yenilik": "İlk kez: 24 Kasım tarihli 2026/18061 D. İş sayılı karar ve haftalık 37 Instagram hesabı sayımı bu pencerede geldi.",
+   "ayrintilar": [
+    "Ankara 1. Sulh Ceza Hâkimliği, 24 Kasım 2026, 2026/18061 D. İş, 5651 md. 8/A",
+    "Altı paylaşım gerekçe gösterildi; hesabın tamamı engellendi",
+    "Tarımdan Haber itiraz etti, @tarimdanhabertr hesabından yayına devam ediyor",
+    "24 Kasım: Sol Parti Eskişehir il örgütünün hesabına engel; karar mercii ve gerekçe açıklanmadı",
+    "27 Kasım itibarıyla bir hafta içinde en az 37 Instagram hesabı Türkiye'den erişilemez",
+    "ZDF'nin Daltonlar belgeseline ve kamu ihalesi alan bir şirket yöneticisinin yargılanmasına ilişkin habere erişim engeli"
    ],
-   "ne_dedi": "Komite, başvurucunun ilk tutuklanması sırasında suç işlediğine dair makul şüphe bulunmadığı gerekçesiyle md. 5/1 ihlali saptadı ve md. 5'in kalan şikâyetlerini Turan ve diğerleri'ne atıfla incelemedi. Başvurucunun 144.000 avro manevi, 44.465 avro maddi tazminat ve 2.000 avro masraf talebine karşılık maddi tazminat talepleri reddedildi; manevi tazminat ile masrafları kapsayan toplu 5.000 avro ödenmesine hükmedildi, ödeme süresi üç ay.",
-   "merkez_icin": "Turan ve diğerleri çizgisindeki md. 5 grubunda toplu 5.000 avro giderim pratiğini sürdüren bir örnek; aynı tarihli kararlarla birlikte giderimin dosyadan dosyaya farklılaştığını gösteriyor.",
-   "haberle_fark": ""
+   "mekanizma": "5651 s. Kanun md. 8/A",
+   "karsi_okuma": "Engellenen 37 Instagram hesabının kimliği, dayanak kararlar ve bunların gazetecilikle ilgisi kayıtlarda yok; sayı tek bir izleme kuruluşunun sayımına dayanıyor.",
+   "kayitlar": [
+    "cbc65cf7f7",
+    "55c1c2a0e2"
+   ],
+   "guven": "orta"
   },
   {
-   "itemid": "001-253530",
-   "baslik": "Hâkim/savcı statüsündeki başvurucunun tutuklanmasında kanunilik: md. 5/1 ihlali, tazminat yok (Aydın Akgül)",
-   "maddeler": [
-    "5-1",
-    "15",
-    "41"
+   "baslik": "Steam'de engellenen oyun sayfası sayısı 1.281'e çıktı, bir ayda %67 artış",
+   "alan": "İfade ve basın özgürlüğü",
+   "neden_onemli": "Sulh ceza hâkimliklerinin içerik engelleme pratiğinin oyun platformlarına ölçekli biçimde yayıldığını belgeliyor ve t149'daki 1 Kasım düzenlemesinin uygulama bağlamını veriyor. İFÖD, kararların teknik olarak uygulanmasının platformun içeriği Türkiye'den görünmez kılmasıyla aynı şey olmadığını ayrıca vurguluyor; bu ayrım t47'deki tartışmanın ters örneği.",
+   "yenilik": "28 Ekim'deki 767 sayısı 1.281'e çıktı (%67 artış) ve 1 Kasım'da yürürlüğe giren Ek Madde 5 ilk kez bu sayımla birlikte değerlendirildi.",
+   "ayrintilar": [
+    "27 Ağustos 2026: 45 oyun sayfası; 25 Eylül: 255; 28 Ekim: 767; 29 Kasım: 1.281",
+    "1.281 oyunun 1.276'sı (%99,6) Steam'in yetişkin içerik sınıflandırmasında en az bir kategoride",
+    "LGBTİ+ etiketi 321 oyunda bulunuyor, normalize ağırlık sıralamasında 18. sırada",
+    "7578 s. Kanun md. 23 ile 5651'e eklenen Ek Madde 5, 1 Kasım 2026'da yürürlükte: günlük erişimi 100 binden fazla yurt dışı kaynaklı oyun platformlarına temsilci zorunluluğu",
+    "Steam engellenen sayfaları Türkiye'den görünmez kılmadı"
    ],
-   "ne_dedi": "Mahkeme, 2802 sayılı Kanun'un sağladığı güvencelerden yoksun bırakılmayı belirleyici görerek ilk tutukluluğun kanunda öngörülen usule uygun olmadığını ve md. 5/1'in ihlal edildiğini saptadı. Türkiye'nin md. 15 derogasyonu bağlamsal unsur olarak dikkate alındı, ancak tedbirin durumun gerektirdiği ölçüde kesinlikle zorunlu olmadığı sonucuna varıldı. Başvurucu süresi içinde adil tazmin talebi sunmadığı için herhangi bir tutara hükmedilmedi.",
-   "merkez_icin": "İhlal tespit edilmesine karşın usuli nedenle giderimsiz kalan dosya tipi; md. 46 yeniden yargılama yolunun giderimin tek aracı hâline geldiği durumlar için örnek.",
-   "haberle_fark": ""
+   "mekanizma": "5651 s. Kanun Ek Madde 5; sulh ceza engelleme",
+   "karsi_okuma": "Sayım tek bir izleme projesinin (EngelliWeb) tespitine dayanıyor; kararların mercileri, tarihleri ve gerekçeleri kayıtlarda tek tek yok. Engellerin yeni düzenlemeden kaynaklandığı da doğrulanmış değil.",
+   "kayitlar": [
+    "bd2ad3bf7d"
+   ],
+   "guven": "orta"
   },
   {
-   "itemid": "001-253531",
-   "baslik": "Üç başvurunun birleştirildiği md. 5/1 ihlali ve kişi başına 5.000 avro (Bakırcı ve diğerleri)",
-   "maddeler": [
-    "5-1",
-    "5-1-c",
-    "41"
+   "baslik": "Fon soruşturmasında 14 gözaltı: Orkun Altınbaş ve eski BDDK başmurakıbı Sinan Çam",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "neden_onemli": "Soruşturmanın daha önce kayyım atanan Sümer Varlık Yönetim ve bağlantılı şirketlerdeki işlemlere bağlanması, t193 ve t248'deki kayyım/el koyma zincirini sürdürüyor. Denetim otoritesi mensuplarının şüpheli konumuna geçmesi, dosyanın idari denetim boyutunu da içine aldığını gösteriyor.",
+   "yenilik": "t193'te 9 Kasım'dan bu yana ilk hareket: yeni bir gözaltı dalgası ve isim listesi bildirildi.",
+   "ayrintilar": [
+    "14 kişi gözaltında",
+    "Gözaltındakiler arasında Altınbaş ailesinden Orkun Altınbaş ve eski BDDK Başmurakıbı Sinan Çam",
+    "Operasyonun daha önce kayyım atanan Sümer Varlık Yönetim ve bağlantılı şirketlerdeki işlemlerle ilişkilendirildiği belirtiliyor"
    ],
-   "ne_dedi": "Mahkeme başvuruları birleştirdi ve ilk tutuklanma anında makul şüphe bulunmaması nedeniyle md. 5/1 ihlali saptadı. Maddi tazminat talepleri Turan ve diğerleri gerekçesiyle reddedildi; her bir başvurucuya manevi tazminat ile masrafları kapsayan 5.000 avro, üç ay içinde ödenmek üzere hükmedildi. Ekli tabloda Recep Bakırcı, Nalan Can ve Mecit Özgül adları yer alıyor.",
-   "merkez_icin": "Aynı tarihli Bulut ve Akgül kararlarıyla birlikte üç farklı giderim sonucunu gösteren seride yer alıyor; icra takibinde ödeme sürelerinin ayrı ayrı izlenmesi gerekiyor.",
-   "haberle_fark": ""
+   "mekanizma": "Kayyım atama; mali suç soruşturması",
+   "karsi_okuma": "Tek kaynaklı haber; savcılık duyurusu, isnat edilen suç, gözaltı kararının mercii ve sevk sonucu kayıtlarda yok. Gözaltıların önceki 455 şüpheli operasyonuyla aynı dosya olduğu doğrulanmış değil.",
+   "kayitlar": [
+    "dfe4248d76"
+   ],
+   "guven": "düşük"
   },
   {
-   "itemid": "001-253532",
-   "baslik": "Cezaevinde mektup denetimi nedeniyle md. 8 ihlali, manevi tazminat yerine ihlal tespiti (Peksak)",
-   "maddeler": [
-    "8",
-    "8-1",
-    "41"
+   "baslik": "AYM'de başkanlık seçimi 9 Aralık'ta yapılacak",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "neden_onemli": "Merkezin icra dosyalarında AYM kararlarının uygulanması (t226, t247) ve bireysel başvuru pratiği merkezî yer tutuyor; başkanlık değişiminin takvimi bu nedenle izlenmeli.",
+   "yenilik": "İlk kez: seçim tarihi ve Kadir Özkaya'nın görev süresinin bitiş tarihi bu pencerede duyuruldu.",
+   "ayrintilar": [
+    "Seçim 9 Aralık 2026'da yapılacak",
+    "Başkan Kadir Özkaya'nın görev süresi 22 Aralık 2026'da doluyor"
    ],
-   "ne_dedi": "Mahkeme, başvurucuya gönderilen ilk mektup bakımından başvuruyu kabul edilebilir, ikinci mektup bakımından kabul edilemez buldu ve ilk mektuba ilişkin md. 8 ihlali saptadı; müdahalenin kötüye kullanıma karşı gerekli güvencelerle çevrelenmediğini, 'demokratik bir toplumda gerekli' olmadığını belirtti. 50.000 avroluk manevi tazminat talebi karşısında ihlal tespitinin başlı başına adil tazmin oluşturduğuna hükmetti; masraflar için 250 avro ödenmesine karar verdi.",
-   "merkez_icin": "Cezaevi yazışma denetimi dosyalarında ihlal tespitinin parasal giderim yerine geçtiği örnek; icra takibinde ödeme kalemi 250 avro ile sınırlı.",
-   "haberle_fark": ""
+   "mekanizma": "AYM başkanlık seçimi",
+   "karsi_okuma": "Adaylar ve seçimin dosya pratiğine etkisi hakkında kayıtlarda bilgi yok; kurumsal yönelim değişeceği çıkarımı yapılamaz.",
+   "kayitlar": [
+    "c9c4dfcffa"
+   ],
+   "guven": "orta"
   },
   {
-   "itemid": "001-253534",
-   "baslik": "Milletvekili seçilen avukatın AYM kararlarına rağmen tutulmaya devam edilmesi (Can Atalay)",
-   "maddeler": [
-    "5-1",
-    "5-1-a",
-    "5-4",
-    "P1-3",
-    "18",
-    "46",
-    "41"
+   "baslik": "İmamoğlu'nun Brüksel Özgür Üniversitesi diploması iddiası üzerine savcılık soruşturması",
+   "alan": "Belçika ve AB mevzuatı",
+   "neden_onemli": "İddia, Belçika'daki bir üniversiteden alındığı öne sürülen 2 Temmuz 2026 tarihli belgenin Türkçe tercümesinin 25 Kasım'da Ankara'da noter onayına sunulmasına dayandırılıyor; Belçika makamlarına yönelik bir bilgi/adli yardım talebi doğurabilir.",
+   "yenilik": "İlk kez: diploma iddiası ve savcılık soruşturması bu pencerede kayda geçti.",
+   "ayrintilar": [
+    "İstanbul Üniversitesi diplomasının iptali Danıştay'ca onanmıştı",
+    "İddiaya konu belge 2 Temmuz 2026 tarihli, Türkçe tercümesi 25 Kasım'da Ankara'da noter onayından geçirilmiş",
+    "Savcılık soruşturma başlattı"
    ],
-   "ne_dedi": "Mahkeme, AYM'nin lehe kararlarına rağmen Yargıtay'ın tahliye talebini reddetmesiyle süren tutukluluğun ne 'hukuki' ne de 'kanunda öngörülen usule uygun' olduğunu saptayarak md. 5/1 ihlali kurdu; AYM kararlarının uygulanmamasından doğan denetimsizlik nedeniyle md. 5/4 ihlali buldu ve bu tespiti davanın özel koşullarıyla sınırladı. 1 No'lu Protokol md. 3 bakımından da ihlal saptandı. Karşı oy yazısından, çoğunluğun md. 18 bakımından ihlal bulduğu ve md. 46 altında tespitte bulunduğu, karşı oy veren yargıcın Merabishvili ölçütleri gereği gizli saik ispatını yeterli görmediği anlaşılıyor.",
-   "merkez_icin": "AYM kararlarının uygulanmaması sorununu md. 5/4 ve md. 46 üzerinden kuran bu karar, merkezin AYM ihlal kararlarının infazı dosyalarında doğrudan dayanak oluşturur. Elimizdeki alıntıda md. 41 kapsamında hükmedilen tutar görünmüyor.",
-   "haberle_fark": ""
+   "mekanizma": "Savcılık soruşturması; belgede sahtecilik isnadı",
+   "karsi_okuma": "Belgenin gerçekliği, üniversitenin açıklaması ve soruşturmanın isnadı kayıtlarda yok; iddia haber düzeyinde.",
+   "kayitlar": [
+    "54e30f7567"
+   ],
+   "guven": "düşük"
   }
  ],
- "baslik": "İFÖD: Ağustos ve Eylül'de engellenen iki Instagram hesabı Türkiye'den görünmez kılındı",
- "brifing": "Pencerede merkezin çekirdek alanlarına giren yeni kayıt sayısı beşte kaldı; bunların ikisi içeriği belirlenemeyen Resmî Gazete başlıkları. Tek somut yeni veri, İFÖD'ün Ağustos ve Eylül 2026'da erişime engellenen iki Instagram hesabının platform tarafından Türkiye'den görünmez kılındığını duyurması; bu, engelleme kararı ile platform uygulaması arasındaki gecikmeyi izleyen dosyayı X dışına, Instagram'a taşıyor. Solidarity with OTHERS cezaevindeki kadınlar serisinde yeni bir dosya açtı, ancak kayıt başlık düzeyinde. AİHM cephesinde bu pencerede yeni karar kaydı yok; elimizdeki altı birincil metin daha önce değerlendirilen 17 ve 24 Kasım tarihli kararlar olup, Özakça ve Gülmen metni md. 3 ihlalinin kapsamı bakımından önceki ikincil aktarımla tam örtüşmüyor. Günün ağırlığı düşük olduğundan Can Atalay kararının icrası dosyası derinleştirildi.",
- "one_cikanlar": [],
  "alan_notlari": [
   {
    "alan": "İfade ve basın özgürlüğü",
    "durum": "hareketli",
-   "not": "İFÖD, Haluk Levent'in 3,4 milyon ve Mika Can Raun'un 1,7 milyon takipçili Instagram hesaplarının Türkiye'den görünmez kılındığını duyurdu; engeller sırasıyla Ağustos ve Eylül 2026'da konulmuştu. Bir önceki kayıtta İFÖD son bir haftada toplam takipçisi 2,5 milyonu aşan en az 37 Instagram hesabının görünmez kılındığını bildirmişti.",
+   "not": "Haftalık izleme verileri üç koldan geldi: AYM'nin dört X başvurusunda ihlal kararı ve T24'te tedbir reddi, Tarımdan Haber'in hesabına 8/A engeli ve haftada en az 37 Instagram hesabı, Steam'de 1.281 oyun sayfası. Engel kararlarının gerekçelendirilmemesi her üç kayıtta da tekrarlanan tema.",
    "kayitlar": [
-    "a70d3182b9",
-    "5bd5385f92"
+    "cbc65cf7f7",
+    "55c1c2a0e2",
+    "bd2ad3bf7d"
    ]
   },
   {
-   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı (mahpus sağlığı)",
-   "durum": "olağan",
-   "not": "Solidarity with OTHERS, cezaevindeki hamile kadınlar serisinde Esma Bozgeyik dosyasını yayımladı; kayıt yalnızca başlık düzeyinde, içerik ve kurum bilgisi yok.",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "durum": "hareketli",
+   "not": "Fon soruşturmasında 14 gözaltı bildirildi, aralarında eski bir BDDK başmurakıbı var [dfe4248d76]. Ayrıca FCA, BM yaptırımlarının 28 Eylül 2025'te uygulanması ve BK yaptırımlarının 1 Ekim 2025'te yeniden yürürlüğe girmesinin ardından Bank Sepah International Plc'nin administration başvurusuna itiraz edilmeyeceğini duyurdu [6f56d575e6].",
    "kayitlar": [
-    "b2c3287480"
+    "dfe4248d76",
+    "6f56d575e6"
    ]
   },
   {
-   "alan": "Mevzuat izleme (çok alanlı)",
+   "alan": "İade, adli yardım ve iltica",
    "durum": "olağan",
-   "not": "29 Kasım tarihli Resmî Gazete'de 'Yargı Harçları', 28 Kasım tarihli kayıtta '7531 sayılı Kanun' başlıkları içerikleri belirtilmeden yeniden geldi. Bu başlıkların kapsamı hâlâ kayıtlardan çıkarılamıyor.",
+   "not": "Rechtbank Den Haag'ın 8 Ekim 2026 tarihli ECLI:NL:RBDHA:2026:35515 (NL26.13409-V) kararı yayımlandı: iltica başvurusunun reddine karşı açılan davanın usulden reddine yönelik verzet (itiraz) yolu işletilmiş; kayıtta yalnızca özet düzeyinde bilgi var. Ayrıca Oxford Human Rights Hub, İspanya ve Türkiye'nin denizde kurtarma/önleme/geri gönderme pratiğini karşılaştıran ikinci bölümü yayımladı.",
    "kayitlar": [
-    "673dd445f6",
-    "116facc78c",
-    "7cb2c2bbe4"
-   ]
-  },
-  {
-   "alan": "İnsan hakları savunucuları / avukat hakları",
-   "durum": "olağan",
-   "not": "İHOP, Tahir Elçi'nin 28 Kasım 2015'te Diyarbakır'da öldürülmesinin yıl dönümünde basın açıklaması yayımladı; kayıt açıklama düzeyinde, dosyanın yargısal seyrine ilişkin bilgi içermiyor.",
-   "kayitlar": [
-    "93962fc254"
+    "8f948fe641",
+    "aa448eaa18"
    ]
   },
   {
    "alan": "AİHM başvuruları ve kararların icrası",
-   "durum": "sessiz",
-   "not": "Bu pencerede yeni AİHM kaydı yok. Elimizdeki altı birincil karar metni (17 ve 24 Kasım tarihli) daha önce değerlendirildi; notları birincil belgeler bölümünde güncellendi.",
+   "durum": "olağan",
+   "not": "Bu pencerede yeni AİHM karar metni gelmedi. İç hukukta AYM'nin 9 Aralık'taki başkanlık seçimi duyuruldu [c9c4dfcffa]; AYM ayrıca konkordato tedbirine itiraz edilememesine ilişkin düzenlemeyi iptal etti [3e61c733c5].",
    "kayitlar": [
-    "001-253649",
-    "001-253534"
+    "c9c4dfcffa",
+    "3e61c733c5"
+   ]
+  },
+  {
+   "alan": "İfade ve basın özgürlüğü / avukat hakları",
+   "durum": "olağan",
+   "not": "OIAD, Tunuslu avukat Ayachi Hammami için tahliye kampanyası başlattı; 2 Aralık 2025'ten beri tutuklu, cezası 3 Eylül 2026'da Yargıtay'ın temyiz reddiyle kesinleşti.",
+   "kayitlar": [
+    "e408f5e73e"
+   ]
+  },
+  {
+   "alan": "Belçika ve AB mevzuatı",
+   "durum": "olağan",
+   "not": "FRA entegrasyon ve kapsayıcılığın insan hakları temelli değerlendirilmesine ilişkin ana sonuçları yayımladı [efd106cd28]; Verfassungsblog, AB'nin kendi hukuk devleti standartlarına uyumuna ilişkin 'eksik bölüm' çalışmasının üçüncüsünü duyurdu [74aaa1d076]. HRW'nin Platform Çalışması Direktifi'nin 2 Aralık 2026 aktarım süresine ilişkin çağrısı merkezin dosyalarıyla doğrudan ilgili değil [fc50cc6234].",
+   "kayitlar": [
+    "efd106cd28",
+    "74aaa1d076",
+    "fc50cc6234"
    ]
   }
  ],
  "dosya_derinlesmesi": [
   {
-   "baslik": "Şerafettin Can Atalay v. Türkiye (11503/24) kararının icrası: md. 5/4, md. 18 ve md. 46 boyutu",
-   "alan": "AİHM başvuruları ve kararların icrası",
-   "elimizde": "Karar metni elimizde: Mahkeme, AYM'nin lehe kararlarına rağmen süren tutukluluğu 'hukuki' ve 'kanunda öngörülen usule uygun' bulmayarak md. 5/1 ihlali, AYM kararlarının uygulanmamasından doğan denetimsizlik nedeniyle md. 5/4 ihlali, ayrıca 1 No'lu Protokol md. 3 ihlali saptadı. Karşı oy yazısından çoğunluğun md. 18 bakımından ihlal bulduğu ve md. 46 altında tespitte bulunduğu anlaşılıyor; karşı oy veren yargıç Merabishvili ölçütleri uyarınca gizli saikin makul şüphenin ötesinde ispatlanmadığı görüşünde. Mahkeme md. 5/4 tespitinin davanın özel koşullarıyla sınırlı olduğunu açıkça belirtiyor.",
-   "eksik": "Elimizdeki alıntıda md. 41 kapsamında hükmedilen tutar ve md. 46 altında gösterilen tedbirin tam ifadesi görünmüyor. Kararın md. 44/2 uyarınca kesinleşip kesinleşmediği ve Bakanlar Komitesi gündemine hangi grupta alındığı kayıtlarda yok.",
-   "izlenecek_adim": "Daire kararı olduğundan Büyük Daire'ye gönderme talebi süresinin dolması ve kesinleşme tarihi izlenmeli; ardından ödeme süresi ile icra bilgisi (action report/plan) beklenir.",
-   "dayanak": "AYM ihlal kararlarının iç mahkemelerce uygulanmaması sorununu md. 5/4 ve md. 46 üzerinden kuran bu metin, merkezin AYM kararlarının bağlayıcılığına ilişkin itirazlarında ve benzer tutukluluk dosyalarında doğrudan atıf kaynağı olabilir.",
+   "baslik": "T24'ün erişime engellenmesi (İstanbul 1. Sulh Ceza Hâkimliği 2026/8894) ve AYM'nin tedbir talebini reddetmesi",
+   "alan": "İfade ve basın özgürlüğü",
+   "elimizde": "Bugün yeni olan: MLSA bülteni AYM'nin T24 engeline ilişkin tedbir talebini reddettiğini bildiriyor; aynı dönemde AYM dört ayrı bireysel başvuruda X hesabı engellerini ifade özgürlüğü ihlali saydı [cbc65cf7f7]. Dosyada daha önce kayda geçen unsur, T24 sitesinin ve X hesabının İstanbul 1. Sulh Ceza Hâkimliği'nin 2026/8894 sayılı kararıyla engellenmesiydi (t60, son hareket 2 Kasım). Yani engel yürürlükte kalırken anayasa yargısı aynı tür tedbire başka dosyalarda ihlal demiş durumda.",
+   "eksik": "AYM'nin tedbir ret kararının tarihi, başvuru numarası ve gerekçesi kayıtlarda yok. Dört ihlal kararının hangi hesaplara ilişkin olduğu, giderim içerip içermediği ve T24 başvurusunun esastan derdest olup olmadığı da doğrulanamıyor.",
+   "izlenecek_adim": "AYM'nin T24 başvurusunda esasa ilişkin kararı ile dört ihlal kararının Kararlar Bilgi Bankası'nda/Resmî Gazete'de yayımlanması izlenmeli; sulh ceza hâkimliği nezdindeki itirazın sonucu da takip edilmeli.",
+   "dayanak": "Tedbir talebinin reddi ile paralel dosyalarda ihlal tespiti arasındaki açı, erişim engellerine karşı iç hukuk yolunun giderim sağlama hızına ilişkin merkezin argümanına veri oluşturabilir.",
    "kayitlar": [
-    "001-253534"
+    "cbc65cf7f7",
+    "55c1c2a0e2"
    ]
   }
  ],
  "kronoloji": [
   {
-   "tarih": "2026-08",
-   "adim": "Haluk Levent'in 3,4 milyon takipçili Instagram hesabı erişime engellendi.",
+   "tarih": "2026-08-27",
+   "adim": "İFÖD ilk incelemesinde Steam'de 45 oyun sayfasının Türkiye'den erişime engelli olduğunu açıkladı.",
    "kayitlar": [
-    "a70d3182b9"
+    "bd2ad3bf7d"
    ]
   },
   {
-   "tarih": "2026-09",
-   "adim": "Mika Can Raun'un 1,7 milyon takipçili Instagram hesabı erişime engellendi.",
+   "tarih": "2026-09-25",
+   "adim": "İkinci duyuruda engellenen oyun sayfası sayısı 255'e yükseldi.",
    "kayitlar": [
-    "a70d3182b9"
+    "bd2ad3bf7d"
    ]
   },
   {
-   "tarih": "2026-11-27",
-   "adim": "İFÖD, son bir hafta içinde toplam takipçisi 2,5 milyonu aşan en az 37 Instagram hesabının platform tarafından Türkiye'den görünmez kılındığını duyurdu.",
+   "tarih": "2026-10-28",
+   "adim": "Üçüncü duyuruda sayı 767 olarak açıklandı.",
    "kayitlar": [
-    "5bd5385f92"
+    "bd2ad3bf7d"
    ]
   },
   {
-   "tarih": "2026-11-28",
-   "adim": "İFÖD, Ağustos ve Eylül'de engellenen iki hesabın (Haluk Levent, Mika Can Raun) Instagram tarafından Türkiye'den görünmez kılındığını bildirdi.",
+   "tarih": "2026-11-01",
+   "adim": "7578 sayılı Kanun'un 23. maddesiyle 5651 sayılı Kanun'a eklenen Ek Madde 5 yürürlüğe girdi: günlük erişimi 100 binden fazla olan yurt dışı kaynaklı oyun platformlarına Türkiye'de temsilci belirleme yükümlülüğü getirildi.",
    "kayitlar": [
-    "a70d3182b9"
+    "bd2ad3bf7d"
+   ]
+  },
+  {
+   "tarih": "2026-11-29",
+   "adim": "İFÖD, engellenen oyun sayfası sayısının 1.281'e çıktığını (son ayda %67 artış) ve Steam'in bu sayfaları Türkiye'den henüz görünmez kılmadığını açıkladı.",
+   "kayitlar": [
+    "bd2ad3bf7d"
    ]
   }
  ],
  "izlenecekler": [
-  "İFÖD'ün Instagram görünmez kılma tespitlerinin sürmesi ve engelleme kararı ile platform uygulaması arasındaki gecikmenin hesap bazında belgelenmesi",
-  "29 Kasım tarihli 'Yargı Harçları' ve 28 Kasım tarihli '7531 sayılı Kanun' kayıtlarının Resmî Gazete metinlerinden içeriklerinin belirlenmesi",
-  "Solidarity with OTHERS'ın cezaevindeki hamile kadınlar serisinde Esma Bozgeyik dosyasının ayrıntılarının yayımlanması",
-  "Can Atalay kararının kesinleşme tarihi ve md. 46 altında gösterilen tedbire ilişkin icra belgeleri",
-  "Özakça ve Gülmen kararında md. 3 ihlalinin hangi tutulma dönemlerini kapsadığının tam metinden doğrulanması"
+  "AYM'nin X hesabı engellerine ilişkin dört ihlal kararının metinleri ve T24 dosyasındaki esas kararı",
+  "Tarımdan Haber'in 2026/18061 D. İş sayılı karara itirazının sonucu ve 8/A gerekçelendirmesi",
+  "Fon soruşturmasında gözaltına alınan 14 kişinin sevk sonucu ve Sümer Varlık Yönetim'e ilişkin kayyım işlemleri",
+  "9 Aralık'taki AYM başkanlık seçimi ve 22 Aralık'ta dolacak görev süresi",
+  "Steam engellemelerinin 1 Kasım'da yürürlüğe giren Ek Madde 5 uygulamasıyla ilişkisi ve platformun yanıtı"
  ],
- "gun": "2026-11-29",
- "olusturma": "2026-11-29T09:50+00:00",
+ "gun": "2026-11-30",
+ "olusturma": "2026-11-30T11:04+00:00",
  "model": "claude-opus-5",
  "kayit_sayisi": 45,
  "kullanilan_kayitlar": [
   "673dd445f6",
-  "1718ea8110",
+  "8f948fe641",
   "116facc78c",
-  "e5009cb017",
+  "e408f5e73e",
+  "fc50cc6234",
   "a70d3182b9",
-  "3cdabfd84e",
-  "b5a07f16b3",
-  "c433ae9abe",
-  "9bcae21290",
-  "b8ad261e37",
-  "c24eb45d15",
-  "15c95d0df3",
+  "d17eaeff59",
+  "887597eb57",
+  "275a385698",
+  "efd106cd28",
+  "6f56d575e6",
+  "cbc65cf7f7",
+  "55c1c2a0e2",
+  "bd2ad3bf7d",
   "7cb2c2bbe4",
-  "994a610566",
-  "612b9dedbb",
-  "1acfb0eef3",
-  "d2985e4579",
-  "25c95136ca",
-  "500e4340f7",
-  "48ffd7ad00",
-  "13ec23a0a5",
+  "0d39da0652",
   "a44f07e3e0",
-  "328d5c3fd5",
-  "fad8797baf",
-  "289bce5bbe",
-  "ba8e80c50b",
-  "41a16fe3a2",
-  "08e05558bc",
-  "32be48e1b2",
-  "454937c94a",
-  "9ff2c165cc",
-  "5bd5385f92",
-  "899761a1ee",
-  "91b73868a5",
-  "e2fea20733",
-  "4ac664fc54",
-  "1f60b5e434",
+  "aa448eaa18",
+  "28dc155514",
+  "74aaa1d076",
   "93962fc254",
   "b2c3287480",
-  "5f0c3e771d",
-  "9b68bc1570",
-  "61cd6c6cd3",
-  "21aa5dbd6b",
-  "51b8a3f3bc",
-  "5e0b5e3bb3"
+  "195eea2327",
+  "a8230f122c",
+  "c9c4dfcffa",
+  "395bcfd5c2",
+  "73e29e1868",
+  "05d2d0b053",
+  "dfe4248d76",
+  "1f5bb70a49",
+  "54e30f7567",
+  "8c5c2d4865",
+  "a83c472643",
+  "3e61c733c5",
+  "dc695c1b9b",
+  "8080c7717e",
+  "0afcf73cd9",
+  "b41ef843ea",
+  "6e2ace7a2e",
+  "d582d89051",
+  "962a3504de",
+  "f0efb9244d",
+  "de718836a3",
+  "eea6b7c409",
+  "c343d77d6b"
  ],
- "maliyet_usd": 0.6944,
- "girdi_token": 58354,
- "cikti_token": 11874,
+ "maliyet_usd": 0.7252,
+ "girdi_token": 51031,
+ "cikti_token": 15847,
  "arka_uc": "api",
  "uyari": "Bu değerlendirme, taranan kaynakların kendi başlık ve özetlerine dayanarak yapay zekâ ile üretilmiştir; hukuki tavsiye değildir ve birincil kaynakta doğrulanmadan dosyaya esas alınamaz.",
  "denetim": {
   "kontroller": [
    {
-    "id": "brifing",
-    "hukum": "kısmen",
-    "not": "Gösterilen kayıtlarda yalnızca bir adet Resmî Gazete başlığı (116facc78c) var, iddiadaki 'ikisi RG başlığı' sayısı desteklenmiyor. Ayrıca İFÖD'ün Ağustos/Eylül 2026'da iki Instagram hesabının Türkiye'den görünmez kılındığına dair hiçbir kayıt gösterilmemiş."
-   },
-   {
-    "id": "bir1",
+    "id": "one1",
     "hukum": "dayanaklı",
     "not": ""
    },
    {
-    "id": "bir2",
+    "id": "one2",
     "hukum": "dayanaklı",
     "not": ""
    },
    {
-    "id": "bir3",
+    "id": "one3",
     "hukum": "dayanaklı",
     "not": ""
    },
    {
-    "id": "bir4",
+    "id": "one4",
     "hukum": "dayanaklı",
     "not": ""
    },
    {
-    "id": "bir5",
+    "id": "one5",
     "hukum": "dayanaklı",
     "not": ""
    },
    {
-    "id": "bir6",
+    "id": "one6",
     "hukum": "dayanaklı",
     "not": ""
    }
   ],
-  "genel": "Altı AİHM kararı özetinde olgular birincil metinlerle tam örtüşüyor, ancak brifing bloğundaki kayıt sayımı ve İFÖD Instagram iddiası gösterilen kayıtlarca desteklenmiyor.",
+  "genel": "Tüm iddialar gösterilen kayıtlarla olgusal olarak örtüşüyor.",
   "model": "claude-sonnet-5",
-  "girdi_token": 42109,
-  "cikti_token": 2159,
-  "maliyet_usd": 0.1058,
+  "girdi_token": 34587,
+  "cikti_token": 468,
+  "maliyet_usd": 0.0739,
   "iddia_sayisi": 7
  },
  "takip_acik": [
@@ -565,8 +704,8 @@
    "baslik": "Avukatların mesleki faaliyet ve beyanları nedeniyle hapis cezasına çarptırılması: Belarus'ta Dmitri Laevski, Hong Kong'da Chow Hang-tung",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-22",
-   "son_hareket": "2026-11-25",
-   "hareket_sayisi": 19
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 20
   },
   {
    "id": "t32",
@@ -581,8 +720,8 @@
    "baslik": "5651 sayılı Kanun'un 8/A maddesiyle ekonomi ve finans içerikli X hesaplarına toplu erişim engeli",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-23",
-   "son_hareket": "2026-11-24",
-   "hareket_sayisi": 28
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 29
   },
   {
    "id": "t34",
@@ -591,14 +730,6 @@
    "acildi": "2026-09-23",
    "son_hareket": "2026-10-23",
    "hareket_sayisi": 6
-  },
-  {
-   "id": "t37",
-   "baslik": "Resmî Gazete'de yayımlanan 7595 sayılı Millî Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun'un kapsamı",
-   "alan": "AİHM başvuruları ve kararların icrası",
-   "acildi": "2026-09-24",
-   "son_hareket": "2026-10-15",
-   "hareket_sayisi": 14
   },
   {
    "id": "t40",
@@ -637,16 +768,8 @@
    "baslik": "Engellenen X hesaplarının X tarafından Türkiye'den 'görünmez kılınma' pratiğinin zamanlaması",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-27",
-   "son_hareket": "2026-11-29",
-   "hareket_sayisi": 21
-  },
-  {
-   "id": "t53",
-   "baslik": "Avukat Sezin Uçar davası: iddianameye giren itirafçı beyanının duruşmada reddedilmesi ve 19 Ocak 2027 tarihli oturum",
-   "alan": "İfade ve basın özgürlüğü",
-   "acildi": "2026-09-29",
-   "son_hareket": "2026-10-15",
-   "hareket_sayisi": 1
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 22
   },
   {
    "id": "t56",
@@ -661,8 +784,8 @@
    "baslik": "T24 sitesinin ve X hesabının İstanbul 1. Sulh Ceza Hâkimliği'nin 2026/8894 sayılı kararıyla erişime engellenmesi",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-10-01",
-   "son_hareket": "2026-11-02",
-   "hareket_sayisi": 6
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 7
   },
   {
    "id": "t62",
@@ -831,14 +954,6 @@
    "acildi": "2026-10-15",
    "son_hareket": "2026-11-27",
    "hareket_sayisi": 11
-  },
-  {
-   "id": "t110",
-   "baslik": "Abdi Cengiz dosyası: Sincan Cezaevi'nde aile görüşmelerinin bir yıl kaydedilmesine ilişkin md. 8 ihlali ve 1.500 avro tazminatın icrası",
-   "alan": "AİHM başvuruları ve kararların icrası",
-   "acildi": "2026-10-15",
-   "son_hareket": "2026-10-15",
-   "hareket_sayisi": 0
   },
   {
    "id": "t111",
@@ -1141,8 +1256,8 @@
    "baslik": "1 Kasım 2026'da yürürlüğe girecek 5651 sayılı Kanun'un oyun platformlarına ilişkin hükümleri ve Google'ın Türkiye temsilciliği kaydı",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-10-27",
-   "son_hareket": "2026-11-03",
-   "hareket_sayisi": 4
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 5
   },
   {
    "id": "t150",
@@ -1493,8 +1608,8 @@
    "baslik": "Fon soruşturmasının BDDK üst yönetimine uzanması: Erişen, Soysal, Taş ve Yönaç dosyalarının seyri",
    "alan": "Yaptırım listeleri ve malvarlığı dondurma",
    "acildi": "2026-11-09",
-   "son_hareket": "2026-11-09",
-   "hareket_sayisi": 0
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 1
   },
   {
    "id": "t194",
@@ -1805,8 +1920,8 @@
    "baslik": "Cumhurbaşkanlığı İletişim Başkanlığı'nın 'üç ayda 1.072 hesap' sayısı ile İFÖD'ün 2.137 hesap sayımı arasındaki fark",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-11-19",
-   "son_hareket": "2026-11-23",
-   "hareket_sayisi": 1
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 2
   },
   {
    "id": "t233",
@@ -2070,6 +2185,38 @@
    "alan": "AİHM başvuruları ve kararların icrası / etkili soruşturma",
    "acildi": "2026-11-29",
    "son_hareket": "2026-11-29",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t266",
+   "baslik": "Anayasa Mahkemesi'nde 9 Aralık 2026'da yapılacak başkanlık seçimi ve Kadir Özkaya'nın 22 Aralık'ta dolacak görev süresi",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-30",
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t267",
+   "baslik": "İmamoğlu'nun Brüksel Özgür Üniversitesi'nden lisans diploması aldığı iddiası üzerine başlatılan savcılık soruşturması",
+   "alan": "Belçika ve AB mevzuatı",
+   "acildi": "2026-11-30",
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t268",
+   "baslik": "Bank Sepah International Plc'nin BK'de administration başvurusu ve 2025'te yeniden uygulanan yaptırımların tasfiye sürecine etkisi",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-11-30",
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t269",
+   "baslik": "Denizde müdahale pratiğinde İspanya ve Türkiye karşılaştırması: kurtarma, önleme ve geri gönderme kategorilerinin iç içe geçmesi",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-30",
+   "son_hareket": "2026-11-30",
    "hareket_sayisi": 0
   }
  ]
