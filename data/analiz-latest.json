@@ -1,102 +1,232 @@
 {
  "sureklilik": [
   {
-   "id": "t33",
+   "id": "t230",
    "durum": "hareket var",
-   "not": "MLSA'nın 23-29 Kasım haftalık bülteni, Ankara 1. Sulh Ceza Hâkimliği'nin 24 Kasım tarihli 2026/18061 D. İş sayılı kararıyla tarım haberciliği yapan Tarımdan Haber'in @tarimdanhaber X hesabının tamamına 5651 sayılı Kanun'un 8/A maddesi uyarınca erişim engeli getirildiğini aktarıyor. Hâkimlik, paylaşımların sayısı ve benzer niteliği nedeniyle tek tek çıkarmanın yeterli olmayacağını belirtmiş; genel yayın yönetmeni Sadettin İnan kararın paylaşımların kamu düzenini nasıl tehlikeye attığını açıklamadığını söylemiş. Karar parlamento gündemine de taşınmış (DEVA'dan Mehmet Emin Ekmen, İYİ Parti'den Şenol Sunat).",
+   "not": "17-19 Kasım İzmir operasyonunda gözaltına alınan ÇHD'li avukatlardan Erdoğan Akdoğdu hakkındaki kesin tahliye kararı, savcılık itirazı üzerine 30 Kasım'da iptal edildi ve yeniden yakalama kararı verildi; tahliyeyi veren hâkim İzmir 16. Asliye Ceza Mahkemesi'nden ayrılmış, itirazı 53. Asliye Ceza hâkimi karara bağlamıştır. Cankan, Özdemir ve Çetin'in itirazları reddedildi, üçü tutuklu. Ankara Barosu 30 Kasım'da kanunda öngörülmeyen usulle kesin tahliye kararının kaldırılmasını eleştiren açıklama yaptı.",
    "kayitlar": [
-    "cbc65cf7f7",
-    "55c1c2a0e2"
+    "ad5a309c35"
    ]
   },
   {
-   "id": "t47",
+   "id": "t109",
    "durum": "hareket var",
-   "not": "MLSA bülteni 27 Kasım itibarıyla bir hafta içinde en az 37 Instagram hesabının Türkiye'den erişilemez kılındığını bildiriyor. İFÖD ise Steam örneğinde tersi bir durumu kaydediyor: 1.281 oyun sayfası hakkında sulh ceza hâkimliği kararı bulunmasına rağmen Steam bu sayfaları Türkiye'den görünmez kılmamış; yani kararın teknik olarak uygulanması platformun kendi kısıtlamasıyla aynı şey değil.",
+   "not": "Halk TV sahibine yönelik soruşturmada İstanbul'da bir mahkeme sunucu Ece Üner'i ev hapsine aldı ve yurt dışına çıkışını yasakladı; altı şüpheli tutuklandı. Kayıt ANKA'ya ve Üner'in avukatına dayanıyor, isimler verilmemiş.",
    "kayitlar": [
-    "cbc65cf7f7",
-    "bd2ad3bf7d"
+    "e2d94661bd"
+   ]
+  },
+  {
+   "id": "t33",
+   "durum": "hareket var",
+   "not": "AYM, 5651 sayılı Kanun'un bir hükmünün keyfî sansüre karşı yeterli güvence içermediğini yeniden saptayarak erişim engellerinin ifade özgürlüğünü ihlal ettiğine hükmetti; ayrıca derece mahkemelerinin 2023 tarihli AYM kararına uymaması üzerine bağımsız bir haber sitesi ve bir ifade özgürlüğü savunucusunun başvurularında yeni ihlal kararları verildi. Kayıtlar MLSA ve Bianet aktarımına dayanıyor, karar numaraları verilmemiş.",
+   "kayitlar": [
+    "6cfde2e8d2",
+    "c61bb85918"
    ]
   },
   {
    "id": "t60",
-   "durum": "hareket var",
-   "not": "MLSA bültenine göre AYM, T24 haber sitesine uygulanan erişim engeline ilişkin tedbir (geçici tedbir) talebini reddetti. Aynı dönemde AYM dört bireysel başvuruda X hesaplarına uygulanan erişim engellerinin ifade özgürlüğünü ihlal ettiğine hükmetti. Kayıtlarda bu kararların başvuru numaraları ve gerekçeleri yok.",
-   "kayitlar": [
-    "cbc65cf7f7",
-    "55c1c2a0e2"
-   ]
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
-   "id": "t149",
-   "durum": "hareket var",
-   "not": "İFÖD, Steam'de sayfası Türkiye'den engellenen oyun sayısının 1.281'e çıktığını açıkladı ve 1 Kasım 2026'da yürürlüğe giren 7578 sayılı Kanun'un 23. maddesiyle 5651'e eklenen Ek Madde 5'e atıf yaptı: günlük erişimi yüz binden fazla olan yurt dışı kaynaklı oyun platformları Türkiye'de temsilci belirlemekle yükümlü.",
-   "kayitlar": [
-    "bd2ad3bf7d"
-   ]
-  },
-  {
-   "id": "t193",
-   "durum": "hareket var",
-   "not": "Fon soruşturmasında yeni bir gözaltı dalgası bildirildi: 14 kişi gözaltına alındı; aralarında Altınbaş ailesinden Orkun Altınbaş ile eski BDDK Başmurakıbı Sinan Çam var. Haber, operasyonun daha önce kayyım atanan Sümer Varlık Yönetim ve bağlantılı şirketlerdeki işlemlerle ilişkilendirildiğini aktarıyor; tutuklama/sevk sonucu kayıtlarda yok.",
-   "kayitlar": [
-    "dfe4248d76"
-   ]
-  },
-  {
-   "id": "t31",
-   "durum": "hareket var",
-   "not": "OIAD, Tunuslu avukat Ayachi Hammami için tahliye kampanyası başlattı: 'komplo davası' savunma ekibine katıldıktan sonra aynı dosyada suçlanan Hammami beş yıl hapse mahkûm edildi, 2 Aralık 2025'te evinde gözaltına alındı ve 3 Eylül 2026'da Yargıtay'ın son temyizi reddetmesiyle ceza kesinleşti. Bu, dosyadaki Belarus ve Hong Kong örneklerine üçüncü bir ülke pratiği ekliyor.",
-   "kayitlar": [
-    "e408f5e73e"
-   ]
+   "id": "t47",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t232",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t149",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t256",
    "durum": "hareket var",
-   "not": "MLSA'nın haftalık sayımı (bir haftada en az 37 Instagram hesabı) resmî açıklamalarla sivil izleme verileri arasındaki fark tartışmasına yeni bir dönemsel veri ekliyor; karşılaştırılacak resmî bir sayı bu pencerede yok.",
+   "not": "Sincan Cezaevi'nde 23 Kasım'da ölen ihraç fizik öğretmeni Mustafa Tekinay'ın hücre arkadaşıyla görüşmek isteyen milletvekili Gergerlioğlu cezaevine alınmadı; Adalet Bakanlığı Ceza ve Tevkifevleri Genel Müdürlüğü'ne cuma günü yaptığı başvuruya yanıt verilmedi. Cezaevi idaresi ölümü intihara bağlamış, Gergerlioğlu ağır depresyon ve önceki intihar girişimi bilgisi aldığını, yeterli tıbbi bakım verilmediğini öne sürüyor; soruşturma açılıp açılmadığı belirsiz.",
    "kayitlar": [
-    "cbc65cf7f7"
+    "335b2b544d"
+   ]
+  },
+  {
+   "id": "t267",
+   "durum": "hareket var",
+   "not": "Belçikalı üniversite, İmamoğlu'nun tutukluyken lisans derecesini tamamladığını teyit etti; Ankara'da savcılık sahte diploma iddiasıyla soruşturma başlattığını duyurdu. Kayıt, derecenin İmamoğlu'nun cumhurbaşkanlığı adaylığı tartışmasıyla ilişkisine işaret ediyor; Belçika makamlarına bir adli yardım talebi iletildiğine dair bilgi yok.",
+   "kayitlar": [
+    "8698a89ea5"
+   ]
+  },
+  {
+   "id": "t174",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t253",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t30",
+   "durum": "hareket var",
+   "not": "Stichting Justice Square'in yeni raporu basın özgürlüğü boyutunu ele alıyor: Eylül 2025–Eylül 2026'da hapsedilen veya tutuklu gazeteci sayısı %45 artışla 74 (önceki dönem 51, AB Komisyonu'nun 4 Kasım raporunda aktarılan sivil toplum verisi); OHAL KHK'larıyla 204 medya ve yayın kuruluşu kapatılmış, 179'una ilişkin karar kaldırılmamış; en az 11 televizyon ve dijital yayın organı TMSF yönetimine verilmiş.",
+   "kayitlar": [
+    "b017b0c349"
+   ]
+  },
+  {
+   "id": "t208",
+   "durum": "hareket var",
+   "not": "ÇHD dosyalarındaki tutukluluk tartışması İzmir'de yeni bir boyut kazandı: dernek yöneticisi/üyesi dört avukattan üçünün itirazı reddedildi, dördüncüsünün kesin tahliye kararı kaldırıldı.",
+   "kayitlar": [
+    "ad5a309c35"
+   ]
+  },
+  {
+   "id": "t262",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t138",
+   "durum": "hareket var",
+   "not": "Düsseldorf'ta bir mahkeme 23 Kasım'da Tacik muhalif Dilmurod Ergashev'in 2024'te hukuka aykırı biçimde sınır dışı edildiğine, BAMF'ın sınır dışı hedef ülkesini belirleme yetkisi bulunmadığına hükmetti; Ergashev dönüşünde sekiz yıl hapis cezası aldı. BAMF 18 Kasım'da bir diğer muhalif Saidtaib Saidmamudov'un sınır dışı gözetiminden salıverilmesine karar verdi. Ocak-Ağustos 2026'da Almanya'dan Tacikistan'a 27 sınır dışı yapıldı.",
+   "kayitlar": [
+    "449bdca197"
+   ]
+  },
+  {
+   "id": "t268",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t233",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t169",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t260",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t92",
+   "durum": "hareket var",
+   "not": "İstanbul 14. Ağır Ceza Mahkemesi'nin Esenyurt'un görevden uzaklaştırılmış belediye başkanı Ahmet Özer hakkında silahlı terör örgütü üyeliğinden verdiği altı yılı aşkın hapis cezası istinafta onandı.",
+   "kayitlar": [
+    "6d1221cd8e"
+   ]
+  },
+  {
+   "id": "t3",
+   "durum": "hareket var",
+   "not": "1 Aralık'ta Barış Karabulut v. Türkiye (49012/21) kararı yayımlandı: md. 5/1 ve 5/3 ihlali, 4.000 avro manevi tazminat ve 1.000 avro masraf. Karar, Türkiye kaynaklı md. 5 komite kararları dizisini sürdürüyor.",
+   "kayitlar": [
+    "001-253814"
+   ]
+  },
+  {
+   "id": "t227",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t246",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t266",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t257",
+   "durum": "hareket var",
+   "not": "MLSA'nın Kasım raporu, duruşmaların geç başlaması ve salonların geç açılmasının yanı sıra küçük salon sorununu yeniden kaydediyor; 22 duruşmada 110 sanık, bunların 41'i gazeteci.",
+   "kayitlar": [
+    "ced7b4c101"
+   ]
+  },
+  {
+   "id": "t145",
+   "durum": "hareket var",
+   "not": "MLSA verisine göre Kasım'da izlenen 22 duruşmadaki 110 sanığın 41'i gazeteci; gazetecilere yöneltilen başlıca isnatlar örgüt üyeliği, propaganda, hakaret, iftira ve halkı yanıltıcı bilgi yayma. Stichting Justice Square ayrıca yıllık hapsedilen gazeteci sayısını 74 olarak veriyor.",
+   "kayitlar": [
+    "ced7b4c101",
+    "b017b0c349"
+   ]
+  },
+  {
+   "id": "t183",
+   "durum": "hareket var",
+   "not": "MLSA raporuna göre Sözcü'de yayımlanan bir haber nedeniyle gazeteci Fırat Fıstık 'halkı yanıltıcı bilgiyi alenen yayma'dan 1 yıl 3 ay hapis cezasına mahkûm edildi.",
+   "kayitlar": [
+    "ced7b4c101"
+   ]
+  },
+  {
+   "id": "t46",
+   "durum": "hareket var",
+   "not": "TCK 217/A uygulaması mahkûmiyete dönüştü: Fırat Fıstık dosyasında bir habere dayanarak 1 yıl 3 ay hapis verildi; MLSA ayrıca bu isnadın gazetecilere yöneltilen başlıca suçlamalardan biri olduğunu kaydediyor.",
+   "kayitlar": [
+    "ced7b4c101"
    ]
   },
   {
    "id": "t182",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "Ankara 26. Asliye Ceza Mahkemesi, İmamoğlu'nun 2023 muhalefet liderlik seçimine hile karıştırmaya yardım ettiği gerekçesiyle verdiği mahkûmiyetin gerekçeli kararını 30 Kasım'da yayımladı. Kayıt ANKA aktarımına dayanıyor; ceza miktarı özet metninde kesilmiş.",
+   "kayitlar": [
+    "b4ceeaf408"
+   ]
   },
   {
-   "id": "t42",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "id": "t121",
+   "durum": "hareket var",
+   "not": "İçişleri Bakanlığı iki duyuruyla terörle mücadele söylemini sürdürdü: 'Terör örgütleriyle mücadele derinleştirilecek' ve 'Yeni nesil suç örgütlerine terör infazı' başlıklı metinler ile Bilecik'te üniversite öğrencilerine yönelik terörle mücadele bilgilendirmesi. Kayıtlar başlık düzeyinde, içerik verilmemiş.",
+   "kayitlar": [
+    "57337171a0",
+    "708d1a8071",
+    "a5f5316117"
+   ]
   },
   {
-   "id": "t109",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "id": "t197",
+   "durum": "hareket var",
+   "not": "Eskişehir savcılığı, 7 Temmuz'daki NATO zirvesi protestosunda gözaltına alınan 35 kişi hakkında iddianame düzenledi; 15'i Sol Parti üyesi. MLSA raporunda NATO zirvesi protesto davası tek başına 45 sanıkla izlenen duruşmalar içinde en kalabalık dosya.",
+   "kayitlar": [
+    "881f613847",
+    "ced7b4c101"
+   ]
   },
   {
-   "id": "t127",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t146",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t248",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t120",
+   "id": "t12",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
@@ -114,43 +244,867 @@
    "kayitlar": []
   },
   {
-   "id": "t236",
+   "id": "t186",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t265",
+   "id": "t31",
+   "durum": "hareket var",
+   "not": "OIAD, Tunuslu avukat Ayachi Hammami için imza kampanyası başlattı; 2 Aralık 2025'te tutuklanan Hammami'nin beş yıllık cezası 3 Eylül 2026'da Yargıtay'ın reddiyle kesinleşti. Kayıt bir önceki pencerede değerlendirildi.",
+   "kayitlar": [
+    "e408f5e73e"
+   ]
+  },
+  {
+   "id": "t193",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t169",
+   "id": "t248",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t233",
+   "id": "t239",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t264",
+   "id": "t1",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t3",
+   "id": "t2",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t174",
+   "id": "t4",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t6",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t7",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t11",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t16",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t17",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t19",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t21",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t23",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t24",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t25",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t32",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t34",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t40",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t42",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t43",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t56",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t62",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t66",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t69",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t71",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t72",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t74",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t75",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t78",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t83",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t87",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t90",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t94",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t95",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t96",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t99",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t102",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t103",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t104",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t106",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t111",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t112",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t113",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t114",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t115",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t116",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t117",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t118",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t119",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t120",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t123",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t124",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t125",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t126",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t127",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t128",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t129",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t130",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t131",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t132",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t133",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t134",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t135",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t136",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t137",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t139",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t140",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t141",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t142",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t143",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t144",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t146",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t147",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t148",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t150",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t151",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t152",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t153",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t154",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t155",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t156",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t157",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t158",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t159",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t160",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t161",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t162",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t163",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t164",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t165",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t166",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t167",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t168",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t170",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t171",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t172",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t173",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t175",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t176",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t177",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t178",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t179",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t180",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t181",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t184",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t187",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t188",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t189",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t190",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t191",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t192",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t194",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t195",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t196",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t198",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t199",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t200",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t201",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t202",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t203",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t204",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t205",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t206",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t207",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t209",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t210",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t211",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t212",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t213",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t214",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t215",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t216",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t217",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t218",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t219",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t220",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t221",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t222",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t223",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t224",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t225",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
@@ -162,13 +1116,61 @@
    "kayitlar": []
   },
   {
-   "id": "t227",
+   "id": "t228",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t246",
+   "id": "t229",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t231",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t234",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t235",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t236",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t237",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t238",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t240",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t241",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
@@ -180,7 +1182,73 @@
    "kayitlar": []
   },
   {
-   "id": "t186",
+   "id": "t243",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t244",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t245",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t247",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t249",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t250",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t251",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t252",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t254",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t255",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t258",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t259",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
@@ -192,13 +1260,25 @@
    "kayitlar": []
   },
   {
-   "id": "t262",
+   "id": "t263",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
   },
   {
-   "id": "t263",
+   "id": "t264",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t265",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t269",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
@@ -206,324 +1286,437 @@
  ],
  "yeni_takip": [
   {
-   "baslik": "Anayasa Mahkemesi'nde 9 Aralık 2026'da yapılacak başkanlık seçimi ve Kadir Özkaya'nın 22 Aralık'ta dolacak görev süresi",
-   "alan": "AİHM başvuruları ve kararların icrası",
-   "neden": "AYM'nin bireysel başvuru pratiği merkezin iç hukuk yolu ve icra dosyalarının doğrudan parçası; başkanlık değişiminin takvimi izlenmeli.",
+   "baslik": "Erdoğan Akdoğdu dosyası: kesin tahliye kararının CMK 271/4'e rağmen itirazla kaldırılması ve tahliyeyi veren hâkimin görevden alınması",
+   "alan": "İfade ve basın özgürlüğü / avukat hakları",
+   "neden": "Tabii hâkim ilkesi (Anayasa md. 37) ve kanunilik tartışması, merkezin md. 5/1 ve md. 6 argümanlarında doğrudan kullanılabilecek bir usul anomalisi oluşturuyor; Akdoğdu'nun yeniden yakalanıp yakalanmadığı ve diğer üç avukatın tutukluluk seyri izlenmeli.",
    "kayitlar": [
-    "c9c4dfcffa"
+    "ad5a309c35"
    ]
   },
   {
-   "baslik": "İmamoğlu'nun Brüksel Özgür Üniversitesi'nden lisans diploması aldığı iddiası üzerine başlatılan savcılık soruşturması",
-   "alan": "Belçika ve AB mevzuatı",
-   "neden": "İddia bir Belçika üniversitesine ilişkin belgenin Türkiye'de noter onayına sunulmasına dayandırılıyor; Belçika makamlarından bilgi talebi doğurabilir ve İmamoğlu dosyasının AİHM boyutuyla kesişebilir.",
+   "baslik": "MLSA'nın yargı yılı verisinde ifade özgürlüğü davalarında mahkûmiyet oranının %20'den %37'ye çıkması ve toplam 291 yıllık ceza",
+   "alan": "İfade ve basın özgürlüğü",
+   "neden": "Mahkûmiyet oranındaki artış, iç hukuk yolunun etkililiği ve md. 10 orantılılık tartışmasında niceliksel dayanak oluşturur; raporun tam metni ve ölçüm yöntemi doğrulanmalı.",
    "kayitlar": [
-    "54e30f7567"
+    "0338198b35",
+    "ced7b4c101"
    ]
   },
   {
-   "baslik": "Bank Sepah International Plc'nin BK'de administration başvurusu ve 2025'te yeniden uygulanan yaptırımların tasfiye sürecine etkisi",
-   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
-   "neden": "Yaptırım uygulanan bir bankanın denetimli tasfiyeye geçişi, dondurulmuş varlıkların yönetimi bakımından emsal oluşturabilir.",
+   "baslik": "Ahmet Özer dosyası: Esenyurt belediye başkanının altı yılı aşkın örgüt üyeliği cezasının istinafta onanması ve kesinleşme/Yargıtay seyri",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma / seçilmişlerin görevden uzaklaştırılması",
+   "neden": "Görevden uzaklaştırılmış belediye başkanlarına ilişkin tutuklama–kayyım zincirinde (t92) ilk kez istinaf onaması aşamasına geçilmiş bir dosya; kesinleşmenin görevden düşme sonuçları izlenmeli.",
    "kayitlar": [
-    "6f56d575e6"
+    "6d1221cd8e"
    ]
   },
   {
-   "baslik": "Denizde müdahale pratiğinde İspanya ve Türkiye karşılaştırması: kurtarma, önleme ve geri gönderme kategorilerinin iç içe geçmesi",
+   "baslik": "Hollanda Yargıtay başsavcılığının (PG) Türkiye'ye infaz amaçlı iade dosyasındaki 24 Kasım 2026 tarihli mütalaası (ECLI:NL:PHR:2026:1132, 26/02756)",
    "alan": "İade, adli yardım ve iltica",
-   "neden": "Geri göndermeme (non-refoulement) argümanlarında devlet pratiğine ilişkin akademik kaynak oluşturabilir; kayıtlarda şimdilik özet düzeyinde.",
+   "neden": "Türkiye'ye infaz iadesinde gıyapta mahkûmiyet ve savunma hakkı (in absentia) ölçütünün Hoge Raad önünde ele alınması, merkezin iade dosyalarında doğrudan dayanak oluşturabilir; Hoge Raad kararı beklenmeli.",
    "kayitlar": [
-    "aa448eaa18"
+    "c66acc05bf"
    ]
   }
  ],
- "birincil_notlar": [],
- "baslik": "AYM, X hesabı engellerinde dört ihlal kararı verdi; T24'te tedbir talebini reddetti",
- "brifing": "Pencerenin merkezle ilgili ağırlığı ifade özgürlüğü alanında: MLSA'nın 23-29 Kasım haftalık bülteni AYM'nin dört bireysel başvuruda X hesabı engellerini ihlal saydığını, buna karşılık T24 dosyasında tedbir talebini reddettiğini aktarıyor [cbc65cf7f7]. Aynı hafta Tarımdan Haber'in X hesabının tamamı 8/A ile engellenmiş, en az 37 Instagram hesabı Türkiye'den erişilemez kılınmış [cbc65cf7f7]. İFÖD, Steam'de engellenen oyun sayfası sayısını 1.281 olarak açıkladı; bir ayda %67 artış [bd2ad3bf7d]. Mali alanda fon soruşturmasında 14 kişilik yeni bir gözaltı dalgası bildirildi ve soruşturma eski bir BDDK başmurakıbına uzandı [dfe4248d76]. Bu pencerede AİHM karar metni gelmedi; Türkiye kaynaklı AİHM dosyalarında yeni kayıt yok. Kayıtların önemli bölümü merkezin alanları dışında kalan Hollanda yerel haberleri ve mali düzenleme duyuruları.",
+ "birincil_notlar": [
+  {
+   "itemid": "001-253814",
+   "baslik": "Diyarbakır'da yaşayan başvurucunun tutukluluğunda makul şüphe ve tutukluluk süresinin makullüğü",
+   "maddeler": [
+    "5",
+    "5-1",
+    "5-1-c",
+    "5-3"
+   ],
+   "ne_dedi": "İkinci Daire komitesi, 22 Eylül 2021'de yapılan 49012/21 sayılı başvuruda oybirliğiyle Sözleşme'nin 5. maddesinin 1. ve 3. fıkralarının ihlal edildiğine hükmetti. Md. 5/4 şikâyetinin esasının incelenmesine gerek görülmedi. Başvurucuya 4.000 avro manevi tazminat ve 1.000 avro masraf ödenmesine, maddi tazminat talebinin ise nedensellik bağı bulunmadığı gerekçesiyle reddine karar verildi; ödeme süresi üç ay.",
+   "merkez_icin": "Karar, Türkiye'ye karşı md. 5/1-c makul şüphe ve md. 5/3 tutukluluk süresi ihlallerinin komite usulüyle seri biçimde kurulmaya devam ettiğini gösteriyor; 17 Kasım tarihli Bulut, Akgül ve Bakırcı kararlarıyla birlikte aynı grubun icra denetiminde yer alacak yeni bir dosya ekleniyor. Üç aylık ödeme süresi 1 Mart 2027 civarında dolacaktır.",
+   "haberle_fark": ""
+  },
+  {
+   "itemid": "001-253649",
+   "baslik": "Açlık grevindeki iki ihraç kamu görevlisinin tutukluluk koşulları ve tutuklamanın hukuka uygunluğu",
+   "maddeler": [
+    "2",
+    "2-1",
+    "3",
+    "5",
+    "5-1",
+    "5-3",
+    "35",
+    "35-2-b",
+    "35-3-a",
+    "41",
+    "15",
+    "15-1"
+   ],
+   "ne_dedi": "Mahkeme, md. 2 bakımından ihlal bulmadı; ikinci başvurucunun 24 Mayıs–26 Eylül 2017 arasında Sincan Cezaevi ve cezaevi hastanesindeki koşulları ile 26 Eylül–1 Aralık 2017 arasında Numune Hastanesi yoğun bakım ve mahkûm koğuşundaki kümülatif koşulları bakımından md. 3 ihlali saptadı. Her iki başvurucu yönünden md. 5/1 ve 5/3 ihlali kuruldu; birinci başvurucuya 12.500, ikinci başvurucuya 16.300 avro manevi tazminat, üç aylık ödeme süresiyle hükmedildi.",
+   "merkez_icin": "Bu pencerede dosyada yeni kayıt yok; belge, md. 3 ihlalinin iki ayrı tutulma dönemi için ayrı ayrı kurulduğunu ve md. 15 derogasyonunun md. 5 bakımından kabul edilmediğini doğrulaması bakımından arşivde tutulmalı (t246, t255).",
+   "haberle_fark": ""
+  },
+  {
+   "itemid": "001-253529",
+   "baslik": "İlk tutukluluk sırasında makul şüphe bulunmaması",
+   "maddeler": [
+    "5",
+    "5-1",
+    "5-1-c"
+   ],
+   "ne_dedi": "Komite, 24161/18 sayılı başvuruda oybirliğiyle md. 5/1 ihlali saptadı; ilk tutukluluk anında suç işlendiğine dair makul şüphe bulunmadığı sonucuna varıldı. Turan ve diğerleri içtihadına atıfla maddi tazminat talepleri reddedildi ve manevi tazminat ile masrafları kapsayan 5.000 avro toplu ödeme yapılmasına karar verildi.",
+   "merkez_icin": "Turan ve diğerleri'ndeki toplu 5.000 avro giderim formülünün sürdüğünü teyit ediyor; t227 kapsamındaki ödeme süresi hesaplamasında esas alınacak metin budur.",
+   "haberle_fark": ""
+  },
+  {
+   "itemid": "001-253530",
+   "baslik": "Hâkim statüsündeki başvurucunun ilk tutukluluğunun kanuna uygun olmaması",
+   "maddeler": [
+    "5",
+    "5-1"
+   ],
+   "ne_dedi": "Komite, 46378/18 sayılı başvuruda md. 5/1 ihlali saptadı: 2802 sayılı Kanun'un güvencelerinden yoksun bırakılan başvurucunun tutukluluğu kanunla öngörülen usule uygun değildi. Türkiye'nin md. 15 derogasyonu talebi, tedbirin durumun gerektirdiği ölçüde zorunlu sayılamayacağı gerekçesiyle kabul edilmedi. Başvurucu süresinde adil tazmin talebi sunmadığından tazminata hükmedilmedi.",
+   "merkez_icin": "Adil tazmin talebinin süresinde sunulmaması halinde ihlal tespitine rağmen hiçbir ödeme yapılmadığını gösteren somut örnek; merkezin takip ettiği giderim farklılaşması (t227) açısından referans.",
+   "haberle_fark": ""
+  },
+  {
+   "itemid": "001-253531",
+   "baslik": "Üç birleştirilmiş başvuruda ilk tutuklulukta makul şüphe bulunmaması",
+   "maddeler": [
+    "5",
+    "5-1",
+    "5-1-c"
+   ],
+   "ne_dedi": "Komite, 15133/20, 49485/20 ve 9797/21 sayılı başvuruları birleştirdi ve oybirliğiyle md. 5/1 ihlali saptadı. Maddi tazminat talepleri Turan ve diğerleri gerekçesiyle reddedildi; başvurucuların her birine manevi tazminat ile masrafları kapsayan 5.000 avro ödenmesine karar verildi. Ekli tabloda Recep Bakırcı (Samsun), Nalan Can (Denizli) ve Mecit Özgül (İzmit) yer alıyor.",
+   "merkez_icin": "Ek tablodaki başvurucu kimlikleri ve 'avukat olmayan' notu, daha önce ikincil kaynaklarla karar metni arasında saptanan isim/sayı farkının (t227, t71) metinden doğrulanmasını sağlıyor.",
+   "haberle_fark": ""
+  },
+  {
+   "itemid": "001-253532",
+   "baslik": "Cezaevinde mektup denetimi ve el konulması",
+   "maddeler": [
+    "8",
+    "8-1"
+   ],
+   "ne_dedi": "Komite, başvurucuya gönderilen ilk mektup bakımından başvuruyu kabul edilebilir buldu ve md. 8 ihlaline hükmetti; müdahalenin kötüye kullanıma karşı gerekli güvencelerle çevrili olmadığı, dolayısıyla 'demokratik toplumda gerekli' sayılamayacağı belirtildi (Eylem Kaya'ya atıf). İkinci mektuba ilişkin şikâyet kabul edilemez bulundu. Manevi tazminat bakımından ihlal tespitinin kendisi yeterli giderim sayıldı; yalnızca 250 avro masraf ödenmesine karar verildi.",
+   "merkez_icin": "Cezaevi yazışmalarının denetiminde güvence eksikliği tespiti, merkezin mahpus haberleşmesine ilişkin dosyalarında (t181) kullanılabilir; ayrıca ihlal tespitinin tek başına giderim sayıldığı bir md. 8 örneği.",
+   "haberle_fark": ""
+  }
+ ],
+ "baslik": "İzmir'de ÇHD'li avukatın kesin tahliye kararı, hâkim değiştirilerek kaldırıldı",
+ "brifing": "Pencerenin en somut gelişmesi İzmir'de: 27 Kasım'da İzmir 16. Asliye Ceza Mahkemesi'nce itiraz mercii sıfatıyla verilen ve CMK 271/4 uyarınca kesin olan tahliye kararı, savcılık itirazı üzerine 30 Kasım'da, tahliyeyi veren hâkimin görevden alınması ve yerine 53. Asliye Ceza hâkiminin bakmasıyla kaldırıldı; ÇHD'li avukat Erdoğan Akdoğdu hakkında yeniden yakalama kararı verildi [ad5a309c35]. AİHM cephesinde bugün Barış Karabulut v. Türkiye (49012/21) yayımlandı: md. 5/1 ve 5/3 ihlali, 4.000 avro manevi tazminat, 1.000 avro masraf [001-253814]. İfade özgürlüğü alanında üç ayrı nicel veri seti geldi: MLSA'nın Kasım duruşma izleme raporu (22 duruşma, 110 sanık, 41 gazeteci), MLSA'nın yargı yılı verisi (mahkûmiyet oranı %20'den %37'ye, toplam 291 yıl ceza) ve Stichting Justice Square raporu (hapsedilen gazeteci sayısı 51'den 74'e, %45 artış) [ced7b4c101][0338198b35][b017b0c349]. AYM iki ayrı grup kararda 5651 uygulamasında keyfî sansüre karşı güvence eksikliğini yeniden saptadı ve derece mahkemelerinin 2023 kararına uymaması üzerine yeni ihlaller buldu; bu kayıtlar MLSA ve Bianet aktarımına dayanıyor, karar numaraları elimizde yok [6cfde2e8d2][c61bb85918]. Kayıt havuzunun önemli bölümü merkezin alanları dışında (FCA/EBA duyuruları, Eurovision, Myanmar, Zambiya) ve değerlendirmeye alınmadı.",
  "one_cikanlar": [
   {
-   "baslik": "AYM dört bireysel başvuruda X hesabı engellerini ihlal saydı, T24'te tedbir talebini reddetti",
-   "alan": "İfade ve basın özgürlüğü",
-   "neden_onemli": "Engelleme kararlarına karşı iç hukuk yolunun etkililiği merkezin hem AİHM başvurularında hem de T24 dosyasında (t60) dayandığı tartışma. Aynı kurumun bir yandan ihlal tespit edip diğer yandan derdest bir dosyada tedbir talebini reddetmesi, giderimin zamanlaması sorununu gösteriyor. Kararların numaraları ve gerekçeleri kayıtlarda yok.",
-   "yenilik": "İlk kez: T24 dosyasında AYM'nin tedbir talebini reddettiği ve dört X başvurusunda ihlal bulduğu bu pencerede bildirildi.",
+   "baslik": "Kesin tahliye kararının kanunda öngörülmeyen itiraz usulüyle kaldırılması ve tahliyeyi veren hâkimin görevden alınması",
+   "alan": "İfade ve basın özgürlüğü / avukat hakları",
+   "neden_onemli": "İzmir 16. Asliye Ceza Mahkemesi 27 Kasım'da itiraz mercii olarak Akdoğdu'nun tahliyesine karar verdi; CMK 271/4 uyarınca itiraz merciinin kararı kesindir ve tek istisna merciin ilk kez verdiği tutuklama kararıdır. Savcılığın itirazı üzerine tahliyeyi veren hâkim mahkemeden alındı, yerine bakan 53. Asliye Ceza hâkimi 30 Kasım'da tahliyeyi iptal edip yakalama kararı verdi. Bu, merkezin md. 5/1 'kanunla öngörülen usul' ve tabii hâkim argümanlarında doğrudan kullanılabilecek bir usul anomalisi.",
+   "yenilik": "İlk kez: 19 Kasım İzmir avukat gözaltıları dosyasında (t230) ilk tahliye kararı verildi, ardından aynı karar hâkim değiştirilerek kaldırıldı.",
    "ayrintilar": [
-    "MLSA Free Web haftalık bülteni, 23-29 Kasım 2026 dönemi",
-    "AYM: T24 haber sitesine erişim engeline ilişkin tedbir talebi reddedildi",
-    "AYM: dört bireysel başvuruda X hesabı engellerinin ifade özgürlüğünü ihlal ettiğine karar verildi"
+    "19 Kasım 2026: İzmir'de dört ÇHD yönetici/üyesi avukat gözaltına alındı — Yemen Cankan, Bahattin Özdemir, Veysi Çetin, Erdoğan Akdoğdu",
+    "27 Kasım: İzmir 16. Asliye Ceza Mahkemesi Akdoğdu'nun tahliyesine karar verdi",
+    "30 Kasım: İzmir 53. Asliye Ceza hâkimi tahliyeyi iptal etti, yakalama kararı verdi; diğer üçünün itirazları reddedildi",
+    "30 Kasım: Ankara Barosu 'Yargı yetkisi kanunda öngörülmeyen usuller yaratılarak kullanılamaz' başlıklı açıklama yayımladı",
+    "Dayanak maddeler: CMK md. 271/4, Anayasa md. 37 (tabii hâkim)"
    ],
-   "mekanizma": "AYM bireysel başvuru; 5651 s. Kanun",
-   "karsi_okuma": "Kayıtlar ihlal kararlarının hangi hesaplara, hangi tarihli engellere ilişkin olduğunu ve tazminat/giderim içerip içermediğini göstermiyor; AYM'nin T24'te esasa ilişkin bir görüş açıkladığı da söylenemez.",
+   "mekanizma": "CMK md. 271/4; Anayasa md. 37",
+   "karsi_okuma": "Kayıt, Arrested Lawyers Initiative'in aktarımına ve İzmir Çağdaş Avukatlar Grubu'nun beyanına dayanıyor; hâkimin görevden alınmasının gerekçesi, HSK ya da mahkeme kararı metni elimizde yok. Akdoğdu'nun fiilen yeniden yakalanıp yakalanmadığı da kayıtta yok.",
    "kayitlar": [
-    "cbc65cf7f7",
-    "55c1c2a0e2"
+    "ad5a309c35"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Tarımdan Haber'in X hesabının tamamı altı paylaşım nedeniyle 8/A ile engellendi; haftada en az 37 Instagram hesabı erişilemez",
-   "alan": "İfade ve basın özgürlüğü",
-   "neden_onemli": "Hesabın tümüne yönelik engelin 'paylaşımların sayısı ve benzer niteliği' gerekçesiyle kurulması, t33'teki toplu 8/A pratiğinin tematik haberciliğe (tarım) yayıldığını gösteriyor. Karar milletvekilleri tarafından meclis gündemine taşınmış; bu, iç hukukta itiraz dışında siyasi bir denetim kanalının da işletildiğini gösteriyor.",
-   "yenilik": "İlk kez: 24 Kasım tarihli 2026/18061 D. İş sayılı karar ve haftalık 37 Instagram hesabı sayımı bu pencerede geldi.",
-   "ayrintilar": [
-    "Ankara 1. Sulh Ceza Hâkimliği, 24 Kasım 2026, 2026/18061 D. İş, 5651 md. 8/A",
-    "Altı paylaşım gerekçe gösterildi; hesabın tamamı engellendi",
-    "Tarımdan Haber itiraz etti, @tarimdanhabertr hesabından yayına devam ediyor",
-    "24 Kasım: Sol Parti Eskişehir il örgütünün hesabına engel; karar mercii ve gerekçe açıklanmadı",
-    "27 Kasım itibarıyla bir hafta içinde en az 37 Instagram hesabı Türkiye'den erişilemez",
-    "ZDF'nin Daltonlar belgeseline ve kamu ihalesi alan bir şirket yöneticisinin yargılanmasına ilişkin habere erişim engeli"
-   ],
-   "mekanizma": "5651 s. Kanun md. 8/A",
-   "karsi_okuma": "Engellenen 37 Instagram hesabının kimliği, dayanak kararlar ve bunların gazetecilikle ilgisi kayıtlarda yok; sayı tek bir izleme kuruluşunun sayımına dayanıyor.",
-   "kayitlar": [
-    "cbc65cf7f7",
-    "55c1c2a0e2"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Steam'de engellenen oyun sayfası sayısı 1.281'e çıktı, bir ayda %67 artış",
-   "alan": "İfade ve basın özgürlüğü",
-   "neden_onemli": "Sulh ceza hâkimliklerinin içerik engelleme pratiğinin oyun platformlarına ölçekli biçimde yayıldığını belgeliyor ve t149'daki 1 Kasım düzenlemesinin uygulama bağlamını veriyor. İFÖD, kararların teknik olarak uygulanmasının platformun içeriği Türkiye'den görünmez kılmasıyla aynı şey olmadığını ayrıca vurguluyor; bu ayrım t47'deki tartışmanın ters örneği.",
-   "yenilik": "28 Ekim'deki 767 sayısı 1.281'e çıktı (%67 artış) ve 1 Kasım'da yürürlüğe giren Ek Madde 5 ilk kez bu sayımla birlikte değerlendirildi.",
-   "ayrintilar": [
-    "27 Ağustos 2026: 45 oyun sayfası; 25 Eylül: 255; 28 Ekim: 767; 29 Kasım: 1.281",
-    "1.281 oyunun 1.276'sı (%99,6) Steam'in yetişkin içerik sınıflandırmasında en az bir kategoride",
-    "LGBTİ+ etiketi 321 oyunda bulunuyor, normalize ağırlık sıralamasında 18. sırada",
-    "7578 s. Kanun md. 23 ile 5651'e eklenen Ek Madde 5, 1 Kasım 2026'da yürürlükte: günlük erişimi 100 binden fazla yurt dışı kaynaklı oyun platformlarına temsilci zorunluluğu",
-    "Steam engellenen sayfaları Türkiye'den görünmez kılmadı"
-   ],
-   "mekanizma": "5651 s. Kanun Ek Madde 5; sulh ceza engelleme",
-   "karsi_okuma": "Sayım tek bir izleme projesinin (EngelliWeb) tespitine dayanıyor; kararların mercileri, tarihleri ve gerekçeleri kayıtlarda tek tek yok. Engellerin yeni düzenlemeden kaynaklandığı da doğrulanmış değil.",
-   "kayitlar": [
-    "bd2ad3bf7d"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Fon soruşturmasında 14 gözaltı: Orkun Altınbaş ve eski BDDK başmurakıbı Sinan Çam",
-   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
-   "neden_onemli": "Soruşturmanın daha önce kayyım atanan Sümer Varlık Yönetim ve bağlantılı şirketlerdeki işlemlere bağlanması, t193 ve t248'deki kayyım/el koyma zincirini sürdürüyor. Denetim otoritesi mensuplarının şüpheli konumuna geçmesi, dosyanın idari denetim boyutunu da içine aldığını gösteriyor.",
-   "yenilik": "t193'te 9 Kasım'dan bu yana ilk hareket: yeni bir gözaltı dalgası ve isim listesi bildirildi.",
-   "ayrintilar": [
-    "14 kişi gözaltında",
-    "Gözaltındakiler arasında Altınbaş ailesinden Orkun Altınbaş ve eski BDDK Başmurakıbı Sinan Çam",
-    "Operasyonun daha önce kayyım atanan Sümer Varlık Yönetim ve bağlantılı şirketlerdeki işlemlerle ilişkilendirildiği belirtiliyor"
-   ],
-   "mekanizma": "Kayyım atama; mali suç soruşturması",
-   "karsi_okuma": "Tek kaynaklı haber; savcılık duyurusu, isnat edilen suç, gözaltı kararının mercii ve sevk sonucu kayıtlarda yok. Gözaltıların önceki 455 şüpheli operasyonuyla aynı dosya olduğu doğrulanmış değil.",
-   "kayitlar": [
-    "dfe4248d76"
-   ],
-   "guven": "düşük"
-  },
-  {
-   "baslik": "AYM'de başkanlık seçimi 9 Aralık'ta yapılacak",
+   "baslik": "Barış Karabulut v. Türkiye: md. 5/1 ve 5/3 ihlali, 4.000 avro tazminat",
    "alan": "AİHM başvuruları ve kararların icrası",
-   "neden_onemli": "Merkezin icra dosyalarında AYM kararlarının uygulanması (t226, t247) ve bireysel başvuru pratiği merkezî yer tutuyor; başkanlık değişiminin takvimi bu nedenle izlenmeli.",
-   "yenilik": "İlk kez: seçim tarihi ve Kadir Özkaya'nın görev süresinin bitiş tarihi bu pencerede duyuruldu.",
+   "neden_onemli": "İkinci Daire komitesi, 22 Eylül 2021 tarihli 49012/21 sayılı başvuruda oybirliğiyle md. 5 §§ 1 ve 3 ihlali saptadı; md. 5/4 şikâyetinin esası incelenmedi. Üç aylık ödeme süresiyle 4.000 avro manevi tazminat ve 1.000 avro masrafa hükmedildi, maddi tazminat talebi nedensellik bağı yokluğundan reddedildi. Türkiye kaynaklı md. 5 komite kararları serisi (t3, t227) 17 Kasım'daki dört kararın ardından sürüyor.",
+   "yenilik": "İlk kez: bugün yayımlanan yeni bir AİHM kararı; 17 Kasım kararlarındaki 5.000 avro toplu formülünden farklı olarak tazminat ve masraf ayrı kalemlerde hükmedildi.",
    "ayrintilar": [
-    "Seçim 9 Aralık 2026'da yapılacak",
-    "Başkan Kadir Özkaya'nın görev süresi 22 Aralık 2026'da doluyor"
+    "Başvuru no. 49012/21, 22 Eylül 2021'de yapıldı",
+    "Başvurucu: Rojda Barış Karabulut, 1992 doğumlu, Diyarbakır'da yaşıyor; temsilciler Diyarbakır barosundan G. G. Engin, N. Budakın ve M. B. Baltacı",
+    "Talep: 10.000 avro maddi, 20.000 avro manevi tazminat, 5.071,71 avro masraf",
+    "Hüküm: 4.000 avro manevi tazminat + 1.000 avro masraf, üç ay içinde ödeme",
+    "Heyet: Jovan Ilievski (başkan), Péter Paczolay, Juha Lavapuro"
    ],
-   "mekanizma": "AYM başkanlık seçimi",
-   "karsi_okuma": "Adaylar ve seçimin dosya pratiğine etkisi hakkında kayıtlarda bilgi yok; kurumsal yönelim değişeceği çıkarımı yapılamaz.",
+   "mekanizma": "AİHS md. 5/1-c ve md. 5/3",
+   "karsi_okuma": "Karar komite usulünde verildi ve yerleşik içtihada dayanıyor; genel tedbir ya da md. 46 yönünde bir tespit içermiyor. Metinde başvurucunun hangi isnatla tutulduğuna ilişkin bölüm elimizdeki özetten kesilmiş.",
    "kayitlar": [
-    "c9c4dfcffa"
+    "001-253814"
+   ],
+   "guven": "yüksek"
+  },
+  {
+   "baslik": "MLSA ve Justice Square verileri: mahkûmiyet oranı %37'ye, hapsedilen gazeteci sayısı 74'e çıktı",
+   "alan": "İfade ve basın özgürlüğü",
+   "neden_onemli": "Üç ayrı veri seti aynı pencerede geldi. MLSA'ya göre ifade özgürlüğü davalarında mahkûmiyet oranı bir yargı yılında %20'den %37'ye çıktı, verilen cezalar toplamı 291 yıl. Stichting Justice Square, Eylül 2025–Eylül 2026'da hapsedilen/tutuklu gazeteci sayısını 74 olarak veriyor; önceki dönem için AB Komisyonu'nun 4 Kasım raporunda aktarılan sayı 51. Bu sayılar merkezin md. 10 ve iç hukuk yolu etkililiği argümanlarında nicel dayanak oluşturuyor.",
+   "yenilik": "İlk kez: Kasım ayı duruşma izleme raporu, yargı yılı mahkûmiyet oranı ve Justice Square'in basın özgürlüğü raporu bu pencerede yayımlandı.",
+   "ayrintilar": [
+    "MLSA Kasım 2026: 22 duruşma, 110 sanık, 41'i gazeteci; İstanbul 13, Ankara 6, Diyarbakır 2, Aydın 1",
+    "NATO zirvesi protesto davası tek başına 45 sanık",
+    "Kasım'da dört dosyada hüküm: İHD yönetim kurulu üyesi Tuğba Kahraman 12 Kasım'da beraat (önceden üç ay cezaevinde); gazeteci Fırat Fıstık 'halkı yanıltıcı bilgiyi alenen yayma'dan 1 yıl 3 ay",
+    "MLSA yargı yılı: mahkûmiyet oranı %20 → %37, toplam 291 yıl hapis",
+    "Justice Square: hapsedilen gazeteci 51 → 74 (%45 artış); KHK'larla 204 medya/yayın kuruluşu kapatıldı, 179'u hâlâ kapalı (70 gazete, 41 radyo, 38 TV, 20 dergi, 6 ajans, 29 yayınevi/dağıtım); en az 11 TV ve dijital yayın organı TMSF yönetiminde"
+   ],
+   "mekanizma": "TCK 217/A; AİHS md. 10",
+   "karsi_okuma": "Sayılar sivil toplum izlemesine dayanıyor; MLSA verisi yalnızca izlenebilen duruşmaları kapsar, ülke geneli için temsil iddiası taşımaz. 74 ve 51 rakamları Justice Square'in AB Komisyonu raporundan aktardığı sivil toplum verisidir, resmî istatistik değildir.",
+   "kayitlar": [
+    "ced7b4c101",
+    "0338198b35",
+    "b017b0c349"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "İmamoğlu'nun Brüksel Özgür Üniversitesi diploması iddiası üzerine savcılık soruşturması",
-   "alan": "Belçika ve AB mevzuatı",
-   "neden_onemli": "İddia, Belçika'daki bir üniversiteden alındığı öne sürülen 2 Temmuz 2026 tarihli belgenin Türkçe tercümesinin 25 Kasım'da Ankara'da noter onayına sunulmasına dayandırılıyor; Belçika makamlarına yönelik bir bilgi/adli yardım talebi doğurabilir.",
-   "yenilik": "İlk kez: diploma iddiası ve savcılık soruşturması bu pencerede kayda geçti.",
+   "baslik": "AYM, 5651 uygulamasında güvence eksikliğini yeniden saptadı; derece mahkemelerinin 2023 kararına uymaması üzerine yeni ihlaller",
+   "alan": "İfade ve basın özgürlüğü",
+   "neden_onemli": "İki ayrı aktarıma göre AYM, internet kanununun bir hükmünün keyfî sansüre karşı yeterli güvence içermediğini yineleyerek erişim engellerini ifade özgürlüğü ihlali saydı; ayrı bir grup kararda derece mahkemelerinin 2023 tarihli AYM kararına uymaması nedeniyle bağımsız bir haber sitesi ve bir ifade özgürlüğü savunucusu yönünden yeni ihlaller buldu. Bu, dün verilen dört X hesabı ihlal kararının ardından aynı yöndeki ikinci dalga ve iç hukuk yolunun etkililiği tartışmasını (t33, t60) doğrudan ilgilendiriyor.",
+   "yenilik": "Dün dört X hesabı ihlali yazılmıştı; bugün eklenen boyut, derece mahkemelerinin 2023 tarihli AYM kararına uymaması üzerine ayrıca ihlal kurulması.",
    "ayrintilar": [
-    "İstanbul Üniversitesi diplomasının iptali Danıştay'ca onanmıştı",
-    "İddiaya konu belge 2 Temmuz 2026 tarihli, Türkçe tercümesi 25 Kasım'da Ankara'da noter onayından geçirilmiş",
-    "Savcılık soruşturma başlattı"
+    "Kayıtlarda bir karara ilişkin '24 Eylül' tarihine atıf var, ancak özet metni kesik",
+    "Başvurucular: bağımsız bir haber sitesi ve bir ifade özgürlüğü savunucusu (isim kayıtta geçmiyor)",
+    "Kaynaklar: MLSA ve Bianet aktarımı"
    ],
-   "mekanizma": "Savcılık soruşturması; belgede sahtecilik isnadı",
-   "karsi_okuma": "Belgenin gerçekliği, üniversitenin açıklaması ve soruşturmanın isnadı kayıtlarda yok; iddia haber düzeyinde.",
+   "mekanizma": "5651 s. Kanun; Anayasa md. 26",
+   "karsi_okuma": "Her iki kayıt da ikincil aktarım; AYM karar numaraları, başvurucu kimlikleri ve ihlalin hangi fıkraya ilişkin olduğu elimizde yok. Kararların Resmî Gazete'de yayımlanıp yayımlanmadığı da doğrulanmamıştır.",
    "kayitlar": [
-    "54e30f7567"
+    "6cfde2e8d2",
+    "c61bb85918"
    ],
    "guven": "düşük"
+  },
+  {
+   "baslik": "Sincan'da ölen ihraç öğretmenin hücre arkadaşıyla görüşme talebi engellendi",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı (mahpus sağlığı)",
+   "neden_onemli": "23 Kasım'da ölen ihraç fizik öğretmeni Mustafa Tekinay dosyasında (t256) milletvekili Gergerlioğlu, hücre arkadaşıyla görüşmek için Ceza ve Tevkifevleri Genel Müdürlüğü'ne başvurdu, yanıt alamadı ve cezaevine alınmadı. Cezaevi idaresi ölümü intihar olarak nitelemiş; ölüm nedenine ilişkin resmî açıklama ve soruşturma açılıp açılmadığı hâlâ bilinmiyor. Md. 2'nin usul boyutu (etkili soruşturma) açısından izlenmesi gereken bir engelleme.",
+   "yenilik": "26 Kasım'da ölüm ve nedeninin açıklanmaması kaydedilmişti; bugün eklenen, parlamenter denetim girişiminin engellenmesi ve idarenin intihar nitelemesi.",
+   "ayrintilar": [
+    "Tekinay 2016'da KHK ile ihraç edildi, 2017-2022 arasında cezaevinde kaldı",
+    "25 Eylül 2026'da İzmir'de, Muhsin Yazıcıoğlu'nun öldüğü 2009 helikopter kazasına ilişkin yeniden açılan soruşturma kapsamında gözaltına alındı",
+    "23 Kasım 2026'da Sincan Cezaevi'nde öldü; tutuklanmasından yaklaşık iki ay sonra",
+    "Gergerlioğlu cuma günü Genel Müdürlüğe başvurdu, yanıt gelmedi; cezaevi müdürü savcıya yönlendirdi, savcı telefonlara dönmedi"
+   ],
+   "mekanizma": "AİHS md. 2 (usul yükümlülüğü)",
+   "karsi_okuma": "Ölüm nedeni, depresyon ve önceki intihar girişimi bilgisi Gergerlioğlu'nun beyanına dayanıyor; adli tıp raporu ya da savcılık kararı elimizde yok. İdarenin intihar nitelemesi de ikincil kaynak üzerinden (Karar gazetesi) aktarılıyor.",
+   "kayitlar": [
+    "335b2b544d"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "Almanya'da Tacik muhalifin sınır dışı edilmesinin hukuka aykırı bulunması",
+   "alan": "İade, adli yardım ve iltica",
+   "neden_onemli": "Düsseldorf mahkemesi 23 Kasım'da Dilmurod Ergashev'in 2024'te hukuka aykırı biçimde sınır dışı edildiğine, BAMF'ın hedef ülkeyi belirleme yetkisi bulunmadığına hükmetti; Ergashev dönüşünde sekiz yıl hapis cezası aldı. BAMF ayrı bir kararla 18 Kasım'da Saidtaib Saidmamudov'u sınır dışı gözetiminden salıverdi. Geri gönderildikten sonra mahkûm edilme örüntüsü, merkezin Türkiye'ye geri gönderme dosyalarındaki non-refoulement argümanıyla aynı yapıyı taşıyor.",
+   "yenilik": "t138 dosyasında ilk kez bir Alman mahkemesinin geçmiş bir sınır dışının hukuka aykırılığını tespit ettiği karar geldi.",
+   "ayrintilar": [
+    "23 Kasım 2026: Düsseldorf mahkemesi kararı — BAMF'ın sınır dışı hedef ülkesini belirleme yetkisi yoktu",
+    "Ergashev Tacikistan'da siyasi gerekçeli isnatlarla sekiz yıl hapis cezası aldı",
+    "18 Kasım 2026: BAMF, 51 yaşındaki Saidmamudov'un sınır dışı gözetiminden salıverilmesine karar verdi",
+    "Ocak–Ağustos 2026 arasında Almanya'dan Tacikistan'a 27 sınır dışı; yarıdan fazlası Kuzey Ren-Vestfalya'dan"
+   ],
+   "mekanizma": "Non-refoulement; Alman idari yargı denetimi",
+   "karsi_okuma": "Karar metni elimizde yok; HRW aktarımına dayanıyor. Kararın Ergashev'in Almanya'ya dönüşünü sağlayıp sağlamayacağı ya da tazminat doğurup doğurmayacağı kayıtta belirtilmemiş; Türkiye dosyalarına doğrudan emsal oluşturduğu da gösterilemez.",
+   "kayitlar": [
+    "449bdca197"
+   ],
+   "guven": "orta"
   }
  ],
  "alan_notlari": [
   {
    "alan": "İfade ve basın özgürlüğü",
    "durum": "hareketli",
-   "not": "Haftalık izleme verileri üç koldan geldi: AYM'nin dört X başvurusunda ihlal kararı ve T24'te tedbir reddi, Tarımdan Haber'in hesabına 8/A engeli ve haftada en az 37 Instagram hesabı, Steam'de 1.281 oyun sayfası. Engel kararlarının gerekçelendirilmemesi her üç kayıtta da tekrarlanan tema.",
+   "not": "MLSA'nın Kasım duruşma raporu ve yargı yılı mahkûmiyet oranı verisi, Justice Square'in gazeteci hapsi sayıları ve AYM'nin iki grup 5651 kararı aynı pencerede geldi. Halk TV soruşturmasında sunucu Ece Üner ev hapsine alındı, altı kişi tutuklandı; Eskişehir'de NATO zirvesi protestosundan 35 kişi hakkında iddianame düzenlendi.",
    "kayitlar": [
-    "cbc65cf7f7",
-    "55c1c2a0e2",
-    "bd2ad3bf7d"
+    "ced7b4c101",
+    "0338198b35",
+    "b017b0c349",
+    "6cfde2e8d2",
+    "c61bb85918",
+    "e2d94661bd",
+    "881f613847"
    ]
   },
   {
-   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "alan": "AİHM başvuruları ve kararların icrası",
    "durum": "hareketli",
-   "not": "Fon soruşturmasında 14 gözaltı bildirildi, aralarında eski bir BDDK başmurakıbı var [dfe4248d76]. Ayrıca FCA, BM yaptırımlarının 28 Eylül 2025'te uygulanması ve BK yaptırımlarının 1 Ekim 2025'te yeniden yürürlüğe girmesinin ardından Bank Sepah International Plc'nin administration başvurusuna itiraz edilmeyeceğini duyurdu [6f56d575e6].",
+   "not": "Barış Karabulut v. Türkiye (49012/21) yayımlandı: md. 5/1 ve 5/3 ihlali, 4.000 + 1.000 avro. Ayrıca Strasbourg Observers'ta A.G. v. İsviçre (15345/20) üzerine, tutukluluk sırasında doğum ve eşin dışlanmasına ilişkin md. 8 usul ihlali değerlendirmesi yayımlandı; bu karar Türkiye dosyalarına ilişkin değil ama tutuklulukta aile hayatı güvenceleri bakımından not edilmeli.",
    "kayitlar": [
-    "dfe4248d76",
-    "6f56d575e6"
+    "001-253814",
+    "d3c1fffe9e"
+   ]
+  },
+  {
+   "alan": "İfade ve basın özgürlüğü / avukat hakları",
+   "durum": "hareketli",
+   "not": "İzmir'de ÇHD'li dört avukattan Akdoğdu'nun kesin tahliye kararı, tahliyeyi veren hâkimin görevden alınmasının ardından kaldırıldı; Ankara Barosu tabii hâkim ilkesine aykırılık açıklaması yaptı. OIAD'ın Tunuslu avukat Ayachi Hammami kampanyası önceki pencerede değerlendirilmişti.",
+   "kayitlar": [
+    "ad5a309c35",
+    "e408f5e73e"
+   ]
+  },
+  {
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "durum": "hareketli",
+   "not": "Sincan'da ölen ihraç öğretmen Tekinay dosyasında milletvekilinin cezaevi görüşmesi engellendi, ölüm nedeni açıklanmadı. Justice Square raporu KHK ile kapatılan 204 medya kuruluşundan 179'unun hâlâ kapalı olduğunu ve en az 11 yayın organının TMSF yönetiminde bulunduğunu kaydediyor.",
+   "kayitlar": [
+    "335b2b544d",
+    "b017b0c349"
    ]
   },
   {
    "alan": "İade, adli yardım ve iltica",
    "durum": "olağan",
-   "not": "Rechtbank Den Haag'ın 8 Ekim 2026 tarihli ECLI:NL:RBDHA:2026:35515 (NL26.13409-V) kararı yayımlandı: iltica başvurusunun reddine karşı açılan davanın usulden reddine yönelik verzet (itiraz) yolu işletilmiş; kayıtta yalnızca özet düzeyinde bilgi var. Ayrıca Oxford Human Rights Hub, İspanya ve Türkiye'nin denizde kurtarma/önleme/geri gönderme pratiğini karşılaştıran ikinci bölümü yayımladı.",
+   "not": "Hollanda Yargıtay başsavcılığının 24 Kasım tarihli mütalaası (ECLI:NL:PHR:2026:1132, 26/02756), Türkiye'ye infaz amaçlı iadede savunma hakkının yeterince kullanılıp kullanılamadığına ilişkin temyiz nedenini reddediyor. Almanya'da Tacikistan'a sınır dışı dosyalarında bir mahkeme ve BAMF kararı geldi.",
    "kayitlar": [
-    "8f948fe641",
-    "aa448eaa18"
+    "c66acc05bf",
+    "449bdca197"
    ]
   },
   {
-   "alan": "AİHM başvuruları ve kararların icrası",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
    "durum": "olağan",
-   "not": "Bu pencerede yeni AİHM karar metni gelmedi. İç hukukta AYM'nin 9 Aralık'taki başkanlık seçimi duyuruldu [c9c4dfcffa]; AYM ayrıca konkordato tedbirine itiraz edilememesine ilişkin düzenlemeyi iptal etti [3e61c733c5].",
+   "not": "Esenyurt'un görevden uzaklaştırılmış belediye başkanı Ahmet Özer'in örgüt üyeliğinden aldığı altı yılı aşkın ceza istinafta onandı. FCA, Bank Sepah International Plc'nin administration başvurusuna ilişkin notunu önceki pencerede yayımlamıştı; bugün ayrıca ilgisiz bir şirketin administration'ı duyuruldu.",
    "kayitlar": [
-    "c9c4dfcffa",
-    "3e61c733c5"
+    "6d1221cd8e",
+    "6f56d575e6",
+    "6efdb03041"
    ]
   },
   {
-   "alan": "İfade ve basın özgürlüğü / avukat hakları",
+   "alan": "Mevzuat izleme (çok alanlı)",
    "durum": "olağan",
-   "not": "OIAD, Tunuslu avukat Ayachi Hammami için tahliye kampanyası başlattı; 2 Aralık 2025'ten beri tutuklu, cezası 3 Eylül 2026'da Yargıtay'ın temyiz reddiyle kesinleşti.",
+   "not": "1 Aralık 2026 tarihli Resmî Gazete'de (sayı 33447) 10 madde yayımlandı; AYM kararlarından biri 5403 sayılı Kanun'un 8/B maddesindeki Bakanlık izni şartını hukuki belirlilik ve mülkiyet hakkı yönünden iptal etti, diğerleri (HMK md. 221, 7269 geçici md. 27, TMK md. 40) reddedildi. Merkezin çekirdek dosyalarıyla doğrudan bağlantı kurulmadı.",
    "kayitlar": [
-    "e408f5e73e"
+    "ecbdebff32"
    ]
   },
   {
    "alan": "Belçika ve AB mevzuatı",
    "durum": "olağan",
-   "not": "FRA entegrasyon ve kapsayıcılığın insan hakları temelli değerlendirilmesine ilişkin ana sonuçları yayımladı [efd106cd28]; Verfassungsblog, AB'nin kendi hukuk devleti standartlarına uyumuna ilişkin 'eksik bölüm' çalışmasının üçüncüsünü duyurdu [74aaa1d076]. HRW'nin Platform Çalışması Direktifi'nin 2 Aralık 2026 aktarım süresine ilişkin çağrısı merkezin dosyalarıyla doğrudan ilgili değil [fc50cc6234].",
+   "not": "İmamoğlu'nun Belçika'daki üniversiteden lisans derecesini tutukluyken tamamladığı üniversitece teyit edildi; Ankara savcılığı sahte diploma soruşturması açtığını duyurdu. FRA'nın 2025 sivil alan istişare belgesi yayımlandı, içerik kayıtta yok.",
    "kayitlar": [
-    "efd106cd28",
-    "74aaa1d076",
-    "fc50cc6234"
+    "8698a89ea5",
+    "0153f5ac69"
    ]
-  }
- ],
- "dosya_derinlesmesi": [
+  },
   {
-   "baslik": "T24'ün erişime engellenmesi (İstanbul 1. Sulh Ceza Hâkimliği 2026/8894) ve AYM'nin tedbir talebini reddetmesi",
-   "alan": "İfade ve basın özgürlüğü",
-   "elimizde": "Bugün yeni olan: MLSA bülteni AYM'nin T24 engeline ilişkin tedbir talebini reddettiğini bildiriyor; aynı dönemde AYM dört ayrı bireysel başvuruda X hesabı engellerini ifade özgürlüğü ihlali saydı [cbc65cf7f7]. Dosyada daha önce kayda geçen unsur, T24 sitesinin ve X hesabının İstanbul 1. Sulh Ceza Hâkimliği'nin 2026/8894 sayılı kararıyla engellenmesiydi (t60, son hareket 2 Kasım). Yani engel yürürlükte kalırken anayasa yargısı aynı tür tedbire başka dosyalarda ihlal demiş durumda.",
-   "eksik": "AYM'nin tedbir ret kararının tarihi, başvuru numarası ve gerekçesi kayıtlarda yok. Dört ihlal kararının hangi hesaplara ilişkin olduğu, giderim içerip içermediği ve T24 başvurusunun esastan derdest olup olmadığı da doğrulanamıyor.",
-   "izlenecek_adim": "AYM'nin T24 başvurusunda esasa ilişkin kararı ile dört ihlal kararının Kararlar Bilgi Bankası'nda/Resmî Gazete'de yayımlanması izlenmeli; sulh ceza hâkimliği nezdindeki itirazın sonucu da takip edilmeli.",
-   "dayanak": "Tedbir talebinin reddi ile paralel dosyalarda ihlal tespiti arasındaki açı, erişim engellerine karşı iç hukuk yolunun giderim sağlama hızına ilişkin merkezin argümanına veri oluşturabilir.",
+   "alan": "Kolluk ve terörle mücadele politikası",
+   "durum": "olağan",
+   "not": "İçişleri Bakanlığı üç duyuru yayımladı: 'Terör örgütleriyle mücadele derinleştirilecek', 'Yeni nesil suç örgütlerine terör infazı' ve Bilecik'te üniversite öğrencilerine terörle mücadele bilgilendirmesi; üçü de başlık düzeyinde, içerik yok. Ankara merkezli 13 ilde kaçak botoks/ilaç operasyonunda 50 gözaltı duyuruldu, merkezin dosyalarıyla bağlantısı görünmüyor.",
    "kayitlar": [
-    "cbc65cf7f7",
-    "55c1c2a0e2"
+    "57337171a0",
+    "708d1a8071",
+    "a5f5316117",
+    "010aec209a"
    ]
   }
  ],
+ "dosya_derinlesmesi": [],
  "kronoloji": [
   {
-   "tarih": "2026-08-27",
-   "adim": "İFÖD ilk incelemesinde Steam'de 45 oyun sayfasının Türkiye'den erişime engelli olduğunu açıkladı.",
+   "tarih": "2026-11-19",
+   "adim": "İzmir'de ÇHD yöneticisi/üyesi dört avukat gözaltına alındı: Yemen Cankan, Bahattin Özdemir, Veysi Çetin, Erdoğan Akdoğdu; sulh ceza hâkimliği tutukluluklarına karar verdi.",
    "kayitlar": [
-    "bd2ad3bf7d"
+    "ad5a309c35"
    ]
   },
   {
-   "tarih": "2026-09-25",
-   "adim": "İkinci duyuruda engellenen oyun sayfası sayısı 255'e yükseldi.",
+   "tarih": "2026-11-27",
+   "adim": "İzmir 16. Asliye Ceza Mahkemesi itiraz mercii sıfatıyla tutukluluk itirazlarını inceledi ve Akdoğdu'nun tahliyesine karar verdi; karar CMK 271/4 uyarınca kesindi.",
    "kayitlar": [
-    "bd2ad3bf7d"
+    "ad5a309c35"
    ]
   },
   {
-   "tarih": "2026-10-28",
-   "adim": "Üçüncü duyuruda sayı 767 olarak açıklandı.",
+   "tarih": "2026-11-27 sonrası",
+   "adim": "İzmir Cumhuriyet Başsavcılığı kesin tahliye kararına itiraz etti; tahliyeyi veren hâkim İzmir 16. Asliye Ceza Mahkemesi'nden alındı.",
    "kayitlar": [
-    "bd2ad3bf7d"
+    "ad5a309c35"
    ]
   },
   {
-   "tarih": "2026-11-01",
-   "adim": "7578 sayılı Kanun'un 23. maddesiyle 5651 sayılı Kanun'a eklenen Ek Madde 5 yürürlüğe girdi: günlük erişimi 100 binden fazla olan yurt dışı kaynaklı oyun platformlarına Türkiye'de temsilci belirleme yükümlülüğü getirildi.",
+   "tarih": "2026-11-30",
+   "adim": "16. Mahkemenin doğal hâkiminin yerine bakan İzmir 53. Asliye Ceza hâkimi tahliye kararını kaldırdı ve yakalama kararı verdi; Cankan, Özdemir ve Çetin'in itirazları reddedildi.",
    "kayitlar": [
-    "bd2ad3bf7d"
+    "ad5a309c35"
    ]
   },
   {
-   "tarih": "2026-11-29",
-   "adim": "İFÖD, engellenen oyun sayfası sayısının 1.281'e çıktığını (son ayda %67 artış) ve Steam'in bu sayfaları Türkiye'den henüz görünmez kılmadığını açıkladı.",
+   "tarih": "2026-11-30",
+   "adim": "Ankara Barosu 'Yargı yetkisi kanunda öngörülmeyen usuller yaratılarak kullanılamaz' başlıklı açıklamasında kanunilik, hukuki belirlilik ve Anayasa md. 37 tabii hâkim ilkesine aykırılık saptadı.",
    "kayitlar": [
-    "bd2ad3bf7d"
+    "ad5a309c35"
    ]
   }
  ],
  "izlenecekler": [
-  "AYM'nin X hesabı engellerine ilişkin dört ihlal kararının metinleri ve T24 dosyasındaki esas kararı",
-  "Tarımdan Haber'in 2026/18061 D. İş sayılı karara itirazının sonucu ve 8/A gerekçelendirmesi",
-  "Fon soruşturmasında gözaltına alınan 14 kişinin sevk sonucu ve Sümer Varlık Yönetim'e ilişkin kayyım işlemleri",
-  "9 Aralık'taki AYM başkanlık seçimi ve 22 Aralık'ta dolacak görev süresi",
-  "Steam engellemelerinin 1 Kasım'da yürürlüğe giren Ek Madde 5 uygulamasıyla ilişkisi ve platformun yanıtı"
+  "Erdoğan Akdoğdu'nun fiilen yeniden yakalanıp yakalanmadığı, hâkimin görevden alınmasına ilişkin HSK işlemi ve diğer üç ÇHD'li avukatın tutukluluk seyri",
+  "Barış Karabulut (49012/21) kararının üç aylık ödeme süresi ve Bakanlar Komitesi md. 5 grubundaki konumlandırılması",
+  "AYM'nin 5651 kararlarının karar numaraları, başvurucu kimlikleri ve Resmî Gazete'de yayımlanması; derece mahkemelerinin 2023 kararına uymaması tespitinin genel tedbir boyutu",
+  "Mustafa Tekinay'ın ölümüne ilişkin savcılık soruşturmasının açılıp açılmadığı ve adli tıp bulgusunun açıklanması",
+  "Hoge Raad'ın Türkiye'ye infaz amaçlı iade dosyasında (26/02756) PG mütalaasını izleyecek kararı",
+  "MLSA'nın yargı yılı raporunun tam metni: %37 mahkûmiyet oranı ve 291 yıllık cezanın dosya dökümü"
  ],
- "gun": "2026-11-30",
- "olusturma": "2026-11-30T11:04+00:00",
+ "gun": "2026-12-01",
+ "olusturma": "2026-12-01T18:39+00:00",
  "model": "claude-opus-5",
  "kayit_sayisi": 45,
  "kullanilan_kayitlar": [
+  "c66acc05bf",
   "673dd445f6",
-  "8f948fe641",
-  "116facc78c",
+  "ced7b4c101",
+  "ecbdebff32",
+  "010aec209a",
+  "b017b0c349",
+  "ad5a309c35",
+  "449bdca197",
+  "76662d857a",
+  "335b2b544d",
   "e408f5e73e",
   "fc50cc6234",
-  "a70d3182b9",
+  "c59bbfcb85",
+  "e913c95bc7",
+  "d3c1fffe9e",
+  "0153f5ac69",
+  "3b994d5a22",
+  "f5fd283362",
+  "f8a8056d92",
+  "6efdb03041",
   "d17eaeff59",
   "887597eb57",
   "275a385698",
-  "efd106cd28",
+  "6f8b12a650",
+  "b099e3f22b",
   "6f56d575e6",
-  "cbc65cf7f7",
-  "55c1c2a0e2",
-  "bd2ad3bf7d",
-  "7cb2c2bbe4",
-  "0d39da0652",
-  "a44f07e3e0",
-  "aa448eaa18",
-  "28dc155514",
-  "74aaa1d076",
-  "93962fc254",
-  "b2c3287480",
-  "195eea2327",
-  "a8230f122c",
-  "c9c4dfcffa",
-  "395bcfd5c2",
-  "73e29e1868",
-  "05d2d0b053",
-  "dfe4248d76",
-  "1f5bb70a49",
-  "54e30f7567",
-  "8c5c2d4865",
-  "a83c472643",
-  "3e61c733c5",
-  "dc695c1b9b",
-  "8080c7717e",
-  "0afcf73cd9",
-  "b41ef843ea",
-  "6e2ace7a2e",
-  "d582d89051",
-  "962a3504de",
-  "f0efb9244d",
-  "de718836a3",
-  "eea6b7c409",
-  "c343d77d6b"
+  "53787621b4",
+  "6cfde2e8d2",
+  "b4ceeaf408",
+  "0338198b35",
+  "e2d94661bd",
+  "93188bff5c",
+  "c61bb85918",
+  "881f613847",
+  "6d1221cd8e",
+  "708d1a8071",
+  "d06f80c374",
+  "a5f5316117",
+  "42e9868f09",
+  "ba905ea9cf",
+  "95197cc522",
+  "57337171a0",
+  "7fcc1fd17e",
+  "8698a89ea5",
+  "68540a5317"
  ],
- "maliyet_usd": 0.7252,
- "girdi_token": 51031,
- "cikti_token": 15847,
+ "maliyet_usd": 0.9796,
+ "girdi_token": 60756,
+ "cikti_token": 22638,
  "arka_uc": "api",
  "uyari": "Bu değerlendirme, taranan kaynakların kendi başlık ve özetlerine dayanarak yapay zekâ ile üretilmiştir; hukuki tavsiye değildir ve birincil kaynakta doğrulanmadan dosyaya esas alınamaz.",
  "denetim": {
   "kontroller": [
+   {
+    "id": "brifing",
+    "hukum": "dayanaklı",
+    "not": ""
+   },
    {
     "id": "one1",
     "hukum": "dayanaklı",
@@ -553,14 +1746,44 @@
     "id": "one6",
     "hukum": "dayanaklı",
     "not": ""
+   },
+   {
+    "id": "bir1",
+    "hukum": "dayanaklı",
+    "not": ""
+   },
+   {
+    "id": "bir2",
+    "hukum": "dayanaklı",
+    "not": ""
+   },
+   {
+    "id": "bir3",
+    "hukum": "dayanaklı",
+    "not": ""
+   },
+   {
+    "id": "bir4",
+    "hukum": "dayanaklı",
+    "not": ""
+   },
+   {
+    "id": "bir5",
+    "hukum": "dayanaklı",
+    "not": ""
+   },
+   {
+    "id": "bir6",
+    "hukum": "dayanaklı",
+    "not": ""
    }
   ],
-  "genel": "Tüm iddialar gösterilen kayıtlarla olgusal olarak örtüşüyor.",
+  "genel": "Tüm iddialar gösterilen kayıt ve birincil belgelerle örtüşüyor, önemli bir olgu sapması tespit edilmedi.",
   "model": "claude-sonnet-5",
-  "girdi_token": 34587,
-  "cikti_token": 468,
-  "maliyet_usd": 0.0739,
-  "iddia_sayisi": 7
+  "girdi_token": 48426,
+  "cikti_token": 1303,
+  "maliyet_usd": 0.1099,
+  "iddia_sayisi": 13
  },
  "takip_acik": [
   {
@@ -584,8 +1807,8 @@
    "baslik": "AİHM'deki Türkiye kaynaklı derdest başvuru birikiminin seyri ve Yalçınkaya grubu dosyaları",
    "alan": "AİHM başvuruları ve kararların icrası",
    "acildi": "2026-09-17",
-   "son_hareket": "2026-11-26",
-   "hareket_sayisi": 19
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 20
   },
   {
    "id": "t4",
@@ -696,16 +1919,16 @@
    "baslik": "Stichting Justice Square raporundaki el koyma verileri ve Şubat 2025 tarihli TMSF kayyım yasasının uygulanması",
    "alan": "Yaptırım listeleri ve malvarlığı dondurma",
    "acildi": "2026-09-22",
-   "son_hareket": "2026-11-19",
-   "hareket_sayisi": 4
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 5
   },
   {
    "id": "t31",
    "baslik": "Avukatların mesleki faaliyet ve beyanları nedeniyle hapis cezasına çarptırılması: Belarus'ta Dmitri Laevski, Hong Kong'da Chow Hang-tung",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-22",
-   "son_hareket": "2026-11-30",
-   "hareket_sayisi": 20
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 21
   },
   {
    "id": "t32",
@@ -720,8 +1943,8 @@
    "baslik": "5651 sayılı Kanun'un 8/A maddesiyle ekonomi ve finans içerikli X hesaplarına toplu erişim engeli",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-23",
-   "son_hareket": "2026-11-30",
-   "hareket_sayisi": 29
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 30
   },
   {
    "id": "t34",
@@ -760,8 +1983,8 @@
    "baslik": "TCK 217/A 'halkı yanıltıcı bilgiyi alenen yayma' soruşturmasının erişim engeli gerekçesi olarak kullanılması (Ali Tarakçı dosyası)",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-27",
-   "son_hareket": "2026-11-14",
-   "hareket_sayisi": 8
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 9
   },
   {
    "id": "t47",
@@ -880,8 +2103,8 @@
    "baslik": "Mart 2024 yerel seçimlerinden bu yana 40 CHP'li belediye başkanının tutuklanması ve bazı belediyelere kayyım atanması",
    "alan": "Yaptırım listeleri ve malvarlığı dondurma",
    "acildi": "2026-10-10",
-   "son_hareket": "2026-11-06",
-   "hareket_sayisi": 11
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 12
   },
   {
    "id": "t94",
@@ -952,8 +2175,8 @@
    "baslik": "Halk TV'ye kayyum atanması, yayının durdurulması, sahibi ve 16 kişi hakkındaki yakalama kararı ve altı platformdaki hesaplara uygulanan 8/A engeli",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-10-15",
-   "son_hareket": "2026-11-27",
-   "hareket_sayisi": 11
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 12
   },
   {
    "id": "t111",
@@ -980,28 +2203,12 @@
    "hareket_sayisi": 1
   },
   {
-   "id": "t114",
-   "baslik": "Ankara 8. mahkemesinin Mahir Çayan derlemesine el koyma kararı ve editör hakkındaki terör propagandası yargılaması",
-   "alan": "İfade ve basın özgürlüğü",
-   "acildi": "2026-10-16",
-   "son_hareket": "2026-10-16",
-   "hareket_sayisi": 0
-  },
-  {
    "id": "t115",
    "baslik": "FRA'nın zorla geri gönderme izleme raporu: izleme bulgularını yayımlamayan üye devletler ve kısıtlama tedbirlerinin sistematik kullanımı",
    "alan": "İade, adli yardım ve iltica",
    "acildi": "2026-10-16",
    "son_hareket": "2026-11-10",
    "hareket_sayisi": 1
-  },
-  {
-   "id": "t116",
-   "baslik": "Norveç Devlet Emeklilik Fonu'nun etik çerçevesinde Gjedrem Komitesi önerileri: Etik Konsey'in dışlama yetkisinin kaldırılması",
-   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
-   "acildi": "2026-10-16",
-   "son_hareket": "2026-10-16",
-   "hareket_sayisi": 0
   },
   {
    "id": "t117",
@@ -1040,8 +2247,8 @@
    "baslik": "İçişleri Bakanlığı'nın 'Terörsüz Türkiye' çerçevesini bölge valileri düzeyinde idari bir programa dönüştürmesi",
    "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı / terörle mücadele politikası",
    "acildi": "2026-10-18",
-   "son_hareket": "2026-11-22",
-   "hareket_sayisi": 1
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 2
   },
   {
    "id": "t123",
@@ -1168,8 +2375,8 @@
    "baslik": "Almanya'dan Tacikistan'a sınır dışı edilenlerin dönüşte mahkûm edilmesi ve non-refoulement itirazlarının akıbeti",
    "alan": "İade, adli yardım ve iltica",
    "acildi": "2026-10-23",
-   "son_hareket": "2026-11-11",
-   "hareket_sayisi": 1
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 2
   },
   {
    "id": "t139",
@@ -1224,8 +2431,8 @@
    "baslik": "24 Ekim 2026'da İstanbul ve Ankara'da yapılan basın özgürlüğü yürüyüşleri ve TGS'nin 'son iki ayda 11 gazeteci tutuklandı' sayımı",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-10-26",
-   "son_hareket": "2026-11-24",
-   "hareket_sayisi": 2
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 3
   },
   {
    "id": "t146",
@@ -1520,16 +2727,16 @@
    "baslik": "İmamoğlu başvurusunda HRW–TLSP–ICJ üçüncü taraf müdahalesi ve AİHM'in hükümete yönelttiği makul şüphe soruları",
    "alan": "AİHM başvuruları ve kararların icrası",
    "acildi": "2026-11-05",
-   "son_hareket": "2026-11-24",
-   "hareket_sayisi": 1
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 2
   },
   {
    "id": "t183",
    "baslik": "Fon skandalı haberciliği nedeniyle dört gazeteci hakkında 19 yıla kadar hapis istemli iddianameler",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-11-05",
-   "son_hareket": "2026-11-07",
-   "hareket_sayisi": 1
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 2
   },
   {
    "id": "t184",
@@ -1640,8 +2847,8 @@
    "baslik": "İzmir'de iki terör soruşturması kapsamında 23 sol örgüt üyesinin gözaltına alınması ve İstanbul'daki eşzamanlı baskınlar",
    "alan": "İfade ve örgütlenme özgürlüğü",
    "acildi": "2026-11-10",
-   "son_hareket": "2026-11-10",
-   "hareket_sayisi": 0
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 1
   },
   {
    "id": "t198",
@@ -1728,8 +2935,8 @@
    "baslik": "ÇHD-3 davasında altı avukat hakkındaki suçlamaların esastan karara bağlanmadan zamanaşımıyla düşürülmesi ve dört avukatın tutukluluğunun sürmesi",
    "alan": "İfade ve basın özgürlüğü / avukat hakları",
    "acildi": "2026-11-13",
-   "son_hareket": "2026-11-25",
-   "hareket_sayisi": 3
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 4
   },
   {
    "id": "t209",
@@ -1904,8 +3111,8 @@
    "baslik": "17 Kasım 2026 sabahı İzmir merkezli operasyonlarda gözaltına alınan avukatların (Veysi Çetin ve diğerleri) akıbeti",
    "alan": "İfade ve basın özgürlüğü / avukat hakları",
    "acildi": "2026-11-19",
-   "son_hareket": "2026-11-22",
-   "hareket_sayisi": 3
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 4
   },
   {
    "id": "t231",
@@ -2112,16 +3319,16 @@
    "baslik": "İhraç öğretmen Mustafa Tekinay'ın Sincan Cezaevi'ndeki ölümü ve ölüm nedeninin açıklanmaması",
    "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı (mahpus sağlığı)",
    "acildi": "2026-11-26",
-   "son_hareket": "2026-11-26",
-   "hareket_sayisi": 0
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 1
   },
   {
    "id": "t257",
    "baslik": "Duruşma salonu kapasitesi gerekçesiyle gazeteci ve gözlemcilerin duruşmalara alınmaması pratiği",
    "alan": "İfade ve basın özgürlüğü / adil yargılanma",
    "acildi": "2026-11-27",
-   "son_hareket": "2026-11-27",
-   "hareket_sayisi": 0
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 1
   },
   {
    "id": "t258",
@@ -2200,8 +3407,8 @@
    "baslik": "İmamoğlu'nun Brüksel Özgür Üniversitesi'nden lisans diploması aldığı iddiası üzerine başlatılan savcılık soruşturması",
    "alan": "Belçika ve AB mevzuatı",
    "acildi": "2026-11-30",
-   "son_hareket": "2026-11-30",
-   "hareket_sayisi": 0
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 1
   },
   {
    "id": "t268",
@@ -2217,6 +3424,38 @@
    "alan": "İade, adli yardım ve iltica",
    "acildi": "2026-11-30",
    "son_hareket": "2026-11-30",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t270",
+   "baslik": "Erdoğan Akdoğdu dosyası: kesin tahliye kararının CMK 271/4'e rağmen itirazla kaldırılması ve tahliyeyi veren hâkimin görevden alınması",
+   "alan": "İfade ve basın özgürlüğü / avukat hakları",
+   "acildi": "2026-12-01",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t271",
+   "baslik": "MLSA'nın yargı yılı verisinde ifade özgürlüğü davalarında mahkûmiyet oranının %20'den %37'ye çıkması ve toplam 291 yıllık ceza",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-12-01",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t272",
+   "baslik": "Ahmet Özer dosyası: Esenyurt belediye başkanının altı yılı aşkın örgüt üyeliği cezasının istinafta onanması ve kesinleşme/Yargıtay seyri",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma / seçilmişlerin görevden uzaklaştırılması",
+   "acildi": "2026-12-01",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t273",
+   "baslik": "Hollanda Yargıtay başsavcılığının (PG) Türkiye'ye infaz amaçlı iade dosyasındaki 24 Kasım 2026 tarihli mütalaası (ECLI:NL:PHR:2026:1132, 26/02756)",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-12-01",
+   "son_hareket": "2026-12-01",
    "hareket_sayisi": 0
   }
  ]
