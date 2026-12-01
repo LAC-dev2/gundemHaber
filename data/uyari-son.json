@@ -1,6 +1,6 @@
 {
  "gun": "2026-12-01",
- "olusturma": "2026-12-01T18:39+00:00",
+ "olusturma": "2026-12-01T20:14+00:00",
  "uyarilar": [
   {
    "id": "alan:2026-12-01:Almanya'da Tacik muhalifin sınır dışı edilmesinin hukuka ayk",
@@ -44,12 +44,12 @@
    "neden": "Takip listesindeki dosyalarda bugün hareket var."
   },
   {
-   "id": "saglik:2026-12-01:23",
+   "id": "saglik:2026-12-01:12",
    "tur": "kaynak akışı bozuk",
    "duzey": "yüksek",
-   "baslik": "23 kaynağın akışı hata veriyor",
+   "baslik": "12 kaynağın akışı hata veriyor",
    "alan": "kaynak sağlığı",
-   "not": "Sessizleşen kaynak, çoğu zaman kırılmış bir akıştır: Platform for the Safety of Journalists, EU Consolidated Financial Sanctions List, OHCHR Türkiye, Working Group on Arbitrary Detention, FIDH - Türkiye, Google Scholar…",
+   "not": "Sessizleşen kaynak, çoğu zaman kırılmış bir akıştır: FIDH - Türkiye, ENNHRI, European Center for Not-for-Profit Law - ECNL, Anadolu Ajansı, Scholars at Risk, Alomaliye…",
    "kayitlar": [],
    "neden": "Çok sayıda kaynağın akışı hata veriyor; izlemenin kendisi aksıyor."
   }
