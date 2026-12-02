@@ -1,5 +1,7 @@
 # Gündem Takip — Brüksel Hukuk Merkezi
 
+> Güncel işletim (2 Aralık 2026): toplama ve yayın GitHub Actions’ta; çeviri ve analiz Codex sohbetinde. [Günlük işletim](GUNLUK-ISLETIM.md) güncel düzeni anlatır. Aşağıdaki Claude/API kurulum bölümleri eski düzene aittir.
+
 BHM'nin izleme envanterindeki **350 hukuki kaynağı** otomatik tarayan, günlük
 gelişmeleri tek bir sayfada toplayan statik site.
 

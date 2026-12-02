@@ -29,29 +29,12 @@ on:
   workflow_dispatch:
     inputs:
       discover:
-        description: "Bu turda kac kaynak icin yeni RSS akisi aransin"
+        description: "Bu turda yeni RSS akisi aranacak kaynak sayisi"
         default: "120"
       analiz:
-        description: "Gunluk analiz da uretilsin mi? (evet/hayir)"
+        description: "Uyumluluk alani; analiz Codex sohbetinde uretilir"
         default: "hayir"
-      analiz_yenile:
-        description: "Bugunun analizi varsa uzerine yazilsin mi? (evet/hayir)"
-        default: "evet"
-      sentez:
-        description: "Haftalik sentez de uretilsin mi? (evet/hayir)"
-        default: "hayir"
-      sadece_denetim:
-        description: "Analizi yeniden uretmeden yalnizca oz-denetim yapilsin mi? (evet/hayir)"
-        default: "hayir"
-      kalite:
-        description: "Model/effort karsilastirmasi calistirilsin mi? (evet/hayir) — ucret gerektirir"
-        default: "hayir"
-      kalite_varyant:
-        description: "Kalite varyantlari (etiket:model:effort, virgulle). Bos ise uc varsayilan."
-        default: ""
   push:
-    # Arayuz dosyalari da yayin tetiklemeli: yoksa app.js/style.css degisikligi
-    # canli siteye hic gitmiyor.
     paths:
       - "index.html"
       - "haber.html"
@@ -61,351 +44,97 @@ on:
       - "icon*"
       - "robots.txt"
       - "_headers"
-      - "data/sources.json"
+      - "data/**"
       - ".github/workflows/tarama.yml"
 
 permissions:
   contents: write
-  issues: write
   pages: write
   id-token: write
 
 concurrency:
-  group: tarama
+  group: gundem-yayin
   cancel-in-progress: false
 
 jobs:
   tara:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    env:
-      # Model cagrilari hangi arka uctan gecsin (bkz. scripts/llm.py):
-      #   cli -> Claude Code + CLAUDE_CODE_OAUTH_TOKEN. Claude aboneligi
-      #          kullanilir, API harcamasi OLMAZ.
-      #   api -> anthropic SDK + ANTHROPIC_API_KEY. Token basina odeme.
-      # Belirtec tanimliysa kendiliginden cli olur; vars.GUNDEM_LLM ile
-      # elle sabitlenebilir ("api" yazilirsa eski davranisa doner).
-      GUNDEM_LLM: ${{ vars.GUNDEM_LLM || (secrets.CLAUDE_CODE_OAUTH_TOKEN != '' && 'cli' || 'api') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      # Model adimlarinin ortak on kosulu: kimlik var mi, bagimlilik kurulu mu.
-      # Eskiden her model adimi kendi anahtar kontrolunu ve pip install'ini
-      # tekrar ediyordu; dort kopya tek yere toplandi.
-      - name: Model arka ucunu hazirla
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.CLAUDE_API_KEY }}
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: |
-          if [ "$GUNDEM_LLM" = "cli" ]; then
-            if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
-              echo "::warning::GUNDEM_LLM=cli ama CLAUDE_CODE_OAUTH_TOKEN yok; model adimlari atlanacak."
-              echo "  Settings > Secrets and variables > Actions > Secrets altina"
-              echo "  CLAUDE_CODE_OAUTH_TOKEN ekle ('claude setup-token' ile uretilir)."
-              echo "MODEL_HAZIR=hayir" >> "$GITHUB_ENV"
-              exit 0
-            fi
-            npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
-            echo "arka uc: Claude Code $(claude --version) — abonelik, API harcamasi yok"
-          else
-            if [ -z "$ANTHROPIC_API_KEY" ]; then
-              echo "::warning::ANTHROPIC_API_KEY bos geldi; model adimlari atlanacak."
-              echo "Kontrol listesi:"
-              echo "  1) Settings > Secrets and variables > Actions > 'Secrets' sekmesi"
-              echo "     (Variables sekmesi degil) altinda 'Repository secrets' listesinde"
-              echo "     ANTHROPIC_API_KEY gorunuyor mu?"
-              echo "  2) Ad birebir ANTHROPIC_API_KEY mi (bosluk/turkce harf yok)?"
-              echo "  3) Environment secret olarak eklendiyse bu is akisina gelmez;"
-              echo "     repository secret olarak ekle."
-              echo "MODEL_HAZIR=hayir" >> "$GITHUB_ENV"
-              exit 0
-            fi
-            python3 -m pip install --quiet --disable-pip-version-check anthropic
-            echo "arka uc: Anthropic API (anahtar uzunlugu ${#ANTHROPIC_API_KEY})"
-          fi
-          echo "MODEL_HAZIR=evet" >> "$GITHUB_ENV"
-
       - name: Kaynaklari tara
-        run: |
-          python3 scripts/collect.py \
-            --discover ${{ github.event.inputs.discover || '120' }} \
-            --news 140 --images 90 --workers 16
-
-      # Ceviri: Turkce olmayan kayitlarin baslik/ozetleri. Her kayit bir kez
-      # cevrilir (data/ceviri.json onbellegi), o yuzden her turda ucuz kalir.
-      - name: Ceviri
-        continue-on-error: true
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.CLAUDE_API_KEY }}
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          CEVIRI_MODEL: ${{ vars.CEVIRI_MODEL || 'claude-haiku-4-5' }}
-        run: |
-          if [ "$MODEL_HAZIR" != "evet" ]; then
-            echo "model arka ucu hazir degil; adim atlandi."
-            exit 0
-          fi
-          python3 scripts/ceviri.py --adet 200
-
-      # Gunluk analiz: gunun ilk gecerli turunda uretilir, sonrakiler atlar.
-      # Anahtar tanimli degilse sessizce atlanir; analiz hatasi taramayi bozmaz.
-      # Analiz zamanlanmis turlarda VE kod gonderimlerinde denenir; elle
-      # tetiklenen turda yalnizca "analiz: evet" denirse. Push turlarinin
-      # da denemesi bilincli: sabah ofise gelindiginde analiz hazir olmali
-      # ve GitHub zamanlanmis turu atlayabiliyor. Israf riski yok, iki
-      # kapi var: o gune ait analiz varsa adim saniyeler icinde cikiyor,
-      # ANALIZ_EN_ERKEN'den once ise hic uretilmiyor.
-      - name: Gunluk analiz
-        if: github.event_name != 'workflow_dispatch' || github.event.inputs.analiz == 'evet'
+          DISCOVER: ${{ inputs.discover || '120' }}
+        run: python3 scripts/collect.py --discover "$DISCOVER" --news 140 --images 90 --workers 16
+      - name: Tam metinleri al
         continue-on-error: true
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.CLAUDE_API_KEY }}
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          ANALIZ_MODEL: ${{ vars.ANALIZ_MODEL || 'claude-opus-5' }}
-          ANALIZ_YENILE: ${{ github.event.inputs.analiz_yenile || 'hayir' }}
-          # Analizin uretilebilecegi en erken UTC saati. Yerel 08:00'e denk
-          # gelir (Bruksel, yazin). Daha erken uretilen analiz gune ait
-          # neredeyse hic kayit gormez ve gun boyu "zaten var" diye atlanir.
-          ANALIZ_EN_ERKEN: ${{ vars.ANALIZ_EN_ERKEN || '6' }}
-          SADECE_DENETIM: ${{ github.event.inputs.sadece_denetim || 'hayir' }}
-        run: |
-          if [ "$MODEL_HAZIR" != "evet" ]; then
-            echo "model arka ucu hazir degil; adim atlandi."
-            exit 0
-          fi
-          # Gunun analizi varsa hicbir sey yapma: boylece analiz adimini
-          # her turda guvenle calistirabiliyoruz (ilk tur uretir, otekiler
-          # atlar) ve analiz gunun ilk turunda cikar.
-          GUN=$(date -u '+%Y-%m-%d')
-          if [ -f "data/analiz/$GUN.json" ] \
-             && [ "$ANALIZ_YENILE" != "evet" ] && [ "$SADECE_DENETIM" != "evet" ]; then
-            echo "$GUN analizi zaten var; adim atlandi."
-            exit 0
-          fi
-          # One cikan kayitlarin tam metnini indir: analiz basliktan fazlasini gorsun
-          python3 scripts/tam_metin.py --adet 18 || true
-          # Birincil belgeler: AIHM kararlarinin kendi metni (HUDOC). Haber
-          # kayitlari kararlari aktariyor; analiz karari da gormus olsun.
-          python3 scripts/birincil.py --gun-sayisi 21 --adet 8 || true
-          # Elle tetiklenen turda "analiz_yenile: evet" ise o gunun analizi varsa
-          # uzerine yazilir; zamanlanmis turlarda mevcut analiz korunur.
-          # Adimin cikisi hem kutuge hem yayinlanan bir dosyaya yazilir:
-          # analiz adimi hatayi yutuyor (tarama bozulmasin diye) ve neden
-          # uretilmedigi baska turlu gorunmuyor.
-          KUTUK="$RUNNER_TEMP/analiz.log"
-          # -e acik: hata halinde kutugu yazmadan cikmasin diye kapatiyoruz
-          set +e
-          set -o pipefail
-          if [ "$SADECE_DENETIM" = "evet" ]; then
-            # Analiz yeniden uretilmez; var olan analiz denetlenir (ucuz).
-            python3 scripts/analiz.py --yalniz-denetim 2>&1 | tee "$KUTUK"
-          elif [ "$ANALIZ_YENILE" = "evet" ]; then
-            python3 scripts/analiz.py --zorla 2>&1 | tee "$KUTUK"
-          else
-            python3 scripts/analiz.py 2>&1 | tee "$KUTUK"
-          fi
-          SONUC=$?
-          {
-            echo "# analiz adimi $(date -u '+%Y-%m-%d %H:%M UTC') · cikis kodu $SONUC"
-            tail -n 60 "$KUTUK"
-          } > data/analiz-log.txt
-          # Bu kosu analiz dosyalarina dokundu: itme adimi onlari korusun.
-          touch "$RUNNER_TEMP/analiz-dokundu"
-          exit $SONUC
-
-      # Kalite karsilastirmasi: ayni gunun ayni kayitlariyla farkli
-      # model/effort yapilandirmalarini calistirir. Yalnizca elle istenir.
-      - name: Kalite karsilastirmasi
-        if: github.event.inputs.kalite == 'evet'
+        run: python3 scripts/tam_metin.py --adet 18
+      - name: Birincil belgeleri al
         continue-on-error: true
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.CLAUDE_API_KEY }}
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          KALITE_VARYANT: ${{ github.event.inputs.kalite_varyant }}
-        run: |
-          if [ "$MODEL_HAZIR" != "evet" ]; then
-            echo "model arka ucu hazir degil; adim atlandi."
-            exit 0
-          fi
-          # Kendi on kosullari: analiz adimi gunun analizi varsa erken cikiyor
-          python3 scripts/tam_metin.py --adet 18 || true
-          python3 scripts/birincil.py --gun-sayisi 21 --adet 8 || true
-          VAR_ARG=""
-          if [ -n "$KALITE_VARYANT" ]; then
-            for v in $(echo "$KALITE_VARYANT" | tr ',' ' '); do
-              VAR_ARG="$VAR_ARG --varyant $v"
-            done
-          fi
-          python3 scripts/kalite.py $VAR_ARG 2>&1 | tee "$RUNNER_TEMP/kalite.log"
-          {
-            echo "# kalite karsilastirmasi $(date -u '+%Y-%m-%d %H:%M UTC')"
-            tail -n 40 "$RUNNER_TEMP/kalite.log"
-          } > data/kalite-log.txt
-          touch "$RUNNER_TEMP/kalite-dokundu"
-
-      # Haftalik sentez: pazar sabahi taramasinda ya da elle istendiginde.
-      # Gunluk analizlere bakar, yeniden tarama ya da tam metin indirmez.
-      - name: Haftalik sentez
-        if: github.event_name == 'schedule' || github.event.inputs.sentez == 'evet'
-        continue-on-error: true
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.CLAUDE_API_KEY }}
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          SENTEZ_MODEL: ${{ vars.SENTEZ_MODEL || vars.ANALIZ_MODEL || 'claude-opus-5' }}
-          SENTEZ_ELLE: ${{ github.event.inputs.sentez || 'hayir' }}
-        run: |
-          if [ "$MODEL_HAZIR" != "evet" ]; then
-            echo "model arka ucu hazir degil; adim atlandi."
-            exit 0
-          fi
-          # Zamanlanmis turda yalnizca pazar gunu calisir; elle istenirse her gun.
-          if [ "$SENTEZ_ELLE" != "evet" ] && [ "$(date -u +%u)" != "7" ]; then
-            echo "Pazar degil; haftalik sentez atlandi."
-            exit 0
-          fi
-          # Haftanin sentezi varsa yeniden uretme (gun icinde birden fazla
-          # tur pazar gunune denk gelebiliyor).
-          if [ -f "data/sentez/$(date -u '+%Y-%m-%d').json" ] && [ "$SENTEZ_ELLE" != "evet" ]; then
-            echo "bugunun sentezi zaten var; atlandi."
-            exit 0
-          fi
-          python3 scripts/sentez.py
-          touch "$RUNNER_TEMP/sentez-dokundu"
-
-      # Uyari: esik asildiginda haber ver. Kural tutmazsa hicbir sey yapmaz;
-      # ayni uyari iki kez gonderilmez (data/uyari-gecmis.json).
-      - name: Uyari esikleri
-        id: uyari
-        continue-on-error: true
-        run: python3 scripts/uyari.py --cikti "$RUNNER_TEMP/uyari.md"
-
-      # Kanal 1: GitHub konusu. Depo sahibine GitHub kendisi e-posta gonderir,
-      # ekstra kurulum gerekmez.
-      - name: Uyari konusu ac
-        if: steps.uyari.outputs.uyari == 'evet'
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh label create uyari --repo "$GITHUB_REPOSITORY" \
-            --color B60205 --description "Esik uyarisi" 2>/dev/null || true
-          gh issue create --repo "$GITHUB_REPOSITORY" \
-            --title "${{ steps.uyari.outputs.baslik }}" \
-            --body-file "$RUNNER_TEMP/uyari.md" \
-            --label uyari 2>/dev/null \
-          || gh issue create --repo "$GITHUB_REPOSITORY" \
-            --title "${{ steps.uyari.outputs.baslik }}" \
-            --body-file "$RUNNER_TEMP/uyari.md"
-
-      # Kanal 2 (istege bagli): Telegram. TELEGRAM_TOKEN ve TELEGRAM_CHAT_ID
-      # sirlari tanimliysa calisir, degilse sessizce atlanir.
-      - name: Telegram bildirimi
-        if: steps.uyari.outputs.uyari == 'evet'
-        continue-on-error: true
-        env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          if [ -z "$TELEGRAM_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
-            echo "Telegram sirlari yok; atlandi."
-            exit 0
-          fi
-          curl -sS -X POST "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendMessage" \
-            --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
-            --data-urlencode "parse_mode=Markdown" \
-            --data-urlencode "text@$RUNNER_TEMP/uyari.md" > /dev/null
-
-      - name: Sonuclari isle
+        run: python3 scripts/birincil.py --gun-sayisi 21 --adet 8
+      - name: Analiz icin okuma dosyalarini sakla
+        uses: actions/upload-artifact@v4
+        with:
+          name: gundem-okuma
+          path: |
+            data/pages/
+            data/birincil/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Tarama verisini kaydet
         run: |
           git config user.name "gundem-bot"
           git config user.email "actions@github.com"
-          # --ignore-removal: baska bir kosunun ekledigi ama bu kosunun calisma
-          # agacinda bulunmayan dosyalari "silinmis" diye islemesin. 18 Eylul'de
-          # tam bu yuzden gunun analizi uretildikten bir dakika sonra, eski bir
-          # taramanin itmesiyle depodan silindi.
-          #
-          # Silme engellendi ama DEGISTIRME hala mumkundu: eski bir tarama turu
-          # kendi calisma agacindaki eski analiz-latest.json'i yeniden isleyip
-          # yeni analizin uzerine yazabiliyordu. Analiz/sentez/kalite ciktilari
-          # yalnizca onlari ureten kosuya ait: baska turlar uzaktakini korur.
-          git fetch origin "$GITHUB_REF_NAME" --quiet || true
-          if [ ! -f "$RUNNER_TEMP/analiz-dokundu" ]; then
-            git checkout "origin/$GITHUB_REF_NAME" -- \
-              data/analiz data/analiz-latest.json data/analiz-index.json \
-              data/analiz-durum.json data/analiz-log.txt data/takip.json 2>/dev/null || true
-          fi
-          if [ ! -f "$RUNNER_TEMP/sentez-dokundu" ]; then
-            git checkout "origin/$GITHUB_REF_NAME" -- \
-              data/sentez data/sentez-latest.json data/sentez-index.json 2>/dev/null || true
-          fi
-          if [ ! -f "$RUNNER_TEMP/kalite-dokundu" ]; then
-            git checkout "origin/$GITHUB_REF_NAME" -- \
-              data/kalite data/kalite-log.txt 2>/dev/null || true
-          fi
+          # Yalnizca tarayicinin urettigi degisiklikler; analiz ve ceviri ayri sahibinde.
           git add --ignore-removal data
-          if git diff --cached --quiet; then
-            echo "Degisiklik yok."
-            exit 0
-          fi
-          MESAJ="veri: tarama $(date -u '+%Y-%m-%d %H:%M UTC')"
-          git commit -m "$MESAJ"
-          # Araya baska bir kosu girdiyse: kendi degisikliklerimizi uzaktakinin
-          # ucune TASI (rebase). Boylece yalnizca bu kosunun dokundugu dosyalar
-          # uygulanir; otekilerin dosyalari oldugu gibi kalir. Catismada bu
-          # kosunun taze verisi kazanir (-X theirs: yeniden uygulanan isleme).
-          for DENEME in 1 2 3 4 5 6; do
-            if git push; then
-              echo "itildi (deneme $DENEME)"
-              exit 0
-            fi
-            echo "uzakta yeni isleme var; degisiklikler ucuna tasiniyor (deneme $DENEME)"
-            sleep $((DENEME * 3))
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "veri: tarama $(date -u '+%Y-%m-%d %H:%M UTC')"
+          for deneme in 1 2 3; do
+            if git push; then exit 0; fi
             git fetch origin "$GITHUB_REF_NAME"
-            if ! git rebase -X theirs "origin/$GITHUB_REF_NAME"; then
-              git rebase --abort || true
-              echo "::warning::tasima basarisiz; yeniden denenecek"
+            if ! git rebase "origin/$GITHUB_REF_NAME"; then
+              git rebase --abort
+              echo "::error::Veri cakismasi; uzaktaki veriler korunuyor."
+              exit 1
             fi
           done
-          git push && { echo "itildi (son deneme)"; exit 0; }
-          echo "::error::Veri itilemedi."
           exit 1
-
-      # Tarayici onbellegi: GitHub Pages arayuz dosyalarina max-age=600
-      # veriyor ve Pages'te baslik ayarlanamiyor. Yayinlanan kopyada css/js
-      # baglantilarina isleme kimligi ekliyoruz; boylece yeni surum aninda
-      # gelir, eskisi onbellekte kalmaz. Depodaki dosyalar degismez.
-      - name: Arayuz dosyalarina surum damgasi
-        run: |
-          SURUM=$(git rev-parse --short HEAD)
-          sed -i "s|href=\"assets/style.css\"|href=\"assets/style.css?v=$SURUM\"|g; \
-                  s|src=\"assets/app.js\"|src=\"assets/app.js?v=$SURUM\"|g; \
-                  s|src=\"assets/haber.js\"|src=\"assets/haber.js?v=$SURUM\"|g" \
-              index.html haber.html
-          echo "surum damgasi: $SURUM"
-          grep -o 'assets/[a-z.]*?v=[0-9a-f]*' index.html haber.html | sort -u
-
-      # enablement: Pages depoda kapaliysa is akisi kendisi acar (pages: write)
-      - uses: actions/configure-pages@v5
-        continue-on-error: true
-        id: pages
-        with:
-          enablement: true
-      - uses: actions/upload-pages-artifact@v3
-        if: steps.pages.outcome == 'success'
-        with:
-          path: .
-    outputs:
-      pages: ${{ steps.pages.outcome }}
 
   yayinla:
     needs: tara
-    if: needs.tara.outputs.pages == 'success'
+    if: always() && (needs.tara.result == 'success' || needs.tara.result == 'skipped')
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kayitli cevirileri yayin kopyasina uygula
+        run: python3 scripts/masa.py ceviri-uygula
+      - name: Yayin paketini hazirla
+        run: |
+          mkdir -p _site/assets _site/data
+          cp index.html haber.html manifest.webmanifest robots.txt icon* _site/
+          cp -R assets/. _site/assets/
+          cp -R data/. _site/data/
+          # Ham metinler ve isletim gunlukleri yayin paketine girmez.
+          rm -rf _site/data/pages _site/data/birincil _site/data/img
+          find _site/data -name '*.txt' -delete
+          SURUM=$(git rev-parse --short HEAD)
+          sed -i "s|assets/style.css|assets/style.css?v=$SURUM|g; s|assets/app.js|assets/app.js?v=$SURUM|g; s|assets/haber.js|assets/haber.js?v=$SURUM|g" _site/index.html _site/haber.html
+          echo "$SURUM" > _site/version.txt
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
       - uses: actions/deploy-pages@v4
         id: deploy

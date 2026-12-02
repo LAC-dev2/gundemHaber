@@ -13,3 +13,7 @@ dist/
 # yerel jeton (asla depoya girmesin)
 .gundem_token
 *.token
+
+# Codex taslaklari ve okuma paketleri
+.gundem-work/
+_site/
