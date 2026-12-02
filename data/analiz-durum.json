@@ -1,6 +1,6 @@
 {
- "gun": "2026-12-01",
- "durum": "tamam",
- "mesaj": "6 öne çıkan, 6 birincil belge, $0.9796, denetim: 13 iddia",
- "zaman": "2026-12-01T18:39+00:00"
+ "gun": "2026-12-02",
+ "durum": "erken",
+ "mesaj": "saat 01:04 UTC; analiz en erken 06:00 UTC'de üretilir (şu an güne ait 2 kayıt var)",
+ "zaman": "2026-12-02T01:04+00:00"
 }

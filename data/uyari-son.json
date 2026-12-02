@@ -1,50 +1,9 @@
 {
- "gun": "2026-12-01",
- "olusturma": "2026-12-01T23:25+00:00",
+ "gun": "2026-12-02",
+ "olusturma": "2026-12-02T01:04+00:00",
  "uyarilar": [
   {
-   "id": "alan:2026-12-01:Almanya'da Tacik muhalifin sınır dışı edilmesinin hukuka ayk",
-   "tur": "öncelikli alan",
-   "duzey": "orta",
-   "baslik": "Almanya'da Tacik muhalifin sınır dışı edilmesinin hukuka aykırı bulunması",
-   "alan": "İade, adli yardım ve iltica",
-   "not": "Düsseldorf mahkemesi 23 Kasım'da Dilmurod Ergashev'in 2024'te hukuka aykırı biçimde sınır dışı edildiğine, BAMF'ın hedef ülkeyi belirleme yetkisi bulunmadığına hükmetti; Ergashev dönüşünde sekiz yıl hapis cezası aldı. BAMF ayrı bir kararla 18 Kasım'da Saidtaib Saidmamudov'u sınır dışı gözetiminden salıverdi. Geri gönderildikten sonra mahkûm edilme örüntüsü, merkezin Türkiye'ye geri gönderme dosyalarındaki non-refoulement argümanıyla aynı yapıyı taşıyor.",
-   "kayitlar": [
-    "449bdca197"
-   ],
-   "neden": "INTERPOL, iade/adli yardım ya da yaptırım alanında bir gelişme var; bu alanlarda kayıt seyrek geldiği için tek gelişme bile izlenir."
-  },
-  {
-   "id": "karar:001-253814",
-   "tur": "yeni karar metni",
-   "duzey": "yüksek",
-   "baslik": "Diyarbakır'da yaşayan başvurucunun tutukluluğunda makul şüphe ve tutukluluk süresinin makullüğü",
-   "alan": "md. 5, 5-1, 5-1-c, 5-3",
-   "not": "İkinci Daire komitesi, 22 Eylül 2021'de yapılan 49012/21 sayılı başvuruda oybirliğiyle Sözleşme'nin 5. maddesinin 1. ve 3. fıkralarının ihlal edildiğine hükmetti. Md. 5/4 şikâyetinin esasının incelenmesine gerek görülmedi. Başvurucuya 4.000 avro manevi tazminat ve 1.000 avro masraf ödenmesine, maddi tazminat talebinin ise nedensellik bağı bulunmadığı gerekçesiyle reddine karar verildi; ödeme süresi üç ay.",
-   "kayitlar": [],
-   "neden": "AİHM'in Türkiye'ye ilişkin yeni bir karar metni indirildi."
-  },
-  {
-   "id": "takip:2026-12-01:toplu:18",
-   "tur": "izlenen dosyada hareket",
-   "duzey": "orta",
-   "baslik": "18 takip dosyasında hareket var",
-   "alan": "",
-   "not": "17 Kasım 2026 sabahı İzmir merkezli operasyonlarda gözaltına alınan av; Halk TV'ye kayyum atanması, yayının durdurulması, sahibi ve 16 kişi ha; 5651 sayılı Kanun'un 8/A maddesiyle ekonomi ve finans içerikli X hesap; İhraç öğretmen Mustafa Tekinay'ın Sincan Cezaevi'ndeki ölümü ve ölüm n; İmamoğlu'nun Brüksel Özgür Üniversitesi'nden lisans diploması aldığı i; Stichting Justice Square raporundaki el koyma verileri ve Şubat 2025 t; ÇHD-3 davasında altı avukat hakkındaki suçlamaların esastan karara bağ; Almanya'dan Tacikistan'a sınır dışı edilenlerin dönüşte mahkûm edilmes; Mart 2024 yerel seçimlerinden bu yana 40 CHP'li belediye başkanının tu; AİHM'deki Türkiye kaynaklı derdest başvuru birikiminin seyri ve Yalçın; Duruşma salonu kapasitesi gerekçesiyle gazeteci ve gözlemcilerin duruş; 24 Ekim 2026'da İstanbul ve Ankara'da yapılan basın özgürlüğü yürüyüşl; Fon skandalı haberciliği nedeniyle dört gazeteci hakkında 19 yıla kada; TCK 217/A 'halkı yanıltıcı bilgiyi alenen yayma' soruşturmasının erişi; İmamoğlu başvurusunda HRW–TLSP–ICJ üçüncü taraf müdahalesi ve AİHM'in ; İçişleri Bakanlığı'nın 'Terörsüz Türkiye' çerçevesini bölge valileri d; İzmir'de iki terör soruşturması kapsamında 23 sol örgüt üyesinin gözal; Avukatların mesleki faaliyet ve beyanları nedeniyle hapis cezasına çar",
-   "kayitlar": [
-    "ad5a309c35",
-    "e2d94661bd",
-    "6cfde2e8d2",
-    "c61bb85918",
-    "335b2b544d",
-    "8698a89ea5",
-    "b017b0c349",
-    "ad5a309c35"
-   ],
-   "neden": "Takip listesindeki dosyalarda bugün hareket var."
-  },
-  {
-   "id": "saglik:2026-12-01:11",
+   "id": "saglik:2026-12-02:11",
    "tur": "kaynak akışı bozuk",
    "duzey": "yüksek",
    "baslik": "11 kaynağın akışı hata veriyor",
