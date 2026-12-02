@@ -150,7 +150,7 @@ def ceviri_aktar(dosya):
         if not b or b != v['baslik'] or o != v['ozet']:
             raise ValueError(f'Ceviri kalite kontrolu: {k}')
     cache.update(yeni)
-    yaz(DATA / 'ceviri.json', cache)
+    (DATA / 'ceviri.json').write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True), encoding='utf-8')
     print(f'{len(yeni)} ceviri kaydedildi')
 
 
