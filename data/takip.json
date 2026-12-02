@@ -1210,7 +1210,7 @@
    "neden": "Tasarruf finansman şirketlerine yönelik ceza soruşturmalarının şirket yönetimine el koyma ve malvarlığı tedbirleriyle birlikte yürüyüp yürümediği, merkezin kayyım/dondurma dosyalarıyla doğrudan ilgili. Kayıtta yalnızca gözaltı ve şüpheli sayıları var, tedbir kararı bilgisi yok.",
    "acildi": "2026-09-21",
    "durum": "açık",
-   "son_hareket": "2026-11-09",
+   "son_hareket": "2026-12-02",
    "kayitlar": [
     "66a0a60070"
    ],
@@ -1242,6 +1242,13 @@
      "kayitlar": [
       "7ebbcefc7a",
       "0a49544a13"
+     ]
+    },
+    {
+     "gun": "2026-12-02",
+     "not": "AYM'nin tasarruf finansman şirketleri tasfiyesinde sahiplerden tahsil hükmünü iptali, Katılımevim dosyasındaki mali sorumluluk zincirini doğrudan ilgilendirebilir. Kayıtlarda Katılımevim adı geçmiyor; bağlantı konu benzerliğine dayanıyor.",
+     "kayitlar": [
+      "c5613d755b"
      ]
     }
    ]
@@ -3911,7 +3918,7 @@
    "alan": "İfade ve basın özgürlüğü",
    "neden": "Halkı kin ve düşmanlığa tahrik isnadıyla bir günlük gözaltı, gazeteci dışı kişilerin siyasi yorumlarında da tutuklama tehdidiyle işleyen bir caydırma pratiğine işaret ediyor; soruşturmanın akıbeti izlenmeli.",
    "acildi": "2026-10-09",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-17",
    "kayitlar": [
     "b5a6ef8e77"
@@ -3925,7 +3932,9 @@
       "f4872354c9"
      ]
     }
-   ]
+   ],
+   "kapandi": "2026-12-02",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t91",
@@ -4767,7 +4776,7 @@
    "alan": "İfade ve basın özgürlüğü",
    "neden": "Halk TV dosyasının kişi düzeyine yayıldığı ilk kayıt; gözaltı gerekçesi ile erişim engeli gerekçesinin aynı isnada dayanması, engel kararlarının ölçülülük denetimi açısından izlenmeyi gerektirir [8e12bf5b29].",
    "acildi": "2026-10-16",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-17",
    "kayitlar": [
     "8e12bf5b29",
@@ -4782,7 +4791,9 @@
       "f4872354c9"
      ]
     }
-   ]
+   ],
+   "kapandi": "2026-12-02",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t114",
@@ -4863,12 +4874,14 @@
    "alan": "İade, adli yardım ve iltica",
    "neden": "ECRE'ye göre Yunanistan öneriyi yeniden gündeme getirdi ve Komisyon üye devlet taleplerine açık görünüyor; Kriz Tüzüğü'ndeki istisna rejimlerinin genişletilmesi merkezin geri gönderme ve sınırda usul dosyalarını etkiler.",
    "acildi": "2026-10-17",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-17",
    "kayitlar": [
     "1d84433fa0"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kapandi": "2026-12-02",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t119",
@@ -5536,11 +5549,19 @@
    "neden": "Kanun, SPK'nın 17 Eylül 2026 kararlarıyla tasfiyeye hükmedilen fonlarda malvarlığının geri kazanılması ve sorumluların şahsi takibi için özel bir usul kuruyor; merkezin izlediği fon soruşturması ve kayyım/el koyma dosyalarıyla kesişme ihtimali var. Hangi fonları kapsadığı henüz kayıtlardan belli değil.",
    "acildi": "2026-10-27",
    "durum": "açık",
-   "son_hareket": "2026-10-27",
+   "son_hareket": "2026-12-02",
    "kayitlar": [
     "67730e474d"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-02",
+     "not": "2 Aralık tarihli Resmî Gazete özetine göre AYM, tasfiye edilen tasarruf finansman şirketlerinde ödenen tasarruf tutarlarının 'şirket sahipleri'nden tahsiline olanak tanıyan kanun hükmünü oybirliğiyle iptal etti; gerekçe, 'şirket sahipleri' kavramının, dönemin ve pay oranının kanunda tanımlanmamış olması nedeniyle hukuki belirlilik ve mülkiyet hakkının ihlali. Kaydın hangi kanun ve madde olduğu özet düzeyinde belirtilmemiş; 7596 sayılı Kanun'la ilişkisi doğrulanmış değil.",
+     "kayitlar": [
+      "c5613d755b"
+     ]
+    }
+   ]
   },
   {
    "id": "t149",
@@ -5998,7 +6019,7 @@
    "neden": "Kayıtta yalnızca başlık var; harç tutarlarındaki bir değişiklik iç hukuk yollarına erişim ve AİHM önündeki iç hukuk yolu tüketme tartışmalarını etkileyebileceği için içeriğin belirlenmesi gerekiyor.",
    "acildi": "2026-11-01",
    "durum": "açık",
-   "son_hareket": "2026-11-29",
+   "son_hareket": "2026-12-02",
    "kayitlar": [
     "673dd445f6",
     "9a1503b893"
@@ -6137,6 +6158,13 @@
     {
      "gun": "2026-11-29",
      "not": "29 Kasım 2026 tarihli Resmî Gazete'de yine başlık düzeyinde bir 'Yargı Harçları' kaydı var; içerik kayıtta belirtilmemiş. Madde, içeriği belirlenemeyen yinelenen kayıt olarak açık kalıyor.",
+     "kayitlar": [
+      "673dd445f6"
+     ]
+    },
+    {
+     "gun": "2026-12-02",
+     "not": "2 Aralık tarihli Resmî Gazete'de yeniden 'Yargı Harçları' başlıklı bir belge yayımlandı. Kayıt başlık düzeyinde; içeriğe, 1 Kasım düzenlemesini değiştirip değiştirmediğine ilişkin bilgi yok.",
      "kayitlar": [
       "673dd445f6"
      ]
@@ -8330,8 +8358,34 @@
     "c66acc05bf"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t274",
+   "baslik": "AYM'nin tasfiye edilen tasarruf finansman şirketlerinde 'şirket sahiplerinden tahsil' hükmünü iptal kararının (E/K numarası ve kanun maddesi dahil) kapsamı ve derdest dosyalara etkisi",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "neden": "Karar, tasarruf finansman şirketlerinin tasfiyesinde kişisel mal varlığına yönelen tahsil rejimini hukuki belirlilik ve mülkiyet hakkı gerekçesiyle ortadan kaldırıyor; merkezin kayyım ve el koyma dosyalarında doğrudan dayanak olabilir. Özet kaydında hangi kanun ve madde olduğu ile iptalin yürürlük tarihi belirtilmemiş.",
+   "acildi": "2026-12-02",
+   "durum": "açık",
+   "son_hareket": "2026-12-02",
+   "kayitlar": [
+    "c5613d755b"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t275",
+   "baslik": "AYM'nin kamulaştırmasız el atma tazminatlarında haciz yasağını iptal eden kararının dokuz ay sonra yürürlüğe girmesi",
+   "alan": "Mevzuat izleme (çok alanlı)",
+   "neden": "Mülkiyet hakkına ilişkin bir iptal kararında yürürlüğün dokuz ay ertelenmesi, AYM'nin iptal kararlarına tanıdığı geçiş sürelerinin izlenmesi açısından kayda değer. Yürürlük tarihi, Resmî Gazete'de yayım tarihinden işleyecek.",
+   "acildi": "2026-12-02",
+   "durum": "açık",
+   "son_hareket": "2026-12-02",
+   "kayitlar": [
+    "c5613d755b"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-01T18:39+00:00",
- "acik": 209
+ "guncelleme": "2026-12-02T08:27+00:00",
+ "acik": 208
 }

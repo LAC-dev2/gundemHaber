@@ -1,14 +1,50 @@
 {
  "gun": "2026-12-02",
- "olusturma": "2026-12-02T01:04+00:00",
+ "olusturma": "2026-12-02T08:27+00:00",
  "uyarilar": [
   {
-   "id": "saglik:2026-12-02:11",
+   "id": "alan:2026-12-02:AYM, tasarruf finansman şirketleri tasfiyesinde şirket sahip",
+   "tur": "öncelikli alan",
+   "duzey": "orta",
+   "baslik": "AYM, tasarruf finansman şirketleri tasfiyesinde şirket sahiplerinden tahsil hükmünü iptal etti",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "not": "Karar, tasfiye rejiminin şirket tüzel kişiliğinden gerçek kişilerin mal varlığına geçişini, 'şirket sahipleri' kavramının, esas alınacak dönemin ve pay oranının kanunda tanımlanmamış olması nedeniyle hukuki belirlilik ve mülkiyet hakkıyla bağdaşmaz buldu. Merkezin tasarruf finansman ve fon tasfiyesi dosyalarında (t23, t148) kişisel sorumluluğa dayanan tahsil işlemlerinin dayanağını doğrudan etkileyebilecek bir iptal.",
+   "kayitlar": [
+    "c5613d755b"
+   ],
+   "neden": "INTERPOL, iade/adli yardım ya da yaptırım alanında bir gelişme var; bu alanlarda kayıt seyrek geldiği için tek gelişme bile izlenir."
+  },
+  {
+   "id": "karar:001-253814",
+   "tur": "yeni karar metni",
+   "duzey": "yüksek",
+   "baslik": "Diyarbakırlı başvurucunun tutukluluğunda makul şüphe yokluğu ve tutukluluğun makul süreyi aşması",
+   "alan": "md. 5, 5-1, 5-1-c, 5-3",
+   "not": "İkinci Daire komitesi (Ilievski, Paczolay, Lavapuro) oybirliğiyle başvuruyu kabul edilebilir buldu ve Sözleşme'nin 5. maddesinin 1. ve 3. fıkralarının ihlal edildiğine hükmetti. 5/4 şikâyetinin esastan incelenmesine gerek görülmedi. Manevi tazminat talebi 20.000 avro iken Mahkeme hakkaniyete uygun olarak 4.000 avroya hükmetti; maddi tazminat talebi nedensellik bağı bulunmadığı için reddedildi, masraf ve giderler için 1.000 avro verildi. Ödeme süresi üç ay.",
+   "kayitlar": [],
+   "neden": "AİHM'in Türkiye'ye ilişkin yeni bir karar metni indirildi."
+  },
+  {
+   "id": "takip:2026-12-02:toplu:3",
+   "tur": "izlenen dosyada hareket",
+   "duzey": "orta",
+   "baslik": "3 takip dosyasında hareket var",
+   "alan": "",
+   "not": "7596 sayılı Tasfiyesine Karar Verilen Bazı Yatırım Fonları Hakkında Ka; Katılımevim Tasarruf Finansman AŞ üzerinden yürütülen fon soruşturması; 1 Kasım 2026 tarihli Resmî Gazete'de yayımlanan yargı harçları düzenle",
+   "kayitlar": [
+    "c5613d755b",
+    "c5613d755b",
+    "673dd445f6"
+   ],
+   "neden": "Takip listesindeki dosyalarda bugün hareket var."
+  },
+  {
+   "id": "saglik:2026-12-02:13",
    "tur": "kaynak akışı bozuk",
    "duzey": "yüksek",
-   "baslik": "11 kaynağın akışı hata veriyor",
+   "baslik": "13 kaynağın akışı hata veriyor",
    "alan": "kaynak sağlığı",
-   "not": "Sessizleşen kaynak, çoğu zaman kırılmış bir akıştır: FIDH - Türkiye, ENNHRI, European Center for Not-for-Profit Law - ECNL, Scholars at Risk, Alomaliye, Turkey Tribunal…",
+   "not": "Sessizleşen kaynak, çoğu zaman kırılmış bir akıştır: FIDH - Türkiye, ENNHRI, Upper Tribunal Immigration and Asylum Chamber Decisions, European Center for Not-for-Profit Law - ECNL, BM Türkiye İnsan Hakları Belgeleri – 2010+, Scholars at Risk…",
    "kayitlar": [],
    "neden": "Çok sayıda kaynağın akışı hata veriyor; izlemenin kendisi aksıyor."
   }
