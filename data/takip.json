@@ -2264,7 +2264,7 @@
    "neden": "Dosya, kişi ve kuruluş bazlı yaptırım listelerinin sivil toplum ve mağdur temsili üzerindeki dolaylı etkisini bir mahkeme önünde tartışmaya açıyor; merkezin yaptırım listesi dosyalarında doğrudan emsal değeri izlenmeli.",
    "acildi": "2026-09-24",
    "durum": "açık",
-   "son_hareket": "2026-11-26",
+   "son_hareket": "2026-12-03",
    "kayitlar": [
     "9a0f5a3998"
    ],
@@ -2325,6 +2325,13 @@
      "not": "Avrupa Parlamentosu'nun 25 Kasım tarihli duyurusuna göre milletvekilleri, uluslararası adalet sistemini ve kurumları 'dış baskıya' karşı korumak için AB düzeyinde bir strateji istedi. Kayıt başlık/özet düzeyinde; ICC yaptırımlarına veya amicus dosyasına açık atıf yok.",
      "kayitlar": [
       "3ba6ce721f"
+     ]
+    },
+    {
+     "gun": "2026-12-03",
+     "not": "Af Örgütü ve FIDH, UCM’ye yönelik yaptırımların bankacılık etkisine karşı Avrupa kamu bankacılığı seçenekleri istedi. Bu, ilgili yaptırım dosyasında politika gelişmesi; ABD’deki davanın usul durumunda yeni karar bildirilmiyor.",
+     "kayitlar": [
+      "d3329ae7e6"
      ]
     }
    ]
@@ -5301,7 +5308,7 @@
    "neden": "Citizen Lab, yapay zekâ modellerinin diaspora aktivistlerini ve sürgündeki muhalifleri tespit, izleme ve hedefleme amacıyla kullanıldığını, Çin ile bağlantılı iki aktörün gazetecileri taklit ettiğini bildiriyor. Merkezin sınıraşan baskı dosyalarında delil ve atıf sorunları açısından izlenmesi gerekiyor.",
    "acildi": "2026-10-23",
    "durum": "açık",
-   "son_hareket": "2026-11-17",
+   "son_hareket": "2026-12-03",
    "kayitlar": [
     "79acc4f94a"
    ],
@@ -5327,6 +5334,13 @@
      "not": "Citizen Lab, kıdemli hukuk danışmanı Siena Anstis'in Central European University'de sınıraşan baskı ve uluslararası hukuk üzerine bir ders vereceğini duyurdu; etkinlik duyurusu düzeyinde, yeni bulgu içermiyor.",
      "kayitlar": [
       "bbc4c76cbb"
+     ]
+    },
+    {
+     "gun": "2026-12-03",
+     "not": "Citizen Lab, Melbourne’daki anmayı görüşen WeChat grubu üyelerine Çin polisinin temasını aktardı. Otomatik işaretleme uzman tarafından olasılık olarak ifade ediliyor; üretken yapay zekâ kullanıldığı gösterilmiyor.",
+     "kayitlar": [
+      "52d5270420"
      ]
     }
    ]
@@ -7641,7 +7655,7 @@
    "neden": "Resmî kaynak ile izleme kuruluşunun sayıları farklı dönem ve kapsamlara ait; engelleme hacminin doğrulanabilir bir tabana oturması için iki serinin ayrı ayrı izlenmesi gerekiyor.",
    "acildi": "2026-11-19",
    "durum": "açık",
-   "son_hareket": "2026-11-30",
+   "son_hareket": "2026-12-03",
    "kayitlar": [
     "9bf6ff538f",
     "4c95d40660"
@@ -7660,6 +7674,13 @@
      "not": "MLSA'nın haftalık sayımı (bir haftada en az 37 Instagram hesabı) resmî açıklamalarla sivil izleme verileri arasındaki fark tartışmasına yeni bir dönemsel veri ekliyor; karşılaştırılacak resmî bir sayı bu pencerede yok.",
      "kayitlar": [
       "cbc65cf7f7"
+     ]
+    },
+    {
+     "gun": "2026-12-03",
+     "not": "İFÖD’ün yeni Kasım dökümü en az 2.810 X hesabı ve Eylül–Kasım toplamında 4.947 hesap bildiriyor. Önceki 1.072/2.137 karşılaştırmasıyla aynı zaman aralığı ve sayım kapsamı doğrulanmadığından doğrudan fark hesabı yapılmadı.",
+     "kayitlar": [
+      "4eb3b9e276"
      ]
     }
    ]
@@ -8384,8 +8405,47 @@
     "c5613d755b"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t276",
+   "baslik": "İFÖD’ün beş X hesabı için AYM’ye yaptığı başvurular ve pilot karar talebinin akıbeti",
+   "alan": "İfade ve basın özgürlüğü",
+   "neden": "Başvuru numaraları, kabul edilebilirlik ve pilot karar talebine yanıt henüz elde değil.",
+   "acildi": "2026-12-03",
+   "durum": "açık",
+   "son_hareket": "2026-12-03",
+   "kayitlar": [
+    "4eb3b9e276"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t277",
+   "baslik": "Ankara’da 1 Aralık yardım isnadı operasyonu: beş gözaltının sevk sonucu ve aranan iki kişinin durumu",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "neden": "Önceki Ankara dosyasıyla soruşturma kimliği doğrulanmadı; yeni haber ayrı olay kaydı olarak izlenmeli.",
+   "acildi": "2026-12-03",
+   "durum": "açık",
+   "son_hareket": "2026-12-03",
+   "kayitlar": [
+    "49de3b6be1"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t278",
+   "baslik": "Malezya’nın Myanmar’a 6–7 Aralık deniz sevki ve ay içindeki hava sevkleri",
+   "alan": "İade, adli yardım ve iltica",
+   "neden": "Sevkin gerçekleşmesi, bireysel risk taraması ve bağımsız koruma erişimi izlenecek.",
+   "acildi": "2026-12-03",
+   "durum": "açık",
+   "son_hareket": "2026-12-03",
+   "kayitlar": [
+    "44f502a4d6"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-02T08:27+00:00",
- "acik": 208
+ "guncelleme": "2026-12-03T07:51+00:00",
+ "acik": 211
 }
