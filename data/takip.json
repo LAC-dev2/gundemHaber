@@ -7,7 +7,7 @@
    "neden": "Kaynaklar aynı gün için 53 ve 62 gibi farklı tutuklu sayıları veriyor; kapatma girişimi ve engel listeleri günlük güncelleniyor. Sayıların ve idari/yargısal adımların seyri, olası AİHM ve BM başvuruları açısından izlenmeli.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-11-20",
+   "son_hareket": "2026-12-04",
    "kayitlar": [
     "164e080299",
     "6aa16a463f",
@@ -142,6 +142,13 @@
      "kayitlar": [
       "2cd57e8c94",
       "4b359ffc4f"
+     ]
+    },
+    {
+     "gun": "2026-12-04",
+     "not": "Yeni haber, Kasımda açıklanan altı dernek ve 21 kişilik iddianame kapsamını ve beş derneğe yönelik BM çağrısını aktarıyor; tutuklu toplamı için yeni doğrulanmış sayı vermiyor [9c55442a18].",
+     "kayitlar": [
+      "9c55442a18"
      ]
     }
    ]
@@ -3415,7 +3422,7 @@
    "alan": "AİHM başvuruları ve kararların icrası",
    "neden": "Ünal'da yalnızca md. 6/1, Parun'da md. 6/1 ve md. 7, Korkmaz'da yalnızca md. 7 ihlali bulunmuş; icra takibinde dosyaların hangi gruba gireceği ve yeniden yargılama taleplerinin dayanağı bu ayrıma bağlı.",
    "acildi": "2026-10-04",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-19",
    "kayitlar": [
     "001-252504",
@@ -3478,7 +3485,9 @@
       "001-252506"
      ]
     }
-   ]
+   ],
+   "kapandi": "2026-12-04",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t72",
@@ -3640,7 +3649,7 @@
    "alan": "AİHM başvuruları ve kararların icrası",
    "neden": "Karar, tutukluluğun kendisini md. 10 müdahalesi olarak ele alıyor ve iç hukuk mahkemelerinin dengeleme yapmadığını saptıyor; ödeme süresi ve Bakanlar Komitesi'nde hangi gruba gireceği izlenmeli.",
    "acildi": "2026-10-06",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-19",
    "kayitlar": [
     "001-252630"
@@ -3682,7 +3691,9 @@
       "001-252630"
      ]
     }
-   ]
+   ],
+   "kapandi": "2026-12-04",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t79",
@@ -4756,7 +4767,7 @@
    "neden": "Açıklama ifade, toplanma ve örgütlenme özgürlüğüne atıfla 'güvenli ortam' talebi içeriyor; resmî iletişim (communication) metni ve Türkiye'nin yanıtı kayıtlarda yok.",
    "acildi": "2026-10-15",
    "durum": "açık",
-   "son_hareket": "2026-11-14",
+   "son_hareket": "2026-12-04",
    "kayitlar": [
     "f43bbe0394"
    ],
@@ -4773,6 +4784,13 @@
      "not": "MLSA bülteni, Kaos GL yönetiminde yer alan 16 kişi hakkında Tuğba Tekerek'le birlikte iddianame düzenlendiğini ve denetim kurulu üyelerinden üçünün tahliye edildiğini bildiriyor.",
      "kayitlar": [
       "3a6eb793ae"
+     ]
+    },
+    {
+     "gun": "2026-12-04",
+     "not": "SCF’nin 3 Aralık kaydı, BM uzmanlarının beş dernek için kapatma işlemlerinin durdurulması ve tutuklu hak savunucularının salıverilmesi çağrısını aktarıyor. Açıklamanın BM tam metnine bu denetimde erişilemedi [9c55442a18].",
+     "kayitlar": [
+      "9c55442a18"
      ]
     }
    ]
@@ -5028,12 +5046,14 @@
    "alan": "İade, adli yardım ve iltica",
    "neden": "19 Ekim tarihli NL24.30841 kararında idarenin, başvurucuların ülke içinde başka bir yerde korku duymadan yaşayabileceğini yeterince açıklamadığı gerekçesiyle ret kararı bozuldu. Aynı mahkemenin Türkiye kaynaklı dosyalardaki gerekçelendirme denetimiyle karşılaştırılması gerekiyor.",
    "acildi": "2026-10-19",
-   "durum": "açık",
+   "durum": "kapandı",
    "son_hareket": "2026-10-19",
    "kayitlar": [
     "f3291bb251"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kapandi": "2026-12-04",
+   "kapanma_nedeni": "45 gündür hareket yok"
   },
   {
    "id": "t124",
@@ -8174,11 +8194,19 @@
    "neden": "Sınıraşan baskı dosyalarında sığınılan ülkede fiilî kaçırma örneği; merkezin Türkiye dışı emsal derlemesi bakımından izlenebilir. Kayıt yalnızca özet düzeyinde, kişi adı ve tarih tam değil.",
    "acildi": "2026-11-27",
    "durum": "açık",
-   "son_hareket": "2026-11-27",
+   "son_hareket": "2026-12-04",
    "kayitlar": [
     "cce1a3d9c5"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-04",
+     "not": "HRW, Mohamed Amin’in 1 Aralık duruşmasına gelmemesi üzerine 15 Aralık için yeniden çağrıldığını bildiriyor; Mwaipaya’nın yeri açıklanmış değil [62c95b6f33].",
+     "kayitlar": [
+      "62c95b6f33"
+     ]
+    }
+   ]
   },
   {
    "id": "t260",
@@ -8444,8 +8472,34 @@
     "44f502a4d6"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t279",
+   "baslik": "Japonya’da Myanmar elçiliğinin şikâyetiyle üç protestocu hakkındaki hakaret soruşturması",
+   "alan": "Sınıraşan baskı ve ifade özgürlüğü",
+   "neden": "Polis işlemlerinden sonra savcılık veya yargı adımı olup olmadığı izlenecek; HRW kaydı mahkûmiyet göstermiyor [ea96c1f0c1].",
+   "acildi": "2026-12-04",
+   "durum": "açık",
+   "son_hareket": "2026-12-04",
+   "kayitlar": [
+    "ea96c1f0c1"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t280",
+   "baslik": "Guadeloupe ve Martinique su/klordekon toplu şikâyetinin kabul edilebilirlik ve acil tedbir seyri",
+   "alan": "Avrupa insan hakları mekanizmaları",
+   "neden": "Kuruluşların başvuru duyurusundan sonra Komitenin kayıt, kabul edilebilirlik ve tedbir belgeleri izlenecek [83a964fe4e].",
+   "acildi": "2026-12-04",
+   "durum": "açık",
+   "son_hareket": "2026-12-04",
+   "kayitlar": [
+    "83a964fe4e"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-03T07:51+00:00",
- "acik": 211
+ "guncelleme": "2026-12-04T09:18+00:00",
+ "acik": 210
 }

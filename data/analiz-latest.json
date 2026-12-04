@@ -1,1283 +1,1386 @@
 {
+ "one_cikanlar": [
+  {
+   "baslik": "Japonya’da Myanmar elçiliğinin şikâyeti polis işlemlerine dönüştü",
+   "alan": "Sınıraşan baskı ve ifade özgürlüğü",
+   "neden_onemli": "HRW’nin aktardığı olay, bir devletin yurt dışındaki protestoculara yönelik şikâyetinin ev sahibi ülkenin ceza soruşturmasına taşınmasını gösteriyor. İnsani koruma ile ifade özgürlüğünün birlikte izlenmesi açısından ilgili [ea96c1f0c1].",
+   "yenilik": "Bu brifingde ilk kez: 3 Aralık HRW yayını, 19–20 Kasım polis işlemlerini aktarıyor.",
+   "ayrintilar": [
+    "Üç Myanmar vatandaşı, 8 Ağustos protestosunda Min Aung Hlaing’e hakaret iddiasıyla sorgulandı ve evleri arandı [ea96c1f0c1].",
+    "Kaynak, incelemeyi Japon Ceza Kanunu md. 231 ve ifade özgürlüğünü MSHUS md. 19 ile ilişkilendiriyor [ea96c1f0c1]."
+   ],
+   "mekanizma": "Japon Ceza Kanunu md. 231; MSHUS md. 19",
+   "karsi_okuma": "Mahkûmiyet veya sınır dışı kararı bildirilmiş değil; anlatım HRW’ye dayanıyor.",
+   "kayitlar": [
+    "ea96c1f0c1"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "Mwaipaya dosyasında soruşturma başkanı 15 Aralık için yeniden çağrıldı",
+   "alan": "Sınıraşan baskı ve etkili soruşturma",
+   "neden_onemli": "Kaybolmanın ardından yapılan habeas corpus başvurusunda kolluğun mahkemeye bilgi verme yükümlülüğü izleniyor. Yeni haber, t259 takibine somut duruşma adımı ekliyor [62c95b6f33].",
+   "yenilik": "Önceki kaçırılma takibine eklenen yenilik: Mohamed Amin’in 1 Aralıkta gelmemesi üzerine 15 Aralık için yeniden çağrı.",
+   "ayrintilar": [
+    "HRW’ye göre Twaha Mwaipaya 25 Ekimde Kenya’da kaçırıldı; polis elinde tuttuğunu reddediyor [62c95b6f33].",
+    "23 Kasım çağrısı, 1 Aralıkta soruşturma hakkında açıklama istenmesine ilişkindi [62c95b6f33]."
+   ],
+   "mekanizma": "Habeas corpus; kaybolmaya ilişkin yargısal denetim",
+   "karsi_okuma": "Mahkeme kararının aslı pakette yok. Fail, kişinin bulunduğu yer veya Tanzanya’ya gönderildiği doğrulanmış değil.",
+   "kayitlar": [
+    "62c95b6f33"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "BM uzmanlarının beş derneğin kapatılmasına karşı çağrısı habere yansıdı",
+   "alan": "BM insan hakları mekanizmaları",
+   "neden_onemli": "SCF, uzmanların örgütlenme faaliyetlerinin suçlaştırılması, kişisel ceza sorumluluğu ve duruşmaya erişim üzerinde durduğunu bildiriyor. Bu, t112’de izlenen BM mekanizması boyutuna yeni açıklama ekliyor [9c55442a18].",
+   "yenilik": "Yeni kayıt, 1 Aralık Salı gününe atfedilen uzman açıklamasını 3 Aralıkta aktarıyor; yeni bir mahkeme kararı değil.",
+   "ayrintilar": [
+    "Açıklamada SPoD, HEVİ LGBTİ+, Lambdaistanbul, Pozitif Yaşam ve Pozitif-iz sayılıyor [9c55442a18].",
+    "Haberin ayrı Kasım iddianameleri bölümünde LİSTAG dahil altı dernek ve 21 kişi geçiyor; beş ile altı sayıları farklı kapsamlara ait [9c55442a18]."
+   ],
+   "mekanizma": "BM özel usulleri; örgütlenme özgürlüğü",
+   "karsi_okuma": "BM sayfasına erişim sağlanamadı; MASAK bulgusu ve usul eleştirileri kaynak aktarımıdır. Kapatma davalarının düştüğü veya tahliye gerçekleştiği sonucu çıkarılamaz.",
+   "kayitlar": [
+    "9c55442a18"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "Fransız Karayipleri için Avrupa Sosyal Haklar Komitesine yeni toplu şikâyet",
+   "alan": "Avrupa insan hakları mekanizmaları",
+   "neden_onemli": "ICJ’nin tarafı olduğu başvuru, içme suyu ve klordekon zararlarını sağlık, konut ve ayrımcılık boyutlarıyla Avrupa Sosyal Şartı denetimine taşıyor. Başvuru ile Komitenin vereceği karar ayrı izlenmeli [83a964fe4e].",
+   "yenilik": "Bu brifingde ilk kez: ICJ, FIDH ve üye kuruluşlarıyla yeni toplu şikâyet sunduğunu duyurdu.",
+   "ayrintilar": [
+    "Başvurucu kuruluşlar FIDH, Kimbé Rèd FWI, LDH ve ICJ [83a964fe4e].",
+    "Duyuruda Guadeloupe’da suya erişim için yaklaşık 380.000, klordekon etkisi için iki adada yaklaşık 750.000 kişi belirtiliyor [83a964fe4e]."
+   ],
+   "mekanizma": "Avrupa Sosyal Şartı; toplu şikâyet",
+   "karsi_okuma": "Kabul edilebilirlik, ihlal veya acil tedbir kararı verilmiş olduğu gösterilmiyor; rakamlar kuruluşların duyurusuna ait.",
+   "kayitlar": [
+    "83a964fe4e"
+   ],
+   "guven": "orta"
+  }
+ ],
+ "alan_notlari": [
+  {
+   "alan": "İade, adli yardım ve iltica",
+   "durum": "olağan",
+   "not": "30 Kasım tarihli NL26.60835 kararının 3 Aralık yayımlanan resmî özeti, İsviçre’ye transfer ve devletlerarası güven konusunda başvurunun reddini bildiriyor. Tam gerekçe pakette yok; Türkiye’ye geri gönderme dosyalarıyla aynı olay sayılmadı [26ffaf683b].",
+   "kayitlar": [
+    "26ffaf683b"
+   ]
+  },
+  {
+   "alan": "Belçika ve AB mevzuatı",
+   "durum": "olağan",
+   "not": "FRA’nın ETIAS ve Yapay Zekâ Tüzüğü toplantı kayıtlarının özetleri büyük ölçüde site etiketlerinden oluşuyor; bunlardan yeni bağlayıcı kural çıkarılmadı [a12f3020d4] [576b1585e2].",
+   "kayitlar": [
+    "a12f3020d4",
+    "576b1585e2"
+   ]
+  },
+  {
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "durum": "sessiz",
+   "not": "UCM’ye kamu bankacılığı erişimi çağrısı önceki brifingte değerlendirildi; bu seçkide kabul edilmiş yeni bir bankacılık çözümü bulunmuyor [d3329ae7e6].",
+   "kayitlar": [
+    "d3329ae7e6"
+   ]
+  }
+ ],
  "sureklilik": [
   {
    "id": "t1",
-   "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "durum": "hareket var",
+   "not": "Yeni haber, Kasımda açıklanan altı dernek ve 21 kişilik iddianame kapsamını ve beş derneğe yönelik BM çağrısını aktarıyor; tutuklu toplamı için yeni doğrulanmış sayı vermiyor [9c55442a18].",
+   "kayitlar": [
+    "9c55442a18"
+   ]
   },
   {
    "id": "t2",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t3",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t4",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t6",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t7",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t11",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t12",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t15",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t16",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t17",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t19",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t21",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t23",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t24",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t25",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t30",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t31",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t32",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t33",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t34",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t40",
-   "durum": "hareket var",
-   "kayitlar": [
-    "d3329ae7e6"
-   ],
-   "not": "Af Örgütü ve FIDH, UCM’ye yönelik yaptırımların bankacılık etkisine karşı Avrupa kamu bankacılığı seçenekleri istedi. Bu, ilgili yaptırım dosyasında politika gelişmesi; ABD’deki davanın usul durumunda yeni karar bildirilmiyor."
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t42",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t43",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t46",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t47",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t56",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t60",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t62",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t66",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t69",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t71",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t72",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t74",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t75",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t78",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t83",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t87",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t92",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t94",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t95",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t96",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t99",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t102",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t103",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t104",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t106",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t109",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t111",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t112",
-   "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "durum": "hareket var",
+   "not": "SCF’nin 3 Aralık kaydı, BM uzmanlarının beş dernek için kapatma işlemlerinin durdurulması ve tutuklu hak savunucularının salıverilmesi çağrısını aktarıyor. Açıklamanın BM tam metnine bu denetimde erişilemedi [9c55442a18].",
+   "kayitlar": [
+    "9c55442a18"
+   ]
   },
   {
    "id": "t115",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t117",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t119",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t120",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t121",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t123",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t124",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t125",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t126",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t127",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t128",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t129",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t130",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t131",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t132",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t133",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t134",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t135",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t136",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t137",
-   "durum": "hareket var",
-   "kayitlar": [
-    "52d5270420"
-   ],
-   "not": "Citizen Lab, Melbourne’daki anmayı görüşen WeChat grubu üyelerine Çin polisinin temasını aktardı. Otomatik işaretleme uzman tarafından olasılık olarak ifade ediliyor; üretken yapay zekâ kullanıldığı gösterilmiyor."
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t138",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t139",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t140",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t141",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t142",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t143",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t144",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t145",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t146",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t147",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t148",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t149",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t150",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t151",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t152",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t153",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t154",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t155",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t156",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t157",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t158",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t159",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t160",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t161",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t162",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t163",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t164",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t165",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t166",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t167",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t168",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t169",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t170",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t171",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t172",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t173",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t174",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t175",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t176",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t177",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t178",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t179",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t180",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t181",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t182",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t183",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t184",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t185",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t186",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t187",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t188",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t189",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t190",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t191",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t192",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t193",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t194",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t195",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t196",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t197",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t198",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t199",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t200",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t201",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t202",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t203",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t204",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t205",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t206",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t207",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t208",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t209",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t210",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t211",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t212",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t213",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t214",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t215",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t216",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t217",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t218",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t219",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t220",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t221",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t222",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t223",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t224",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t225",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t226",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t227",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t228",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t229",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t230",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t231",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t232",
-   "durum": "hareket var",
-   "kayitlar": [
-    "4eb3b9e276"
-   ],
-   "not": "İFÖD’ün yeni Kasım dökümü en az 2.810 X hesabı ve Eylül–Kasım toplamında 4.947 hesap bildiriyor. Önceki 1.072/2.137 karşılaştırmasıyla aynı zaman aralığı ve sayım kapsamı doğrulanmadığından doğrudan fark hesabı yapılmadı."
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t233",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t234",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t235",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t236",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t237",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t238",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t239",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t240",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t241",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t242",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t243",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t244",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t245",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t246",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t247",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t248",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t249",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t250",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t251",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t252",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t253",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t254",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t255",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t256",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t257",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t258",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t259",
-   "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "durum": "hareket var",
+   "not": "HRW, Mohamed Amin’in 1 Aralık duruşmasına gelmemesi üzerine 15 Aralık için yeniden çağrıldığını bildiriyor; Mwaipaya’nın yeri açıklanmış değil [62c95b6f33].",
+   "kayitlar": [
+    "62c95b6f33"
+   ]
   },
   {
    "id": "t260",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t261",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t262",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t263",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t264",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t265",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t266",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t267",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t268",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t269",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t270",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t271",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t272",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t273",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t274",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t275",
    "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t276",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t277",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t278",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   }
  ],
  "yeni_takip": [
   {
-   "baslik": "İFÖD’ün beş X hesabı için AYM’ye yaptığı başvurular ve pilot karar talebinin akıbeti",
-   "alan": "İfade ve basın özgürlüğü",
-   "neden": "Başvuru numaraları, kabul edilebilirlik ve pilot karar talebine yanıt henüz elde değil.",
+   "baslik": "Japonya’da Myanmar elçiliğinin şikâyetiyle üç protestocu hakkındaki hakaret soruşturması",
+   "alan": "Sınıraşan baskı ve ifade özgürlüğü",
+   "neden": "Polis işlemlerinden sonra savcılık veya yargı adımı olup olmadığı izlenecek; HRW kaydı mahkûmiyet göstermiyor [ea96c1f0c1].",
    "kayitlar": [
-    "4eb3b9e276"
+    "ea96c1f0c1"
    ]
   },
   {
-   "baslik": "Ankara’da 1 Aralık yardım isnadı operasyonu: beş gözaltının sevk sonucu ve aranan iki kişinin durumu",
-   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
-   "neden": "Önceki Ankara dosyasıyla soruşturma kimliği doğrulanmadı; yeni haber ayrı olay kaydı olarak izlenmeli.",
+   "baslik": "Guadeloupe ve Martinique su/klordekon toplu şikâyetinin kabul edilebilirlik ve acil tedbir seyri",
+   "alan": "Avrupa insan hakları mekanizmaları",
+   "neden": "Kuruluşların başvuru duyurusundan sonra Komitenin kayıt, kabul edilebilirlik ve tedbir belgeleri izlenecek [83a964fe4e].",
    "kayitlar": [
-    "49de3b6be1"
-   ]
-  },
-  {
-   "baslik": "Malezya’nın Myanmar’a 6–7 Aralık deniz sevki ve ay içindeki hava sevkleri",
-   "alan": "İade, adli yardım ve iltica",
-   "neden": "Sevkin gerçekleşmesi, bireysel risk taraması ve bağımsız koruma erişimi izlenecek.",
-   "kayitlar": [
-    "44f502a4d6"
+    "83a964fe4e"
    ]
   }
  ],
@@ -1291,8 +1394,8 @@
     "5/4"
    ],
    "ne_dedi": "1 Aralık 2026 tarihli kararda md. 5/1 ve 5/3 ihlali bulundu; md. 5/4 şikâyetinin esasını ayrıca incelemeye gerek görülmedi. 4.000 avro manevi tazminat ve 1.000 avro gider için üç aylık ödeme süresi öngörüldü.",
-   "merkez_icin": "Makul şüphe ve devam eden tutukluluğun gerekçesi bakımından izleniyor; bugün yeni bir icra işlemi saptanmadı.",
-   "haberle_fark": "SCF haberindeki 4.000 avro tazminat ve 1.000 avro gider, hükümle uyumlu; haberin yeni olması karar tarihini değiştirmiyor."
+   "merkez_icin": "Makul şüphe ve devam eden tutukluluğun gerekçesi bakımından izleniyor; bugün yeni bir icra işlemi saptanmadı. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı.",
+   "haberle_fark": ""
   },
   {
    "itemid": "001-253649",
@@ -1304,7 +1407,7 @@
     "5/3"
    ],
    "ne_dedi": "24 Kasım 2026 tarihli kararda iki başvurucu bakımından md. 5/1 ve 5/3 ihlali; Gülmen’in Numune Hastanesindeki koşulları bakımından md. 3 ihlali saptandı. Manevi tazminat Özakça için 12.500, Gülmen için 16.300 avro; ödeme süresi kesinleşmeden itibaren üç ay.",
-   "merkez_icin": "Cezaevi, cezaevi hastanesi ve sivil hastane koşulları tek sonuca indirgenmemeli. Bu brifingde yeni icra gelişmesi yok.",
+   "merkez_icin": "Cezaevi, cezaevi hastanesi ve sivil hastane koşulları tek sonuca indirgenmemeli. Bu brifingde yeni icra gelişmesi yok. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı.",
    "haberle_fark": ""
   },
   {
@@ -1314,7 +1417,7 @@
     "5/1"
    ],
    "ne_dedi": "17 Kasım 2026 tarihli kararda ilk tutuklamada makul şüphe yokluğu nedeniyle md. 5/1 ihlali bulundu. Manevi zarar ile giderler için birlikte 5.000 avro; üç ay içinde ödeme.",
-   "merkez_icin": "Tazminat talebi ile hükmedilen tutarın ayrılması gereken önceki karar; yeni icra bilgisi yok.",
+   "merkez_icin": "Tazminat talebi ile hükmedilen tutarın ayrılması gereken önceki karar; yeni icra bilgisi yok. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı.",
    "haberle_fark": ""
   },
   {
@@ -1324,7 +1427,7 @@
     "5/1"
    ],
    "ne_dedi": "17 Kasım 2026 tarihli kararda ilk tutuklamanın hukuka aykırılığı nedeniyle md. 5/1 ihlali bulundu. Süresinde adil tazmin talebi verilmediği için bir tutara hükmedilmedi.",
-   "merkez_icin": "İhlal tespiti otomatik tazminat anlamına gelmiyor; bu dosyada ödeme tutarı uydurulmamalı.",
+   "merkez_icin": "İhlal tespiti otomatik tazminat anlamına gelmiyor; bu dosyada ödeme tutarı uydurulmamalı. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı.",
    "haberle_fark": ""
   },
   {
@@ -1334,7 +1437,7 @@
     "5/1"
    ],
    "ne_dedi": "17 Kasım 2026 tarihli kararda ilk tutuklamada makul şüphe yokluğu nedeniyle md. 5/1 ihlali bulundu. Üç başvurucunun her biri için manevi zarar ve giderleri birlikte karşılayan 5.000 avro, üç ay içinde ödenecek.",
-   "merkez_icin": "Toplam ve kişi başına tutarlar karıştırılmamalı; bugün yeni bir icra işlemi gösterilmiyor.",
+   "merkez_icin": "Toplam ve kişi başına tutarlar karıştırılmamalı; bugün yeni bir icra işlemi gösterilmiyor. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı.",
    "haberle_fark": ""
   },
   {
@@ -1344,207 +1447,72 @@
     "8"
    ],
    "ne_dedi": "17 Kasım 2026 tarihli kararda ilk mektup yönünden md. 8 ihlali bulundu; ikinci mektuba ilişkin başvuru kabul edilemez bulundu. İhlal tespiti manevi zarar için yeterli görüldü; giderler için 250 avro öngörüldü.",
-   "merkez_icin": "250 avro manevi tazminat değil giderdir; yazışmaya müdahaledeki güvenceler bakımından izleniyor.",
+   "merkez_icin": "250 avro manevi tazminat değil giderdir; yazışmaya müdahaledeki güvenceler bakımından izleniyor. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı.",
    "haberle_fark": ""
   }
  ],
- "one_cikanlar": [
-  {
-   "baslik": "İFÖD, Kasım engellemelerini ve AYM’ye pilot karar talebini açıkladı",
-   "alan": "İfade ve basın özgürlüğü",
-   "neden_onemli": "Aylık döküm, tek tek hesaplardan ziyade toplu engelleme pratiğinin kapsamını gösteriyor. AYM’ye yapılan başvuruların ve talebin akıbeti, 8/A uygulamasının yapısal sorun olarak ele alınıp alınmayacağını izlemek bakımından önem taşıyor.",
-   "yenilik": "Yeni olan 2 Aralık tarihli aylık açıklama ve beş hesap için bildirilen pilot karar talebi; eski Steam sayımı yeni bir artış gibi tekrarlanmadı.",
-   "ayrintilar": [
-    "İFÖD: Kasım 2026’da en az 2.810 X hesabı.",
-    "İFÖD: Eylül–Kasım toplamı 4.947 hesap.",
-    "Beş hesap için AYM’ye bireysel başvuru ve pilot karar talebi bildiriliyor."
-   ],
-   "mekanizma": "5651 md. 8 ve 8/A; AYM bireysel başvuru",
-   "karsi_okuma": "Bunlar İFÖD’ün izleme verileridir; her engelleme kararının gerekçesi ayrı ayrı incelenmiş değildir. Pilot karar talebi, AYM’nin talebi kabul ettiği anlamına gelmez.",
-   "kayitlar": [
-    "4eb3b9e276"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Ankara haberinde yardım isnadıyla beş gözaltı ve ayrı üç yakalama",
-   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
-   "neden_onemli": "Mahpus ailelerine ve ihraç askerlere yardımın terörizmin finansmanı isnadıyla ilişkilendirilmesi izleniyor. Haber, mali kayıt ve iletişim verilerinden söz ediyor; yardımın kendisi ile isnadı destekleyen somut olgular birbirinden ayrılmalı.",
-   "yenilik": "2 Aralık tarihli haber ilk kez değerlendiriliyor; olay tarihleri 1 Aralık ve 26 Kasım. Önceki Ankara takip dosyasıyla aynı soruşturma olduğu doğrulanmadı.",
-   "ayrintilar": [
-    "SCF’nin TRT Haber’e dayandırdığı aktarım: yedi kişi hakkında karar, 1 Aralık’ta beş gözaltı; iki kişi aranıyor.",
-    "26 Kasım’da, kesinleşmiş mahkûmiyetleri bulunan üç kişi ayrı operasyonda yakalanmış.",
-    "Haberde MASAK kayıtları, telefon kayıtları ve polis takibi sayılıyor."
-   ],
-   "mekanizma": "Örgüt üyeliği ve terörizmin finansmanı isnadı",
-   "karsi_okuma": "Savcılık dosyası ve deliller incelenmedi. Gözaltı suçluluk tespiti değildir; beş kişinin adli sevk sonucu kayıtta yok.",
-   "kayitlar": [
-    "49de3b6be1"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Melbourne anmasını görüşen WeChat grubuna Çin polisinin teması",
-   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
-   "neden_onemli": "Citizen Lab’in aktardığı olay, yurt dışındaki gündelik örgütlenmenin mesajlaşma platformları üzerinden ülke içi polis temasına dönüşmesi ihtimalini gösteriyor. Merkezin dijital sınıraşan baskı takibinde teknik bulgu ile uzman varsayımı ayrımı korunmalı.",
-   "yenilik": "2 Aralık tarihli yeni olay aktarımı; daha önceki Citizen Lab–ICIJ dosyasının yeni bir teknik raporu olarak sunulmuyor.",
-   "ayrintilar": [
-    "Grup, Melbourne’da bir anma etkinliğini görüşen HungryPanda kuryelerince kurulmuş.",
-    "Jeffrey Knockel otomatik işaretleme ve Çin numarasıyla kayıtlı bir üyenin grup üzerindeki olası etkisini değerlendiriyor."
-   ],
-   "mekanizma": "Dijital gözetim ve sınıraşan baskı",
-   "karsi_okuma": "Verinin hangi yolla polise ulaştığı teknik olarak kanıtlanmış değil; otomatik işaretleme olasılık olarak aktarılıyor. Bu kayıt Türkiye kaynaklı bir operasyonu göstermiyor.",
-   "kayitlar": [
-    "52d5270420"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Af Örgütü ve FIDH, UCM için Avrupa kamu bankacılığı çözümü istedi",
-   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
-   "neden_onemli": "Kuruluşların çağrısı, yaptırımların yalnızca hedef kişileri değil mahkemenin ödeme ve katkı alma kapasitesini etkileyebileceğini vurguluyor. AB kurumlarının somut yanıtı, yaptırımlara aşırı uyumun yargısal faaliyet üzerindeki etkisini izlemek için önem taşıyor.",
-   "yenilik": "2 Aralık açıklaması AMB ve diğer kamu bankacılığı seçeneklerini gündeme getiriyor; mevcut ABD yaptırımlarına ilişkin yeni bir mahkeme kararı değil.",
-   "ayrintilar": [
-    "Açıklama, taraf devlet katkıları ile personel ve hizmet ödemelerine yönelik riski belirtiyor.",
-    "Kuruluşlar, AMB/Avrupa Merkez Bankaları Sistemi Statüsü’nün 23. maddesine atıf yapıyor."
-   ],
-   "mekanizma": "ABD yaptırımları; kamu bankacılığına erişim",
-   "karsi_okuma": "Bankacılık hizmetlerinin tümüyle kesildiği veya AMB’nin hesap açmayı kabul ettiği gösterilmiyor. Sunulan yol kuruluşların önerisi; uygulanmış tedbir değil.",
-   "kayitlar": [
-    "d3329ae7e6"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "HRW, Malezya’nın Myanmar’a Aralık geri gönderme planını bildirdi",
-   "alan": "İade, adli yardım ve iltica",
-   "neden_onemli": "HRW’nin aktardığı yakın tarihli sevk planı, geri göndermenin gönüllülüğü ve bireysel risk incelemesi bakımından izleniyor. Alıkonulma koşullarında alınan rıza ile bağımsız koruma değerlendirmesine erişim arasındaki ayrım, merkezin geri gönderme izlemesiyle bağlantılı.",
-   "yenilik": "Yeni haber Aralık sevk takvimini ve HRW’nin koruma değerlendirmesi itirazını aktarıyor; geri göndermelerin gerçekleştiği henüz söylenmiyor.",
-   "ayrintilar": [
-    "HRW’nin başbakanın 24 Kasım açıklamasına dayandırdığı toplam: 6.803 kişi.",
-    "1.500 kişinin 6–7 Aralık’ta üç gemiyle, 5.303 kişinin ay içinde uçakla gönderilmesi planlanıyor."
-   ],
-   "mekanizma": "Geri göndermeme; bireysel koruma değerlendirmesi",
-   "karsi_okuma": "Resmî yolcu listeleri ve kişisel risk dosyaları elde değil. Bu kayıt, sevk edilecek herkesin aynı statüde olduğunu veya tamamının Rohingya olduğunu kanıtlamıyor.",
-   "kayitlar": [
-    "44f502a4d6"
-   ],
-   "guven": "orta"
-  }
- ],
- "alan_notlari": [
-  {
-   "alan": "AİHM başvuruları ve kararların icrası",
-   "durum": "olağan",
-   "not": "Barış Karabulut hakkında yeni haber, 1 Aralık tarihli ve önceki brifinglerde yer alan kararı yeniden aktarıyor. HUDOC metnindeki md. 5/1 ve 5/3 ihlalleri, 4.000 avro manevi tazminat ve 1.000 avro gider doğrulandı; yeni karar veya yeni icra adımı yok.",
-   "kayitlar": [
-    "da4f508f7d"
-   ]
-  },
-  {
-   "alan": "İade, adli yardım ve iltica",
-   "durum": "hareketli",
-   "not": "Lahey Mahkemesinin NL25.28566 sayılı Somali dosyasının resmî özetinde, El Şebab’a amca aracılığıyla katılmaya zorlanmaya ilişkin anlatımın inandırıcılığı ve başvurucunun kişisel bağlamı ele alınıyor. Tam karar alınamadığından hüküm sonucu ve tanınan statü hakkında çıkarım yapılmadı.",
-   "kayitlar": [
-    "8458303eb3"
-   ]
-  },
-  {
-   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
-   "durum": "olağan",
-   "not": "CİSST kaydındaki 33 ölüm, açıklamanın kendi ifadesiyle Eylül ayına kadar bilinen vakaları kapsıyor; 2 Aralık yayın zamanı bu sayıyı güncel yıl sonu toplamına dönüştürmez. Tam sayfa erişimi sağlanamadı; yeni ölüm sayısı hesaplanmadı.",
-   "kayitlar": [
-    "bd744b629a"
-   ]
-  },
-  {
-   "alan": "İfade ve basın özgürlüğü / avukat hakları",
-   "durum": "hareketli",
-   "not": "OIAD, Ayachi Hammami’nin tutuklanmasının birinci yılında serbest bırakılmasını isteyen ortak çağrıyı yayımladı. Mesleki faaliyetle suçlama arasındaki bağlantı kuruluşların değerlendirmesi olarak aktarılıyor; yeni tahliye kararı bulunmuyor.",
-   "kayitlar": [
-    "6b4487dbb3"
-   ]
-  },
-  {
-   "alan": "BM insan hakları mekanizmaları",
-   "durum": "olağan",
-   "not": "İnsan Hakları Komitesinin 4142/2022 sayılı başvuru kararı ve Romanya’nın altıncı raporu öncesi sorular listesi katalogda yer aldı. Kayıtlar başlık düzeyinde olduğundan kararın tarafı, ihlal sonucu ve giderimi belirlenemiyor.",
-   "kayitlar": [
-    "781ec91d2a",
-    "77c8f6a13f"
-   ]
-  },
-  {
-   "alan": "Belçika ve AB mevzuatı",
-   "durum": "olağan",
-   "not": "Avrupa Parlamentosu duyurusu araç muayenesi kurallarında geçici anlaşma bildiriyor. Nihai yürürlük ve uygulama tarihleri eldeki özette yok; kabul edilmiş ve yürürlükte bir düzenleme olarak sunulmuyor.",
-   "kayitlar": [
-    "ee15e7aad2"
-   ]
-  }
- ],
- "dosya_derinlesmesi": [],
  "kronoloji": [],
+ "dosya_derinlesmesi": [],
  "izlenecekler": [
-  "İFÖD’ün beş başvurusunun numaraları ve AYM’nin pilot karar talebine yanıtı [4eb3b9e276].",
-  "Ankara’daki beş kişinin sevk sonucu ve aranan iki kişi; eski soruşturmayla kimlik eşleşmesi [49de3b6be1].",
-  "6–7 Aralık Myanmar sevklerinin gerçekleşip gerçekleşmediği ve koruma incelemesine erişim [44f502a4d6].",
-  "UCM için AMB/AB makamlarından somut bankacılık yanıtı; çağrının uygulamaya dönüşmesi [d3329ae7e6].",
-  "Lahey NL25.28566 dosyasının tam hükmü ve CİSST ölüm listesinin kapsadığı dönemin tam metinden kontrolü [8458303eb3, bd744b629a]."
+  "Japonya’daki üç protestocu hakkında soruşturmanın sonraki usul adımı [ea96c1f0c1].",
+  "Mwaipaya dosyasında 15 Aralık çağrısının yerine getirilmesi ve kişinin akıbeti [62c95b6f33].",
+  "Türkiye dernek davalarına ilişkin BM açıklamasının tam metni ve yetkililerin yanıtı [9c55442a18].",
+  "Fransız Karayipleri toplu şikâyetinde Komitenin kayıt ve tedbir belgeleri [83a964fe4e].",
+  "Malezya’nın 6–7 Aralık için daha önce duyurulan deniz sevki hakkında gerçekleşme bilgisi [6150679edd]."
  ],
- "baslik": "İFÖD: Kasımda 2.810 X hesabı engellendi; AYM’den pilot karar istendi",
- "brifing": "Son brifingden bu yana seçilen kayıtlarda erişim engellemeleri, mahpus ailelerine yardım isnadı ve dijital sınıraşan baskı öne çıkıyor. İFÖD’ün Kasım dökümü, toplu hesap engellemelerini beş hesap için AYM’ye yapılan pilot karar talebiyle birlikte izlemeyi gerektiriyor [4eb3b9e276]. Ankara’ya ilişkin yeni haber, 1 Aralık’taki beş gözaltı ile 26 Kasım’daki üç yakalamayı birleştiriyor; sekiz kişinin bugün gözaltına alındığı anlamına gelmiyor [49de3b6be1]. UCM’nin bankacılık erişimi ve Malezya’dan Myanmar’a planlanan geri göndermeler, sırasıyla yaptırımların kurumsal etkisi ve bireysel koruma değerlendirmesi bakımından izleniyor [d3329ae7e6, 44f502a4d6]. Kapsam 07.07 Brüksel taramasından seçilen 45 kayıtla sınırlı; tam metnine erişilemeyen kayıtlar ve daha önce değerlendirilmiş AİHM kararları yeni olgu gibi sunulmadı.",
- "gun": "2026-12-03",
- "olusturma": "2026-12-03T07:51+00:00",
+ "baslik": "HRW: Japonya’da Myanmar elçiliğinin şikâyetiyle üç protestocu sorgulandı",
+ "brifing": "Son brifingten sonraki yaklaşık 24 saat için seçilen 45 kaydın 36’sı yeni; haber tarihi ile olay tarihi ayrıldı. HRW, Japonya’da Myanmar elçiliğinin şikâyeti üzerine üç protestocunun Kasımda sorgulandığını bildiriyor [ea96c1f0c1]. Kenya’daki Mwaipaya dosyasında 1 Aralık duruşmasına katılmayan soruşturma başkanının 15 Aralık için yeniden çağrılması somut usul güncellemesi [62c95b6f33]. Türkiye’de beş derneğe ilişkin BM uzmanları çağrısı, SCF’nin 3 Aralık haberi üzerinden izleniyor; BM açıklamasının tam metnine bu denetimde erişilemedi [9c55442a18]. Önceki brifingin Malezya geri gönderme planında ve UCM bankacılık çağrısında bu seçkide yeni adım yok [6150679edd] [d3329ae7e6].",
+ "gun": "2026-12-04",
+ "olusturma": "2026-12-04T09:18+00:00",
  "model": "Codex",
  "arka_uc": "codex-sohbet",
  "kayit_sayisi": 45,
  "kullanilan_kayitlar": [
-  "da4f508f7d",
   "673dd445f6",
-  "49de3b6be1",
-  "ced7b4c101",
   "a0a7f04684",
-  "8458303eb3",
-  "77c8f6a13f",
-  "781ec91d2a",
-  "c5613d755b",
+  "26ffaf683b",
+  "12d5e4707d",
+  "945f5e9af1",
+  "ea96c1f0c1",
+  "62c95b6f33",
+  "e119db389f",
+  "9c55442a18",
+  "6d34bbc874",
+  "6492266ff7",
+  "e270b5a5ee",
+  "83a964fe4e",
   "1d59a407d0",
-  "44f502a4d6",
+  "c5613d755b",
+  "6150679edd",
   "6b4487dbb3",
   "d3329ae7e6",
   "bac76282e0",
-  "010aec209a",
-  "b017b0c349",
-  "ad5a309c35",
-  "ee15e7aad2",
-  "2a2fa5a5cf",
-  "c578e19c76",
-  "cdddcb0e87",
-  "ee7f2d96b9",
-  "15017edeb2",
-  "002435e4af",
-  "c44153a511",
-  "318ed17dc2",
-  "0c0fadb7b6",
-  "30f73a10fd",
-  "67442e3282",
-  "28ba08b5fe",
-  "9cc4e0c2f3",
-  "8aacce53c8",
-  "e913c95bc7",
-  "d3c1fffe9e",
-  "0153f5ac69",
-  "3b994d5a22",
-  "f5fd283362",
-  "f8a8056d92",
-  "6efdb03041",
-  "8b918078e8",
-  "89b4b9ff58",
-  "88a1eb7545",
-  "bd744b629a",
-  "52d5270420",
-  "4eb3b9e276"
+  "af54d9983a",
+  "2a817fcf0e",
+  "36f92384c2",
+  "175b86e09a",
+  "27bba35104",
+  "1bf988d91d",
+  "2c95aad007",
+  "b6573b6bdd",
+  "802a4f86fe",
+  "b6ec9c661f",
+  "5806429f3d",
+  "bf156f16b0",
+  "b69fe8e396",
+  "a3eff86ba6",
+  "c52f6dce86",
+  "66da8be141",
+  "a12f3020d4",
+  "7798362feb",
+  "576b1585e2",
+  "4847f39fee",
+  "c75dd18852",
+  "75e38955bd",
+  "4c809d0ae3",
+  "2a99954864",
+  "9741c381a7",
+  "ee15e7aad2"
  ],
  "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
  "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
@@ -1554,8 +1522,8 @@
    "baslik": "\"Ailem Güvende\" operasyonunda tutuklu sayısı, iki derneğe yönelik kapatma davası ve erişim engelleri",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-17",
-   "son_hareket": "2026-11-20",
-   "hareket_sayisi": 16
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 17
   },
   {
    "id": "t2",
@@ -1798,14 +1766,6 @@
    "hareket_sayisi": 1
   },
   {
-   "id": "t71",
-   "baslik": "29 Eylül 2026 tarihli üç ByLock kararında başvuru sayılarının karar metinlerinden doğrulanması (591 + 345 + 11) ve ihlal maddelerinin dosyadan dosyaya farklılaşması",
-   "alan": "AİHM başvuruları ve kararların icrası",
-   "acildi": "2026-10-04",
-   "son_hareket": "2026-10-19",
-   "hareket_sayisi": 6
-  },
-  {
    "id": "t72",
    "baslik": "16 ilde DEAŞ isnadıyla yürütülen operasyonda yakalanan 51 şüphelinin akıbeti",
    "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
@@ -1828,14 +1788,6 @@
    "acildi": "2026-10-05",
    "son_hareket": "2026-11-04",
    "hareket_sayisi": 2
-  },
-  {
-   "id": "t78",
-   "baslik": "Müyesser Uğur v. Türkiye (45738/22) kararının icrası: üç aylık ödeme süresi ve gazeteci tutukluluklarında md. 10 gerekçelendirmesi",
-   "alan": "AİHM başvuruları ve kararların icrası",
-   "acildi": "2026-10-06",
-   "son_hareket": "2026-10-19",
-   "hareket_sayisi": 5
   },
   {
    "id": "t83",
@@ -1946,8 +1898,8 @@
    "baslik": "BM uzmanlarının Türkiye'de LGBTİ+ örgütlerine yönelik baskıya ilişkin 13 Ekim açıklaması ve izleyen mekanizma adımları",
    "alan": "BM insan hakları mekanizmaları",
    "acildi": "2026-10-15",
-   "son_hareket": "2026-11-14",
-   "hareket_sayisi": 2
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 3
   },
   {
    "id": "t115",
@@ -1988,14 +1940,6 @@
    "acildi": "2026-10-18",
    "son_hareket": "2026-12-01",
    "hareket_sayisi": 2
-  },
-  {
-   "id": "t123",
-   "baslik": "Rechtbank Den Haag'ın iç koruma alternatifi (ülke içinde başka yere yerleşme) gerekçelendirmesine ilişkin denetim ölçütü",
-   "alan": "İade, adli yardım ve iltica",
-   "acildi": "2026-10-19",
-   "son_hareket": "2026-10-19",
-   "hareket_sayisi": 0
   },
   {
    "id": "t124",
@@ -3082,8 +3026,8 @@
    "baslik": "Kenya'da Tanzanyalı insan hakları savunucusunun gündüz vakti kaçırılması",
    "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
    "acildi": "2026-11-27",
-   "son_hareket": "2026-11-27",
-   "hareket_sayisi": 0
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 1
   },
   {
    "id": "t260",
@@ -3235,6 +3179,22 @@
    "alan": "İade, adli yardım ve iltica",
    "acildi": "2026-12-03",
    "son_hareket": "2026-12-03",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t279",
+   "baslik": "Japonya’da Myanmar elçiliğinin şikâyetiyle üç protestocu hakkındaki hakaret soruşturması",
+   "alan": "Sınıraşan baskı ve ifade özgürlüğü",
+   "acildi": "2026-12-04",
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t280",
+   "baslik": "Guadeloupe ve Martinique su/klordekon toplu şikâyetinin kabul edilebilirlik ve acil tedbir seyri",
+   "alan": "Avrupa insan hakları mekanizmaları",
+   "acildi": "2026-12-04",
+   "son_hareket": "2026-12-04",
    "hareket_sayisi": 0
   }
  ]
