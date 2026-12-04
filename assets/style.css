@@ -761,3 +761,9 @@ footer a{color:#8FD6EC}
   .us-not{grid-column:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
     overflow:hidden;font-size:.84rem}
 }
+
+/* Telefonda baslik ve filtreler haber okuma alanini kapatmasin. */
+@media (max-width:760px){
+  header.top,.filters{position:static;top:auto}
+  [id]{scroll-margin-top:16px}
+}
