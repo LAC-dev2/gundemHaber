@@ -1,6 +1,39 @@
 {
  "one_cikanlar": [
   {
+   "baslik": "Kürşad Oğuz’un dönüşte gözaltına alındığı bildirildi",
+   "alan": "İfade ve basın özgürlüğü",
+   "neden_onemli": "Halk TV dosyasında daha önce bildirilen yakalama kararının fiilen uygulanması, kişi bazında yeni bir usul adımıdır [59f02e2903]. Gözaltı sonrasındaki sevk ve karar bilgisi henüz doğrulanmış değil.",
+   "yenilik": "İlk sürüme eklenen gelişme: 3 Aralık haberi, Yunanistan’dan dönüşte İstanbul Havalimanı’ndaki gözaltını bildiriyor.",
+   "ayrintilar": [
+    "SCF, Karar’a dayanarak örgüt üyeliği ve yanıltıcı bilgiyi alenen yayma isnatlarını aktarıyor [59f02e2903].",
+    "EFJ’nin 2 Aralık açıklaması ödül ve yakalama kararı bağlamını doğruluyor; sonraki gözaltının bağımsız teyidi değil [59f02e2903]."
+   ],
+   "mekanizma": "Ceza soruşturması; gözaltı",
+   "karsi_okuma": "Gözaltı, tutuklama veya mahkûmiyet anlamına gelmez. Ödül ile işlem arasındaki zaman ilişkisi, tek başına işlemin gerekçesini kanıtlamaz.",
+   "kayitlar": [
+    "59f02e2903"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "LİSTAG’ın iki kurucusu için ilk duruşma 31 Mart 2027",
+   "alan": "Örgütlenme özgürlüğü ve BM mekanizmaları",
+   "neden_onemli": "Aile destek faaliyetlerinin Dernekler Kanunu kapsamında suçlama konusu olması ve fesih talebi, aynı dosyanın bireysel ve kurumsal boyutlarını gösteriyor [9a12d1b9b0]. BM uzmanlarının beş diğer örgüte ilişkin çağrısıyla karıştırılmamalı [9c55442a18].",
+   "yenilik": "İlk sürümdeki genel BM çağrısına, iki LİSTAG kurucusu ve 31 Mart 2027 duruşma tarihi eklendi.",
+   "ayrintilar": [
+    "İki kurucu hakkında ceza davası ve derneğin feshi talebi, ILGA-Europe’un 3 Aralık açıklamasıyla karşılaştırıldı [9a12d1b9b0].",
+    "Beş derneğe ilişkin uzman açıklaması ile LİSTAG dosyası ayrı kapsamlardır [9c55442a18] [9a12d1b9b0]."
+   ],
+   "mekanizma": "Dernekler Kanunu; fesih talebi; BM özel usulleri",
+   "karsi_okuma": "İddianamenin aslı ve sonuç kararı incelenmedi. İki haber BM açıklamasını Salı ve Çarşamba olarak farklı aktarıyor; BM tam metnine erişilemediğinden kesin açıklama günü verilmedi.",
+   "kayitlar": [
+    "9a12d1b9b0",
+    "9c55442a18"
+   ],
+   "guven": "orta"
+  },
+  {
    "baslik": "Japonya’da Myanmar elçiliğinin şikâyeti polis işlemlerine dönüştü",
    "alan": "Sınıraşan baskı ve ifade özgürlüğü",
    "neden_onemli": "HRW’nin aktardığı olay, bir devletin yurt dışındaki protestoculara yönelik şikâyetinin ev sahibi ülkenin ceza soruşturmasına taşınmasını gösteriyor. İnsani koruma ile ifade özgürlüğünün birlikte izlenmesi açısından ilgili [ea96c1f0c1].",
@@ -33,62 +66,65 @@
    "guven": "orta"
   },
   {
-   "baslik": "BM uzmanlarının beş derneğin kapatılmasına karşı çağrısı habere yansıdı",
-   "alan": "BM insan hakları mekanizmaları",
-   "neden_onemli": "SCF, uzmanların örgütlenme faaliyetlerinin suçlaştırılması, kişisel ceza sorumluluğu ve duruşmaya erişim üzerinde durduğunu bildiriyor. Bu, t112’de izlenen BM mekanizması boyutuna yeni açıklama ekliyor [9c55442a18].",
-   "yenilik": "Yeni kayıt, 1 Aralık Salı gününe atfedilen uzman açıklamasını 3 Aralıkta aktarıyor; yeni bir mahkeme kararı değil.",
+   "baslik": "Lahey’de iltica başvurusuna süresinde karar verilmemesi davası kabul edildi",
+   "alan": "İade, adli yardım ve iltica",
+   "neden_onemli": "Resmî özet, Dublin uygulaması ve araştırma yeterliliğini karar süresi uyuşmazlığıyla birlikte kaydediyor [51e74cb549]. Usul denetimi ile iltica hakkının esastan tanınması ayrılmalı.",
+   "yenilik": "İlk sürüme eklenen 4 Aralık yayını: 25 Kasım tarihli NL26.57358 kararı.",
    "ayrintilar": [
-    "Açıklamada SPoD, HEVİ LGBTİ+, Lambdaistanbul, Pozitif Yaşam ve Pozitif-iz sayılıyor [9c55442a18].",
-    "Haberin ayrı Kasım iddianameleri bölümünde LİSTAG dahil altı dernek ve 21 kişi geçiyor; beş ile altı sayıları farklı kapsamlara ait [9c55442a18]."
+    "ECLI:NL:RBDHA:2026:36028; Rechtbank Den Haag; 25 Kasım 2026 [51e74cb549].",
+    "Özet, süresinde karar vermeme davasının kabul edildiğini, Dublin’in uygulanmaması gerektiğini ve araştırmanın yetersizliğini belirtiyor [51e74cb549]."
    ],
-   "mekanizma": "BM özel usulleri; örgütlenme özgürlüğü",
-   "karsi_okuma": "BM sayfasına erişim sağlanamadı; MASAK bulgusu ve usul eleştirileri kaynak aktarımıdır. Kapatma davalarının düştüğü veya tahliye gerçekleştiği sonucu çıkarılamaz.",
+   "mekanizma": "İltica başvurusunda karar süresi; Dublin denetimi",
+   "karsi_okuma": "Tam gerekçeye erişilemedi. Hangi ülkenin, kişisel durumun veya somut araştırma eksikliğinin belirleyici olduğu ve iltica izni verildiği çıkarılamaz.",
    "kayitlar": [
-    "9c55442a18"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Fransız Karayipleri için Avrupa Sosyal Haklar Komitesine yeni toplu şikâyet",
-   "alan": "Avrupa insan hakları mekanizmaları",
-   "neden_onemli": "ICJ’nin tarafı olduğu başvuru, içme suyu ve klordekon zararlarını sağlık, konut ve ayrımcılık boyutlarıyla Avrupa Sosyal Şartı denetimine taşıyor. Başvuru ile Komitenin vereceği karar ayrı izlenmeli [83a964fe4e].",
-   "yenilik": "Bu brifingde ilk kez: ICJ, FIDH ve üye kuruluşlarıyla yeni toplu şikâyet sunduğunu duyurdu.",
-   "ayrintilar": [
-    "Başvurucu kuruluşlar FIDH, Kimbé Rèd FWI, LDH ve ICJ [83a964fe4e].",
-    "Duyuruda Guadeloupe’da suya erişim için yaklaşık 380.000, klordekon etkisi için iki adada yaklaşık 750.000 kişi belirtiliyor [83a964fe4e]."
-   ],
-   "mekanizma": "Avrupa Sosyal Şartı; toplu şikâyet",
-   "karsi_okuma": "Kabul edilebilirlik, ihlal veya acil tedbir kararı verilmiş olduğu gösterilmiyor; rakamlar kuruluşların duyurusuna ait.",
-   "kayitlar": [
-    "83a964fe4e"
+    "51e74cb549"
    ],
    "guven": "orta"
   }
  ],
  "alan_notlari": [
   {
-   "alan": "İade, adli yardım ve iltica",
+   "alan": "Gülen hareketi/KHK dosyaları",
    "durum": "olağan",
-   "not": "30 Kasım tarihli NL26.60835 kararının 3 Aralık yayımlanan resmî özeti, İsviçre’ye transfer ve devletlerarası güven konusunda başvurunun reddini bildiriyor. Tam gerekçe pakette yok; Türkiye’ye geri gönderme dosyalarıyla aynı olay sayılmadı [26ffaf683b].",
+   "not": "793 ihraç edilen kişiyle yapılan ankete ilişkin kayıt gelir düşüşü ve çocukların adalete güveni hakkında oranlar bildiriyor; raporun aslı, örneklem yöntemi ve soru metinleri incelenemedi. Bu nedenle oranlar tüm ihraç edilenlere genellenmedi [f27e888902].",
    "kayitlar": [
-    "26ffaf683b"
+    "f27e888902"
+   ]
+  },
+  {
+   "alan": "İfade ve basın özgürlüğü",
+   "durum": "olağan",
+   "not": "4.947 X hesabı ve Kasım için 2.810 hesabı aktaran yeni haberler önceki İFÖD dökümünü tekrar ediyor; yeni bir engelleme dalgası olarak sunulmadı [e7598c099f] [b40f4a889c].",
+   "kayitlar": [
+    "e7598c099f",
+    "b40f4a889c"
+   ]
+  },
+  {
+   "alan": "Yaptırımlar ve mali erişim",
+   "durum": "hareketli",
+   "not": "UCM’ye bankacılık erişimi çağrısına Hollanda’nın ortak hareket çağrısı haberi eklendi; uygulamaya geçmiş bankacılık çözümü doğrulanmış değil [bacfd517f7] [d3329ae7e6]. OCCRP’nin UBL BAE haberi resmî işlem ve kapsam belgeleri görülmeden kesinleşmiş tüm banka yasağı olarak yorumlanmadı [b29bae4963].",
+   "kayitlar": [
+    "bacfd517f7",
+    "d3329ae7e6",
+    "b29bae4963"
+   ]
+  },
+  {
+   "alan": "Avrupa insan hakları mekanizmaları",
+   "durum": "olağan",
+   "not": "Fransız Karayipleri toplu şikâyeti ilk sürümde ayrıntılı işlendi; mevcut takip korunuyor. Başvuru duyurusu, Komitenin ihlal veya tedbir kararı değil [83a964fe4e].",
+   "kayitlar": [
+    "83a964fe4e"
    ]
   },
   {
    "alan": "Belçika ve AB mevzuatı",
    "durum": "olağan",
-   "not": "FRA’nın ETIAS ve Yapay Zekâ Tüzüğü toplantı kayıtlarının özetleri büyük ölçüde site etiketlerinden oluşuyor; bunlardan yeni bağlayıcı kural çıkarılmadı [a12f3020d4] [576b1585e2].",
+   "not": "FRA özetlerindeki site etiketlerinden yeni hukuk kuralı çıkarılmadı. 4 Aralık Resmî Gazete özetindeki HSK kararlarının tam metni görülmeden atamaların etkisi değerlendirilmedi [a12f3020d4] [728b764714].",
    "kayitlar": [
     "a12f3020d4",
-    "576b1585e2"
-   ]
-  },
-  {
-   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
-   "durum": "sessiz",
-   "not": "UCM’ye kamu bankacılığı erişimi çağrısı önceki brifingte değerlendirildi; bu seçkide kabul edilmiş yeni bir bankacılık çözümü bulunmuyor [d3329ae7e6].",
-   "kayitlar": [
-    "d3329ae7e6"
+    "728b764714"
    ]
   }
  ],
@@ -96,8 +132,9 @@
   {
    "id": "t1",
    "durum": "hareket var",
-   "not": "Yeni haber, Kasımda açıklanan altı dernek ve 21 kişilik iddianame kapsamını ve beş derneğe yönelik BM çağrısını aktarıyor; tutuklu toplamı için yeni doğrulanmış sayı vermiyor [9c55442a18].",
+   "not": "LİSTAG’ın iki kurucusu hakkında dava ve derneğin feshi talebi bildirildi; ilk duruşma 31 Mart 2027. Bu kapsam, BM uzmanlarının beş diğer örgüte ilişkin çağrısından ayrı [9a12d1b9b0] [9c55442a18].",
    "kayitlar": [
+    "9a12d1b9b0",
     "9c55442a18"
    ]
   },
@@ -115,9 +152,11 @@
   },
   {
    "id": "t4",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "793 kişiyle yapılan KHK anketine ilişkin yeni kayıt bulundu; asıl rapor ve yöntem görülmediği için oranların temsiliyeti doğrulanamadı [f27e888902].",
+   "kayitlar": [
+    "f27e888902"
+   ]
   },
   {
    "id": "t6",
@@ -223,9 +262,11 @@
   },
   {
    "id": "t40",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "Hollanda’nın UCM üyesi ülkelere ortak hareket çağrısı haberi eklendi; banka erişimi sağlandığı veya yaptırım kaldırıldığı gösterilmiyor [bacfd517f7].",
+   "kayitlar": [
+    "bacfd517f7"
+   ]
   },
   {
    "id": "t42",
@@ -282,12 +323,6 @@
    "kayitlar": []
   },
   {
-   "id": "t71",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
    "id": "t72",
    "durum": "hareket yok",
    "not": "",
@@ -301,12 +336,6 @@
   },
   {
    "id": "t75",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t78",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
@@ -379,9 +408,11 @@
   },
   {
    "id": "t109",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "Kürşad Oğuz’un İstanbul Havalimanı’nda gözaltına alındığı bildirildi; tutuklama veya sevk sonucu kayıtta yok [59f02e2903].",
+   "kayitlar": [
+    "59f02e2903"
+   ]
   },
   {
    "id": "t111",
@@ -423,12 +454,6 @@
   },
   {
    "id": "t121",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t123",
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
@@ -1364,23 +1389,27 @@
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
+  },
+  {
+   "id": "t279",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t280",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   }
  ],
  "yeni_takip": [
   {
-   "baslik": "Japonya’da Myanmar elçiliğinin şikâyetiyle üç protestocu hakkındaki hakaret soruşturması",
-   "alan": "Sınıraşan baskı ve ifade özgürlüğü",
-   "neden": "Polis işlemlerinden sonra savcılık veya yargı adımı olup olmadığı izlenecek; HRW kaydı mahkûmiyet göstermiyor [ea96c1f0c1].",
+   "baslik": "Lahey NL26.57358 iltica kararının tam gerekçesi ve idarenin sonraki işlemi",
+   "alan": "İade, adli yardım ve iltica",
+   "neden": "Resmî özet kabul sonucunu gösteriyor; araştırma eksikliği ve uygulama adımı için gerekçeli karar gerekli [51e74cb549].",
    "kayitlar": [
-    "ea96c1f0c1"
-   ]
-  },
-  {
-   "baslik": "Guadeloupe ve Martinique su/klordekon toplu şikâyetinin kabul edilebilirlik ve acil tedbir seyri",
-   "alan": "Avrupa insan hakları mekanizmaları",
-   "neden": "Kuruluşların başvuru duyurusundan sonra Komitenin kayıt, kabul edilebilirlik ve tedbir belgeleri izlenecek [83a964fe4e].",
-   "kayitlar": [
-    "83a964fe4e"
+    "51e74cb549"
    ]
   }
  ],
@@ -1454,68 +1483,68 @@
  "kronoloji": [],
  "dosya_derinlesmesi": [],
  "izlenecekler": [
-  "Japonya’daki üç protestocu hakkında soruşturmanın sonraki usul adımı [ea96c1f0c1].",
-  "Mwaipaya dosyasında 15 Aralık çağrısının yerine getirilmesi ve kişinin akıbeti [62c95b6f33].",
-  "Türkiye dernek davalarına ilişkin BM açıklamasının tam metni ve yetkililerin yanıtı [9c55442a18].",
-  "Fransız Karayipleri toplu şikâyetinde Komitenin kayıt ve tedbir belgeleri [83a964fe4e].",
-  "Malezya’nın 6–7 Aralık için daha önce duyurulan deniz sevki hakkında gerçekleşme bilgisi [6150679edd]."
+  "Kürşad Oğuz’un gözaltı sonrasındaki sevk ve yargısal karar bilgisi [59f02e2903].",
+  "LİSTAG’ın 31 Mart 2027 ilk duruşması ve iddianamenin tam metni [9a12d1b9b0].",
+  "Mwaipaya dosyasında 15 Aralık çağrısı ve kişinin akıbeti [62c95b6f33].",
+  "NL26.57358 kararının tam gerekçesi; kabul kararının idareye yüklediği somut işlem [51e74cb549].",
+  "KHK anketinin asıl raporu ve örnekleme yöntemi; yaptırım haberlerinin resmî işlem belgeleri [f27e888902] [b29bae4963]."
  ],
- "baslik": "HRW: Japonya’da Myanmar elçiliğinin şikâyetiyle üç protestocu sorgulandı",
- "brifing": "Son brifingten sonraki yaklaşık 24 saat için seçilen 45 kaydın 36’sı yeni; haber tarihi ile olay tarihi ayrıldı. HRW, Japonya’da Myanmar elçiliğinin şikâyeti üzerine üç protestocunun Kasımda sorgulandığını bildiriyor [ea96c1f0c1]. Kenya’daki Mwaipaya dosyasında 1 Aralık duruşmasına katılmayan soruşturma başkanının 15 Aralık için yeniden çağrılması somut usul güncellemesi [62c95b6f33]. Türkiye’de beş derneğe ilişkin BM uzmanları çağrısı, SCF’nin 3 Aralık haberi üzerinden izleniyor; BM açıklamasının tam metnine bu denetimde erişilemedi [9c55442a18]. Önceki brifingin Malezya geri gönderme planında ve UCM bankacılık çağrısında bu seçkide yeni adım yok [6150679edd] [d3329ae7e6].",
+ "baslik": "Halk TV dosyasında Kürşad Oğuz gözaltısı; LİSTAG için duruşma tarihi",
+ "brifing": "4 Aralık brifingi, kullanıcı talebiyle yeni seçim kuralları ve 09.03 UTC taraması üzerinden güncellendi; 45 kayıt içinde BM silahsızlanma kayıtlarının sayısı 14’ten 1’e indi. Halk TV dosyasında Kürşad Oğuz’un dönüşte gözaltına alındığı bildiriliyor [59f02e2903]; LİSTAG’ın iki kurucusu hakkındaki davanın ilk duruşması 31 Mart 2027 olarak açıklandı [9a12d1b9b0]. Japonya’daki protestocu soruşturması ve Kenya’daki kayıp aktivist için yargısal denetim, sınıraşan baskı takibindeki yerini koruyor [ea96c1f0c1] [62c95b6f33]. Hollanda’nın iltica kararı için resmî özet mevcut, tam gerekçe erişilemedi [51e74cb549]. “Hareket yok” yalnızca incelenen kayıtlarda yeni bilgi bulunmadığını ifade eder; bütün dosyaların hukuken hareketsiz olduğu anlamına gelmez.",
  "gun": "2026-12-04",
- "olusturma": "2026-12-04T09:18+00:00",
+ "olusturma": "2026-12-04T11:12+00:00",
  "model": "Codex",
  "arka_uc": "codex-sohbet",
  "kayit_sayisi": 45,
  "kullanilan_kayitlar": [
-  "673dd445f6",
-  "a0a7f04684",
-  "26ffaf683b",
+  "51e74cb549",
   "12d5e4707d",
-  "945f5e9af1",
   "ea96c1f0c1",
   "62c95b6f33",
-  "e119db389f",
   "9c55442a18",
+  "a12f3020d4",
+  "70b108434f",
+  "e7598c099f",
+  "3f444d6f6f",
+  "9a12d1b9b0",
+  "59f02e2903",
+  "d0e62bd7e9",
+  "e1836ae1c9",
+  "1b3ba98a38",
+  "32990b7fb3",
+  "f27e888902",
+  "b40f4a889c",
+  "0a6e5e750f",
+  "6502f27c3a",
+  "bacfd517f7",
+  "985e018d74",
+  "9310271c5b",
+  "b29bae4963",
+  "571820501c",
+  "a0a7f04684",
+  "6b4487dbb3",
+  "d3329ae7e6",
+  "cb8258454c",
+  "d38818c128",
+  "e1b2e9c28e",
+  "a6d21304e9",
+  "a261f950e1",
+  "cd449cfcd8",
+  "19cec126a6",
+  "673dd445f6",
+  "945f5e9af1",
+  "e119db389f",
   "6d34bbc874",
   "6492266ff7",
   "e270b5a5ee",
   "83a964fe4e",
-  "1d59a407d0",
-  "c5613d755b",
-  "6150679edd",
-  "6b4487dbb3",
-  "d3329ae7e6",
-  "bac76282e0",
-  "af54d9983a",
-  "2a817fcf0e",
-  "36f92384c2",
-  "175b86e09a",
-  "27bba35104",
-  "1bf988d91d",
-  "2c95aad007",
-  "b6573b6bdd",
-  "802a4f86fe",
-  "b6ec9c661f",
-  "5806429f3d",
-  "bf156f16b0",
-  "b69fe8e396",
-  "a3eff86ba6",
-  "c52f6dce86",
-  "66da8be141",
-  "a12f3020d4",
-  "7798362feb",
-  "576b1585e2",
-  "4847f39fee",
-  "c75dd18852",
-  "75e38955bd",
-  "4c809d0ae3",
-  "2a99954864",
-  "9741c381a7",
-  "ee15e7aad2"
+  "055d247c5c",
+  "21c6945339",
+  "728b764714",
+  "af54d9983a"
  ],
  "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
- "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
+ "denetim_yontemi": "Codex kaynak karşılaştırması; kullanıcı talebiyle yeni seçim kuralları üzerinden revizyon; bağımsız ikinci model değil",
  "takip_acik": [
   {
    "id": "t1",
@@ -1523,7 +1552,7 @@
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-17",
    "son_hareket": "2026-12-04",
-   "hareket_sayisi": 17
+   "hareket_sayisi": 18
   },
   {
    "id": "t2",
@@ -1546,8 +1575,8 @@
    "baslik": "KHK ile ihraç edilenlerin istihdam ve mali durumuna ilişkin yeni rapor verileri",
    "alan": "Gülen hareketi/KHK dosyaları",
    "acildi": "2026-09-17",
-   "son_hareket": "2026-11-26",
-   "hareket_sayisi": 10
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 11
   },
   {
    "id": "t6",
@@ -1690,8 +1719,8 @@
    "baslik": "ABD'de 14203 sayılı Başkanlık Kararnamesi uyarınca ICC'ye uygulanan yaptırımlara karşı açılan davada 38 STK'nın amicus dilekçesi",
    "alan": "Yaptırım listeleri ve malvarlığı dondurma",
    "acildi": "2026-09-24",
-   "son_hareket": "2026-12-03",
-   "hareket_sayisi": 9
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 10
   },
   {
    "id": "t42",
@@ -1882,8 +1911,8 @@
    "baslik": "Halk TV'ye kayyum atanması, yayının durdurulması, sahibi ve 16 kişi hakkındaki yakalama kararı ve altı platformdaki hesaplara uygulanan 8/A engeli",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-10-15",
-   "son_hareket": "2026-12-01",
-   "hareket_sayisi": 12
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 13
   },
   {
    "id": "t111",
@@ -3193,6 +3222,14 @@
    "id": "t280",
    "baslik": "Guadeloupe ve Martinique su/klordekon toplu şikâyetinin kabul edilebilirlik ve acil tedbir seyri",
    "alan": "Avrupa insan hakları mekanizmaları",
+   "acildi": "2026-12-04",
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t281",
+   "baslik": "Lahey NL26.57358 iltica kararının tam gerekçesi ve idarenin sonraki işlemi",
+   "alan": "İade, adli yardım ve iltica",
    "acildi": "2026-12-04",
    "son_hareket": "2026-12-04",
    "hareket_sayisi": 0

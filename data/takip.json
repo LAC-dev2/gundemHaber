@@ -150,6 +150,14 @@
      "kayitlar": [
       "9c55442a18"
      ]
+    },
+    {
+     "gun": "2026-12-04",
+     "not": "LİSTAG’ın iki kurucusu hakkında dava ve derneğin feshi talebi bildirildi; ilk duruşma 31 Mart 2027. Bu kapsam, BM uzmanlarının beş diğer örgüte ilişkin çağrısından ayrı [9a12d1b9b0] [9c55442a18].",
+     "kayitlar": [
+      "9a12d1b9b0",
+      "9c55442a18"
+     ]
     }
    ]
   },
@@ -391,7 +399,7 @@
    "neden": "Ankete katılan ihraçların %79'u işe alınmadığını, %73,4'ü ciddi mali kayıp bildirdi; bu veriler ihraçların süregelen etkisine dair dosyalarda kullanılabilecek nitelikte. Raporun tam metni ve yöntemi kayıtlarda yer almıyor.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-11-26",
+   "son_hareket": "2026-12-04",
    "kayitlar": [
     "6bad902c60"
    ],
@@ -465,6 +473,13 @@
      "not": "Beş hukukçunun görüşü, ihraçların kamu hizmetinden ömür boyu dışlanma, özel sektör istihdamına kısıtlama ve ailelere uzanan damgalanma gibi cezalandırıcı etkiler doğurduğunu, ihraçların yaklaşık %82'sinin savunma alınmadan KHK ekindeki listelerle yapıldığını belirtiyor.",
      "kayitlar": [
       "6780375d65"
+     ]
+    },
+    {
+     "gun": "2026-12-04",
+     "not": "793 kişiyle yapılan KHK anketine ilişkin yeni kayıt bulundu; asıl rapor ve yöntem görülmediği için oranların temsiliyeti doğrulanamadı [f27e888902].",
+     "kayitlar": [
+      "f27e888902"
      ]
     }
    ]
@@ -2271,7 +2286,7 @@
    "neden": "Dosya, kişi ve kuruluş bazlı yaptırım listelerinin sivil toplum ve mağdur temsili üzerindeki dolaylı etkisini bir mahkeme önünde tartışmaya açıyor; merkezin yaptırım listesi dosyalarında doğrudan emsal değeri izlenmeli.",
    "acildi": "2026-09-24",
    "durum": "açık",
-   "son_hareket": "2026-12-03",
+   "son_hareket": "2026-12-04",
    "kayitlar": [
     "9a0f5a3998"
    ],
@@ -2339,6 +2354,13 @@
      "not": "Af Örgütü ve FIDH, UCM’ye yönelik yaptırımların bankacılık etkisine karşı Avrupa kamu bankacılığı seçenekleri istedi. Bu, ilgili yaptırım dosyasında politika gelişmesi; ABD’deki davanın usul durumunda yeni karar bildirilmiyor.",
      "kayitlar": [
       "d3329ae7e6"
+     ]
+    },
+    {
+     "gun": "2026-12-04",
+     "not": "Hollanda’nın UCM üyesi ülkelere ortak hareket çağrısı haberi eklendi; banka erişimi sağlandığı veya yaptırım kaldırıldığı gösterilmiyor [bacfd517f7].",
+     "kayitlar": [
+      "bacfd517f7"
      ]
     }
    ]
@@ -4612,7 +4634,7 @@
    "neden": "Kayyum atama, yayın durdurma, kolluk operasyonu ve toplu erişim engeli aynı gün birlikte uygulandı; hem basın özgürlüğü hem kayyum/malvarlığı dosyalarını ilgilendiriyor. Kayyum kararının dayanağı ve itiraz yolu kayıtlarda yok.",
    "acildi": "2026-10-15",
    "durum": "açık",
-   "son_hareket": "2026-12-01",
+   "son_hareket": "2026-12-04",
    "kayitlar": [
     "db2250c34a",
     "15e176aae1",
@@ -4712,6 +4734,13 @@
      "not": "Halk TV sahibine yönelik soruşturmada İstanbul'da bir mahkeme sunucu Ece Üner'i ev hapsine aldı ve yurt dışına çıkışını yasakladı; altı şüpheli tutuklandı. Kayıt ANKA'ya ve Üner'in avukatına dayanıyor, isimler verilmemiş.",
      "kayitlar": [
       "e2d94661bd"
+     ]
+    },
+    {
+     "gun": "2026-12-04",
+     "not": "Kürşad Oğuz’un İstanbul Havalimanı’nda gözaltına alındığı bildirildi; tutuklama veya sevk sonucu kayıtta yok [59f02e2903].",
+     "kayitlar": [
+      "59f02e2903"
      ]
     }
    ]
@@ -8498,8 +8527,21 @@
     "83a964fe4e"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t281",
+   "baslik": "Lahey NL26.57358 iltica kararının tam gerekçesi ve idarenin sonraki işlemi",
+   "alan": "İade, adli yardım ve iltica",
+   "neden": "Resmî özet kabul sonucunu gösteriyor; araştırma eksikliği ve uygulama adımı için gerekçeli karar gerekli [51e74cb549].",
+   "acildi": "2026-12-04",
+   "durum": "açık",
+   "son_hareket": "2026-12-04",
+   "kayitlar": [
+    "51e74cb549"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-04T09:18+00:00",
- "acik": 210
+ "guncelleme": "2026-12-04T11:12+00:00",
+ "acik": 211
 }
