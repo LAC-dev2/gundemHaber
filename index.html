@@ -51,11 +51,19 @@
       <h2>Tüm gelişmeler</h2>
       <p>Son <span id="pencere2">21</span> günün bütün kayıtları. Bölge, tema, öncelik ve kayıt türüne göre süzülebilir.</p>
     </div>
-    <div class="filters">
+    <div class="filters feed-filters">
+      <div class="filter-search">
+        <input type="search" id="q" aria-label="Haberlerde ara" placeholder="Başlık, kaynak veya terim ara…" autocomplete="off">
+        <button type="button" id="filterToggle" aria-expanded="false" aria-controls="filterPanel">Filtreler</button>
+      </div>
+      <div id="activeFilters" class="active-filters" aria-live="polite"></div>
+      <div id="filterPanel" hidden>
       <div class="frow">
-        <input type="search" id="q" placeholder="Başlık, kaynak veya terim ara…" autocomplete="off">
-        <select id="tema"><option value="">Tüm temalar</option></select>
-        <select id="oncelik">
+        <select id="period" aria-label="Tarih aralığı"><option value="">Son 21 gün</option><option value="1">Bugün</option><option value="7">Son 7 gün</option></select>
+        <select id="feedSource" aria-label="Haber kaynağı"><option value="">Tüm kaynaklar</option></select>
+        <select id="savedOnly" aria-label="Kaydedilenler"><option value="">Tüm kayıtlar</option><option value="1">Dosyama eklediklerim</option></select>
+        <select id="tema" aria-label="Hukuk alanı"><option value="">Tüm temalar</option></select>
+        <select id="oncelik" aria-label="Öncelik">
           <option value="">Tüm öncelikler</option>
           <option>Kritik</option><option>Yüksek</option><option>Orta</option><option>Düşük</option>
         </select>
@@ -64,7 +72,7 @@
           <option value="akış">Yalnız RSS akışları</option>
           <option value="arama">Yalnız haber aramaları</option>
         </select>
-        <select id="sirala">
+        <select id="sirala" aria-label="Sıralama">
           <option value="tarih">En yeni</option>
           <option value="puan">Önem sırası</option>
         </select>
@@ -72,8 +80,10 @@
           title="Sayfada yalnızca Türkçe kayıtlar görünür; çevirisi henüz yapılmamış olanlar listeye girmez. Özgün dile geçmek için tıkla.">Türkçe</button>
       </div>
       <div class="frow" id="bolgeChips">
-        <span class="count" id="count"></span>
+        <button type="button" id="resetFilters">Filtreleri temizle</button>
       </div>
+      </div>
+      <span class="count" id="count" role="status"></span>
     </div>
     <div id="feed"></div>
   </section>

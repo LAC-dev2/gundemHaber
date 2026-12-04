@@ -66,3 +66,20 @@ sonucun `arka_uc` alanı `codex-sohbet` olur.
 
 Eski `KURULUM.md` ve `GOREV-KURULUM.md` Claude düzenini anlatır. Güncel günlük
 işletim için bu belge geçerlidir. Eski analizler geçmişleriyle korunur.
+
+## Analiz kapsamı ve takip kontrolü
+
+- Seçki önce açık dosyalarla sözcük eşleşmesini ve çekirdek hukuk alanlarını,
+  sonra yeni kayıtları dikkate alır. Bu otomatik ön elemedir; analist gerçek
+  bağlantıyı metinden doğrular. Bir kaynaktan en fazla altı kayıt alınır.
+- 45 kayıt bütün kaynak envanterinin eksiksiz incelendiği anlamına gelmez.
+  Açık dosyalar için seçki dışındaki güncel kayıtları da anahtar ad ve dosya
+  numarasıyla kontrol et. Gerekli kayıtları okuma paketine dahil ederek
+  kaynak anahtarlarını doğrula. Kaynak erişim eksiklerini belirt.
+- “Hareket yok”, yalnızca incelenen kaynaklarda yeni bilgi bulunmadığını
+  ifade eder; dosyanın hukuken hareketsiz olduğunu göstermez.
+- 45 gün yeni kayıt gelmeyen takipler kapanmaz; kaynak kontrolü için
+  işaretlenir. Kapanış yalnızca açık gerekçeli değerlendirmeyle yapılır.
+  Önceden kapanmış takiplerin geçmişi kendiliğinden değiştirilmez.
+- Günlük metinde olgu, hukuki anlam, doğrulanamayan husus ve sonraki usul
+  adımını ayır. Var olan günlük analizi bu değişiklik nedeniyle yeniden yazma.

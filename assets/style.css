@@ -767,3 +767,30 @@ footer a{color:#8FD6EC}
   header.top,.filters{position:static;top:auto}
   [id]{scroll-margin-top:16px}
 }
+
+/* Okuma sırasında filtreler yer kaplamaz; seçili ölçütler görünür kalır. */
+.feed-filters{position:static;display:block;margin-bottom:24px}
+.filter-search{display:flex;gap:10px;align-items:center}
+.filter-search input{flex:1;min-width:0}
+.filter-search button,#resetFilters{border:1px solid var(--ink-3);border-radius:8px;padding:12px 16px;background:var(--paper,#fff);color:var(--ink);cursor:pointer;white-space:nowrap;font:inherit}
+.active-filters{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+#filterPanel{padding:12px 0;border-top:1px solid #d6d1c5}
+#filterPanel[hidden]{display:none}
+#filterPanel .frow{gap:10px;margin-bottom:10px}
+.feed-filters .count{display:block;text-align:right;font-size:12px;margin-top:8px}
+.analiz-detay{border-top:1px solid #d6d1c5;padding:16px 0;margin:20px 0}
+.analiz-detay>summary{cursor:pointer;font-weight:600;font-size:17px}
+@media(max-width:760px){
+ .filter-search input{font-size:16px;width:100%;padding:12px;border-radius:8px}
+ .filter-search button{font-size:14px;padding:12px}
+ #filterPanel select{width:100%;max-width:100%;font-size:16px}
+ #filterPanel .chip,.active-filters .chip{padding:9px 12px;font-size:12px;min-height:40px}
+ header.top .brand b{font-size:27px}
+ header.top .status{font-size:10px;line-height:1.5}
+ .card h3{font-size:21px;line-height:1.35}
+ .analiz h2{font-size:28px;line-height:1.2}
+ .analiz .one-cikan h4{font-size:23px}
+}
+
+.dosya-ara{width:100%;margin:16px 0;padding:12px;font-size:16px;border:1px solid #d6d1c5;border-radius:8px}
+.takip [hidden]{display:none}.takip summary{cursor:pointer;font-weight:600}.dosya-gecmis{padding-left:22px}.dosya-gecmis time{font-weight:600}

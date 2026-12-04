@@ -472,14 +472,35 @@ function dayShort(iso) {
 }
 
 /* ---------------------------------------------------------------- gündem */
+const filterIds = ['tema', 'oncelik', 'tip', 'period', 'feedSource', 'savedOnly'];
+function filterSummary() {
+  const active = filterIds.filter(id => $('#' + id).value).map(id => ({id, label: $('#' + id).selectedOptions[0].textContent}));
+  if (state.region) active.push({id: 'region', label: state.region});
+  $('#filterToggle').textContent = 'Filtreler' + (active.length ? ` · ${active.length}` : '');
+  $('#activeFilters').innerHTML = active.map(x => `<button type="button" class="chip" data-clear="${x.id}" aria-label="${esc(x.label)} filtresini kaldır">${esc(x.label)} ×</button>`).join('');
+}
+function clearRegion() {
+  state.region = '';
+  document.querySelectorAll('#bolgeChips .chip[data-r]').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.r === '')));
+}
 function filtered() {
+  filterSummary();
   const q = slug($('#q').value.trim());
   const themeId = $('#tema').value;
   const pr = $('#oncelik').value;
   const tip = $('#tip').value;
   const theme = state.themes.find((t) => t.id === themeId);
+  const period = Number($('#period').value);
+  const source = $('#feedSource').value;
+  const saved = $('#savedOnly').value;
+  const day = (date) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Brussels' }).format(date);
+  const cutoff = new Date(); cutoff.setDate(cutoff.getDate() - Math.max(0, period - 1));
+  const since = day(cutoff);
   let rows = state.items.filter((it) => {
     if (state.region && it.bolge !== state.region) return false;
+    if (period && (!it.tarih || day(new Date(it.tarih)) < since)) return false;
+    if (source && it.kaynak !== source) return false;
+    if (saved && !state.dosya[it.k]) return false;
     if (pr && it.oncelik !== pr) return false;
     if (tip && (it.tip || 'akış') !== tip) return false;
     if (theme && !(theme.kategoriler || []).includes(it.kategori)) return false;
@@ -736,6 +757,20 @@ function birincilBlok(a) {
   </section>`;
 }
 
+function dosyaGecmisi(id, gun) {
+  const t = (state.takip || []).find(x => x.id === id);
+  if (!t) return '<p>Bu dosyanın ayrıntılı geçmişi yüklenemedi.</p>';
+  const history = (t.gelismeler || []).filter(x => x.gun <= gun);
+  return `<p>${esc(t.neden || '')}</p>${history.length ? `<ol class="dosya-gecmis">${history.map(x => `<li><time>${esc(x.gun)}</time><p>${refliMetin(x.not, x.kayitlar || [])}</p>${kayitBaglari(x.kayitlar || [])}</li>`).join('')}</ol>` : '<p>Bu tarihe kadar kaydedilmiş yeni hareket yok.</p>'}`;
+}
+document.addEventListener('input', e => {
+  if (!e.target.matches('.dosya-ara')) return;
+  const area = e.target.closest('details'); const q = slug(e.target.value.trim());
+  const rows = [...area.querySelectorAll('[data-dosya]')];
+  rows.forEach(row => row.hidden = !slug(row.textContent).includes(q));
+  area.querySelector('.dosya-bos').hidden = rows.some(row => !row.hidden);
+});
+
 function analizGovde(a) {
   const d = new Date(a.gun + 'T12:00:00Z');
   // metin içindeki [001-252500] gibi atıflar "K1, K2…" olarak numaralanır
@@ -748,6 +783,24 @@ function analizGovde(a) {
     <h2>${esc(a.baslik)}</h2>
     <p class="brifing">${refliMetin(a.brifing, a.kullanilan_kayitlar)}</p>
     ${denetimIsareti(a, 'brifing')}
+    ${(a.one_cikanlar || []).length ? `<section class="analiz-blok">
+      <h3>Öne çıkan gelişmeler</h3>
+      <ol class="one-cikan">${a.one_cikanlar.map((o, i) => `<li>
+        <div class="oc-ust"><span class="tag alan">${esc(o.alan)}</span>
+          <span class="tag ${GUVEN[o.guven] || ''}">güven: ${esc(o.guven)}</span>
+          ${o.mekanizma ? `<span class="tag mekanizma" title="${esc(refsiz(o.mekanizma))}">${esc(kisaltMetin(refsiz(o.mekanizma), 64))}</span>` : ''}</div>
+        <h4>${esc(o.baslik)}</h4>
+        ${o.yenilik ? `<p class="yenilik"><span>bugün ne değişti</span>
+          ${esc(refsiz(o.yenilik))}</p>` : ''}
+        <p>${refliMetin(o.neden_onemli, o.kayitlar)}</p>
+        ${(o.ayrintilar || []).length ? `<ul class="ayrinti">${o.ayrintilar.map((x) =>
+          `<li>${refliMetin(x, o.kayitlar)}</li>`).join('')}</ul>` : ''}
+        ${o.karsi_okuma ? `<p class="karsi-okuma"><b>Bu kayıtlar şunu göstermiyor:</b>
+          ${refliMetin(o.karsi_okuma, o.kayitlar)}</p>` : ''}
+        ${denetimIsareti(a, 'one' + (i + 1))}
+        ${kayitBaglari(o.kayitlar)}
+      </li>`).join('')}</ol></section>` : ''}
+
     <p class="ref-aciklama">Metindeki <span class="ref ornek"><sup>1</sup></span> gibi kırmızı
       numaralar, o cümlenin dayandığı kayıtlardır; üstüne gelince başlığı görünür,
       tıklayınca kayıt açılır.</p>
@@ -756,7 +809,7 @@ function analizGovde(a) {
       <summary>Analizin dayandığı ${a.kullanilan_kayitlar.length} kaydın tamamı</summary>
       ${kayitBaglari(a.kullanilan_kayitlar)}</details>` : ''}
 
-    ${birincilBlok(a)}
+    ${(a.birincil_notlar || []).length ? `<details class="analiz-detay"><summary>Karar belgeleri ve kaynak denetimi · ${a.birincil_notlar.length}</summary>${birincilBlok(a)}</details>` : ''}
 
     ${(a.dosya_derinlesmesi || []).length ? `<section class="analiz-blok">
       <h3>Dosya derinleşmesi</h3>
@@ -786,24 +839,6 @@ function analizGovde(a) {
           ${kayitBaglari(x.kayitlar)}</div>`;
       }).join('')}</div></section>` : ''}
 
-    ${(a.one_cikanlar || []).length ? `<section class="analiz-blok">
-      <h3>Öne çıkan gelişmeler</h3>
-      <ol class="one-cikan">${a.one_cikanlar.map((o, i) => `<li>
-        <div class="oc-ust"><span class="tag alan">${esc(o.alan)}</span>
-          <span class="tag ${GUVEN[o.guven] || ''}">güven: ${esc(o.guven)}</span>
-          ${o.mekanizma ? `<span class="tag mekanizma" title="${esc(refsiz(o.mekanizma))}">${esc(kisaltMetin(refsiz(o.mekanizma), 64))}</span>` : ''}</div>
-        <h4>${esc(o.baslik)}</h4>
-        ${o.yenilik ? `<p class="yenilik"><span>bugün ne değişti</span>
-          ${esc(refsiz(o.yenilik))}</p>` : ''}
-        <p>${refliMetin(o.neden_onemli, o.kayitlar)}</p>
-        ${(o.ayrintilar || []).length ? `<ul class="ayrinti">${o.ayrintilar.map((x) =>
-          `<li>${refliMetin(x, o.kayitlar)}</li>`).join('')}</ul>` : ''}
-        ${o.karsi_okuma ? `<p class="karsi-okuma"><b>Bu kayıtlar şunu göstermiyor:</b>
-          ${refliMetin(o.karsi_okuma, o.kayitlar)}</p>` : ''}
-        ${denetimIsareti(a, 'one' + (i + 1))}
-        ${kayitBaglari(o.kayitlar)}
-      </li>`).join('')}</ol></section>` : ''}
-
     ${(a.alan_notlari || []).length ? `<section class="analiz-blok">
       <h3>Alan notları</h3>
       <div class="alan-grid">${a.alan_notlari.map((n) => `<div class="alan-not">
@@ -813,17 +848,25 @@ function analizGovde(a) {
         ${kayitBaglari(n.kayitlar)}
       </div>`).join('')}</div></section>` : ''}
 
-    ${(a.takip_acik || []).length ? `<section class="analiz-blok">
-      <h3>Açık takip listesi <span class="mono">${a.takip_acik.length}</span></h3>
-      <ol class="takip">${a.takip_acik.map((t) => `<li${(a.sureklilik || []).some((x) => x.id === t.id && x.durum !== 'hareket yok') ? ' class="bugun"' : ''}>
-        <b>${esc(t.baslik)}</b>
+    ${(a.izlenecekler || []).length ? `<section class="analiz-blok">
+      <h3>İzlenecekler</h3>
+      <ul class="izlenecek">${a.izlenecekler.map((x) => `<li>${refliMetin(x, a.kullanilan_kayitlar)}</li>`).join('')}</ul>
+    </section>` : ''}
+
+    ${(a.takip_acik || []).length ? `<details class="analiz-blok analiz-detay">
+      <summary>Açık takip dosyaları · ${a.takip_acik.length}</summary>
+      <input type="search" class="dosya-ara" aria-label="Takip dosyalarında ara" placeholder="Dosya adı, kişi veya hukuk alanı…">
+      <p class="dosya-bos" hidden>Eşleşen dosya bulunamadı.</p>
+      <ol class="takip">${a.takip_acik.map((t) => `<li data-dosya="${esc(slug(t.baslik + ' ' + t.alan))}"${(a.sureklilik || []).some((x) => x.id === t.id && x.durum !== 'hareket yok') ? ' class="bugun"' : ''}>
+        <details><summary>${esc(t.baslik)}</summary>
         <span class="tk-kunye">${esc(t.alan)} · açıldı ${esc(t.acildi)}
           · son hareket ${esc(t.son_hareket || t.acildi)}
           ${t.hareket_sayisi ? ` · ${t.hareket_sayisi} hareket` : ''}</span>
+        ${dosyaGecmisi(t.id, a.gun)}</details>
       </li>`).join('')}</ol>
       <p class="ref-aciklama">Takip listesi günlük analizle kendiliğinden güncellenir:
-        hareket gelen madde işaretlenir, 45 gün hareket görmeyen madde kapanır.</p>
-    </section>` : ''}
+        haber gelmemesi dosyanın hukuken kapandığı anlamına gelmez. Uzun süredir haber alınamayan dosyalar yeniden kontrol edilir.</p>
+    </details>` : ''}
 
     ${(a.kronoloji || []).length ? `<section class="analiz-blok">
       <h3>Günün ana dosyası: adım adım</h3>
@@ -831,11 +874,6 @@ function analizGovde(a) {
         <span class="kr-tarih mono">${esc(k.tarih)}</span>
         <span class="kr-adim">${refliMetin(k.adim, k.kayitlar)}</span>
       </li>`).join('')}</ol></section>` : ''}
-
-    ${(a.izlenecekler || []).length ? `<section class="analiz-blok">
-      <h3>İzlenecekler</h3>
-      <ul class="izlenecek">${a.izlenecekler.map((x) => `<li>${refliMetin(x, a.kullanilan_kayitlar)}</li>`).join('')}</ul>
-    </section>` : ''}
 
     <footer class="analiz-kunye">
       <p class="uyari">${esc(a.uyari || '')}</p>
@@ -1166,7 +1204,7 @@ async function drawArchive() {
 /* ------------------------------------------------------------------- init */
 (async function init() {
   const [latest, meta, feeds, index, health, surum, analiz, analizIndex,
-         sentez, sentezIndex, uyari, birincil, analizDurum] = await Promise.all([
+         sentez, sentezIndex, uyari, birincil, analizDurum, takip] = await Promise.all([
     getJSON('data/latest.json', { haberler: [], istatistik: {}, olusturma: null }),
     getJSON('data/sources.json', { sources: [], themes: [] }),
     getJSON('data/feeds.json', {}),
@@ -1180,7 +1218,9 @@ async function drawArchive() {
     getJSON('data/uyari-son.json', null),
     getJSON('data/birincil-latest.json', null),
     getJSON('data/analiz-durum.json', null),
+    getJSON('data/takip.json', { maddeler: [] }),
   ]);
+  state.takip = takip.maddeler || [];
   state.tumItems = latest.haberler || [];
   state.stats = latest.istatistik || {};
   state.sources = meta.sources || [];
@@ -1283,7 +1323,22 @@ async function drawArchive() {
   fillSelect($('#ssiklik'), state.sources.map((s) => s.siklik), 'Tüm tarama sıklıkları');
   $('#gun').innerHTML = (index || []).slice().reverse().map((d) => `<option>${esc(d)}</option>`).join('');
 
-  ['#q', '#tema', '#oncelik', '#tip', '#sirala'].forEach((s) => $(s).addEventListener('input', () => { state.shown = PAGE; draw(); }));
+  fillSelect($('#feedSource'), state.tumItems.map(s => s.kaynak), 'Tüm kaynaklar');
+  $('#filterToggle').addEventListener('click', () => {
+    const open = $('#filterPanel').hidden;
+    $('#filterPanel').hidden = !open;
+    $('#filterToggle').setAttribute('aria-expanded', String(open));
+  });
+  $('#activeFilters').addEventListener('click', e => {
+    const b = e.target.closest('[data-clear]'); if (!b) return;
+    if (b.dataset.clear === 'region') clearRegion(); else $('#' + b.dataset.clear).value = '';
+    state.shown = PAGE; draw();
+  });
+  $('#resetFilters').addEventListener('click', () => {
+    filterIds.forEach(id => $('#' + id).value = ''); $('#q').value = ''; $('#sirala').value = 'tarih';
+    clearRegion(); state.shown = PAGE; draw();
+  });
+  ['#q', '#tema', '#oncelik', '#tip', '#sirala', '#period', '#feedSource', '#savedOnly'].forEach((s) => $(s).addEventListener('input', () => { state.shown = PAGE; draw(); }));
   ['#sq', '#sbolge', '#skategori', '#ssiklik', '#srss'].forEach((s) => $(s).addEventListener('input', drawSources));
   $('#gun').addEventListener('change', drawArchive);
 

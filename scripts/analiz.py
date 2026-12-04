@@ -329,14 +329,44 @@ def kayitlari_sec(haberler: list[dict], gun: str, adet: int,
     havuz = [h for h in haberler if h["tarih"][:10] >= sinir]
     if not havuz:
         havuz = haberler[: adet * 2]
-    # küme temsilcisi dışındaki tekrarları ele
-    gorulen, secilen = set(), []
-    for h in sorted(havuz, key=lambda x: x["puan"], reverse=True):
+    # Kaynak önceliği tek başına konu ilgisini göstermiyor. Önce dosya/alan
+    # ilgisi, sonra güncellik; kaynak başına tavan ile tek akışın baskısını önle.
+    def norm(text):
+        return text.lower().translate(str.maketrans("çğıöşü", "cgiosu"))
+
+    cekirdek = ("gulen", "khk", "bylock", "aihm", "echr", "ecthr", "hudoc",
+                "iltica", "asylum", "asiel", "refoulement", "extradition",
+                "iade", "interpol", "transnational repression", "sinirasan",
+                "yaptirim", "sanction", "malvarligi", "ifade ozgurlugu",
+                "press freedom", "tutuk", "detention", "human rights defender",
+                "insan haklari savunucu", "ozel raportor", "un experts")
+    stop = {"hakkinda", "iliskin", "sonrasi", "nedeniyle", "kararinin",
+            "kararlari", "dosyasinda", "dosyasinin", "turkiye", "tarihli",
+            "seyri", "basvuru", "basvurusu", "haklari", "insan", "avrupa",
+            "mahkemesi", "verilen", "yururluge", "uygulanan", "yapilan"}
+    acik = takip_oku().get("maddeler", [])
+    dosyalar = [{t for t in re.findall(r"[a-z]{6,}", norm(m["baslik"])) if t not in stop}
+                for m in acik if m.get("durum") == "açık"]
+
+    def sira(h):
+        text = norm(" ".join(str(h.get(k, "")) for k in ("baslik", "ozet", "kategori")))
+        words = set(re.findall(r"[a-z]{6,}", text))
+        eslesme = any(len(words & dosya) >= 3 and len(words & dosya) / max(1, len(dosya)) >= 0.6 for dosya in dosyalar)
+        alan = any(k in text for k in cekirdek)
+        yeni = bool(pencere and h["tarih"][:16] >= pencere)
+        return (eslesme or alan, yeni, eslesme, h.get("puan", 0), h["tarih"])
+
+    gorulen, secilen, kaynak_sayisi = set(), [], {}
+    for h in sorted(havuz, key=sira, reverse=True):
+        kaynak = h.get("kaynak", "")
+        if kaynak_sayisi.get(kaynak, 0) >= 6:
+            continue
         if h.get("kume") is not None:
             if h["kume"] in gorulen:
                 continue
             gorulen.add(h["kume"])
         secilen.append(h)
+        kaynak_sayisi[kaynak] = kaynak_sayisi.get(kaynak, 0) + 1
         if len(secilen) >= adet:
             break
     return secilen
@@ -444,7 +474,8 @@ def takip_ozeti(takip: dict) -> str:
     for m in acik:
         son = m.get("son_hareket") or m.get("acildi", "")
         satirlar.append(f"- [{m['id']}] ({m.get('alan', '')}) {m['baslik']} "
-                        f"— açıldı {m.get('acildi', '')}, son hareket {son}")
+                        f"— açıldı {m.get('acildi', '')}, son hareket {son}"
+                        + ("; KAYNAK KONTROLÜ GEREKLİ" if m.get("kontrol_gerekli") else ""))
     return "\n".join(satirlar)
 
 
@@ -532,7 +563,7 @@ def istem_yap(secilen: list[dict], kumeler: dict, gun: str, tam_metin: bool,
 
 def takip_guncelle(takip: dict, veri: dict, gun: str) -> dict:
     """Takip listesini gunun analiziyle gunceller: hareketleri isler, yeni
-    maddeleri acar, uzun suredir hareketsiz maddeleri kapatir."""
+    maddeleri acar, uzun suredir haber alinmayan maddeleri kontrol icin isaretler."""
     maddeler = takip.setdefault("maddeler", [])
     indeks = {m["id"]: m for m in maddeler}
 
@@ -557,7 +588,7 @@ def takip_guncelle(takip: dict, veri: dict, gun: str) -> dict:
             "son_hareket": gun, "kayitlar": yeni.get("kayitlar", []), "gelismeler": [],
         })
 
-    for m in maddeler:                                  # hareketsiz maddeleri kapat
+    for m in maddeler:                                  # kaynak kontrolu gerekenler
         if m.get("durum") != "açık":
             continue
         son = m.get("son_hareket") or m.get("acildi")
@@ -566,9 +597,12 @@ def takip_guncelle(takip: dict, veri: dict, gun: str) -> dict:
         except Exception:
             continue
         if gecen > 45:
-            m["durum"] = "kapandı"
-            m["kapandi"] = gun
-            m["kapanma_nedeni"] = "45 gündür hareket yok"
+            # Haber yokluğu, dosyanın kapanması için kanıt değildir.
+            m["kontrol_gerekli"] = True
+            m["kontrol_nedeni"] = "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
+        else:
+            m.pop("kontrol_gerekli", None)
+            m.pop("kontrol_nedeni", None)
 
     takip["guncelleme"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
     takip["acik"] = sum(1 for m in maddeler if m.get("durum") == "açık")
