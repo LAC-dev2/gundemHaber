@@ -1,551 +1,126 @@
 {
- "baslik": "Strazburg metinleri geldi, iç hukukta ters yön: giderim farklılaşıyor, engeller sürüyor",
- "ozet": "Haftanın ağırlığı haber değil birincil belge tarafındaydı: 17 Kasım tarihli dört Türkiye kararı (Bulut, Akgül, Bakırcı ve diğerleri, Peksak), Can Atalay ve 24 Kasım tarihli Özakça ve Gülmen kararlarının tam metinleri dosyaya girdi ve aynı ihlal başlığı altında giderim sonuçlarının dosyadan dosyaya ayrıştığı görüldü. İkincil aktarımlarla karar metinleri arasında kişi sayısı ve ihlal kapsamı farkları iki ayrı günde tespit edildi; bu, icra takibinin yalnızca haber düzeyinde yürütülemeyeceğini gösteriyor. İç hukuk tarafında yön tek değil: AYM'nin gerekçeli karar ihlali tespitleri üzerine iki infaz durdurulurken, Özakça ve Gülmen kararının tebliğinden bir gün sonra Gülmen ayrı bir dosyada 10 yıl hapse mahkûm edilip tutukluluğu sürdürüldü. Erişim engellerinde ölçek verisi büyümeye devam etti; haftalık en az 521 X hesabı sayımı resmî üç aylık rakamlarla arasındaki farkı genişletti, hafta sonunda ise pratiğin Instagram'da ve aylarca gecikmeli uygulandığı belgelendi. Avukat ve gazetecilerin mesleki faaliyet nedeniyle özgürlükten yoksun bırakılması hattında hem olumsuz (Atamer'in tutuklanması) hem olumlu (İsmail Arı'nın 29 gün sonra ilk duruşmada beraati) kayıtlar aynı hafta içinde geldi. Mahpus sağlığı dosyaları birikmeye devam etti: bir cezaevi ölümü, iki yeni hasta/hamile mahpus dosyası ve BM Keyfî Tutuklama Çalışma Grubu'nun koşullu tahliye sonrası alıkoymayı keyfî bulan Kozağaçlı görüşü. Yurt dışı tarafında Türkiye'ye geri gönderme riskine ilişkin iki yeni dayanak belgesi (İsviçre'deki 18 kuruluşun çağrısı ve Alman hükümetinin din özgürlüğü raporu) iltica-iade dosyalarına girdi. Buna karşılık mevzuat izleme tarafı hafta boyunca tıkalı kaldı: 'Yargı Harçları' ve 7531 sayılı Kanun kayıtları yedi günün tamamında başlık düzeyinde yinelendi.",
+ "baslik": "Erişim engellerinde giderim arayışı, basın dosyalarında yeni işlemler",
+ "ozet": "30 Kasım–6 Aralık haftası için eldeki beş günlük brifing değerlendirildi; 5 ve 6 Aralık analizleri üretilmediği için bu günlerdeki gelişmelerin kapsandığı söylenemez. Sentez 7 Aralıkta gecikmeli hazırlanmıştır. Erişim engelleri hakkında ihlal kararları ile yeni engelleme sayımları aynı hafta görünürken, kararların uygulandığına ilişkin bilgi eksik kalıyor. Basın dosyalarında izleme raporlarından kişi bazında yeni gözaltı haberlerine uzanan bir seyir var; farklı veri setleri toplanamaz. UCM için bankacılık önerileri ve ortak hareket çağrıları somut hizmet erişimine dönüşmüş olarak doğrulanmıyor. Sınıraşan baskı kayıtları farklı ülkelerde farklı mekanizmalar gösteriyor; bunlar ortak bir operasyonun kanıtı değil. İzlenecek tarihler ile gerçekleşmiş usul adımları ayrı tutulmalıdır.",
  "egilimler": [
   {
-   "baslik": "AİHM karar metinlerinin birincil belge olarak gelmesi ve giderim sonuçlarının ayrışması",
-   "alan": "AİHM başvuruları ve kararların icrası",
-   "yon": "güçleniyor",
-   "not": "17 Kasım tarihli dört karar, Can Atalay ve Özakça ve Gülmen metinleri hafta içinde ardışık olarak dosyaya girdi. Aynı md. 5 başlığı altında kişi başına 5.000 avro, süresinde talep sunulmadığı için sıfır tutar ve ihlal tespitinin yeterli sayılması gibi dört farklı giderim sonucu ortaya çıktı. İkincil aktarımlarla metinler arasında kişi sayısı (Bakırcı ek tablosu) ve md. 3 ihlalinin kapsamı (Özakça ve Gülmen) bakımından fark saptandı. Hafta sonunda yeni karar kaydı gelmedi, mevcut metinler derinleştirildi.",
-   "gunler": [
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-29"
-   ],
-   "guven": "yüksek"
-  },
-  {
-   "baslik": "Strazburg ve AYM kararlarının iç hukukta aynı yönde sonuç doğurmaması",
-   "alan": "AİHM başvuruları ve kararların icrası / Gülen hareketi-KHK dosyaları",
-   "yon": "güçleniyor",
-   "not": "AYM'nin gerekçeli karar hakkı ihlali tespitleri üzerine iki ayrı mahkûmun infazı durduruldu ve yeniden yargılama yolu açıldı. Buna karşılık AİHM kararının tebliğinden bir gün sonra aynı başvurucu ayrı bir dosyada 10 yıl hapse mahkûm edilip tutukluluğu sürdürüldü. Aynı hafta içinde AYM'nin İmamoğlu başvurusunu gündeme alması da iç hukuk yolunun işleyişi açısından kayda girdi ama sonuç kayıtlara yansımadı.",
-   "gunler": [
-    "2026-11-24",
-    "2026-11-26"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Erişim engellerinde ölçek verisinin büyümesi ve dayanağın açıklanmaması",
+   "baslik": "Engelleme pratiğine karşı bireysel başvuru ve pilot karar arayışı",
    "alan": "İfade ve basın özgürlüğü",
    "yon": "sabit",
-   "not": "Haftalık izleme verisi 17 Kasım'a kadarki hafta için en az 521 X hesabı engellendiğini bildirdi; aynı sayı ikinci bir kaynakta yinelendi. Engellenenler arasında gazeteciler, COP31 dönemindeki iklim örgütleri, KHK platformları ve yargılama haberleri var; hiçbir vakada karar mercii, numarası ve hukuki dayanak açıklanmadı. Hafta sonunda pratiğin Instagram'a uzandığı ve karar ile platform uygulaması arasındaki gecikmenin aylarla ölçüldüğü belgelendi.",
+   "not": "30 Kasım ve 1 Aralık brifingleri ihlal kararları ve güvence sorunlarını; 3 Aralık brifingi aylık döküm ve pilot karar talebini içeriyor. 4 Aralıktaki aynı sayımlar yeni artış sayılmadı. İhlal tespiti ile engelin fiilen kalkması aynı şey değil.",
    "gunler": [
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-29"
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-03",
+    "2026-12-04"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Avukat ve gazetecilerin mesleki faaliyet ve beyan nedeniyle alıkonulması",
-   "alan": "İfade ve basın özgürlüğü / avukat hakları",
+   "baslik": "Basın özgürlüğü izlemesinde nicel raporlardan somut kişisel işleme",
+   "alan": "İfade ve basın özgürlüğü",
    "yon": "sabit",
-   "not": "BM Keyfî Tutuklama Çalışma Grubu, koşullu tahliye hakkı doğduktan sonraki hapsi keyfî bularak serbest bırakma, tazminat ve bağımsız soruşturma istedi. Hafta içinde bir avukatın yargı eleştirileri nedeniyle tutuklandığı bildirildi; aynı dönemde İzmir'deki avukat gözaltıları ve ÇHD-3 dosyasında yeni yargısal adım kaydedilmedi. Gazeteci tarafında bir beraat (29 gün tutukluluk sonrası) ile bir haftada yedi duruşmada 15 gazetecinin yargılanması aynı bültende yer aldı.",
+   "not": "1 Aralıkta farklı dönem ve örneklemlere ait gazeteci/yargılama verileri; 4 Aralıkta Kürşad Oğuz’un gözaltı haberi yer alıyor. Bu kayıtlar izlenen baskı başlığının sürdüğünü gösterir, tek bir istatistiksel artış serisi oluşturmaz.",
    "gunler": [
-    "2026-11-25",
-    "2026-11-27",
-    "2026-11-28"
+    "2026-12-01",
+    "2026-12-04"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Mahpus sağlığı ve cezaevi ölümleri dosyalarının birikmesi",
-   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı (mahpus sağlığı)",
-   "yon": "güçleniyor",
-   "not": "Hafta, hasta mahpus serisinde bir yeni dosyayla açıldı; ortasında geçmişe dönük bir çıplak arama beyanı kamuya açıldı. 25 Eylül'de yeniden tutuklanan bir ihraç öğretmenin cezaevinde ölümü duyuruldu ve ölüm nedeni açıklanmadı. Hafta sonunda hamile mahpuslar serisinde yeni bir dosya başlık düzeyinde yayımlandı. Kayıtların çoğu başlık ya da tek kaynak düzeyinde kalıyor.",
+   "baslik": "UCM yaptırımlarında kurumsal mali erişim sorunu",
+   "alan": "Yaptırımlar",
+   "yon": "sabit",
+   "not": "3 Aralık brifingindeki kamu bankacılığı çözümü önerisini 4 Aralıkta Hollanda’nın ortak hareket çağrısı izliyor. Mevcut brifingler hesap açıldığını veya bankacılık kısıtının giderildiğini göstermiyor.",
    "gunler": [
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-26",
-    "2026-11-29"
+    "2026-12-03",
+    "2026-12-04"
    ],
    "guven": "orta"
   }
  ],
  "dosya_seyri": [
   {
-   "id": "t3",
-   "baslik": "AİHM'deki Türkiye kaynaklı derdest başvuru birikimi ve Yalçınkaya grubu",
+   "id": "t276",
+   "baslik": "İFÖD pilot karar talebi",
    "hareket": "ilerledi",
-   "not": "Özakça ve Gülmen kararı grubun yeni halkası olarak eklendi; 17 Kasım tarihli md. 5 kararları Baş/Turan çizgisinde toplandı. Candar ve diğerleri dosyasında 23 KHK ihracı başvurucusu bakımından hükümete iletilen soruların kamuya açıldığı ve 105 sayfalık uzman görüşü hazırlandığı kayda girdi.",
+   "not": "Beş hesap için başvuru ve pilot karar talebi bildirildi; kabul kararı henüz yok.",
    "gunler": [
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26"
-   ]
-  },
-  {
-   "id": "t4",
-   "baslik": "KHK ile ihraç edilenlerin istihdam ve mali durumu",
-   "hareket": "ilerledi",
-   "not": "Beş hukukçunun görüşü, ihraçların yaklaşık %82'sinin savunma alınmadan KHK eki listelerle yapıldığını ve kamu hizmetinden ömür boyu dışlanma ile özel sektör istihdamına kısıtlama doğurduğunu belirtiyor.",
-   "gunler": [
-    "2026-11-26"
-   ]
-  },
-  {
-   "id": "t6",
-   "baslik": "AYM'nin darbe/ihraç bağlantılı dosyalarda ihlal kararları",
-   "hareket": "ilerledi",
-   "not": "Gerekçeli karar hakkı ihlali tespitleri üzerine iki mahkûmun infazı durduruldu: biri yurt dışına çıkış yasağıyla tahliye edilip yeniden yargılamaya karar verildi, diğeri dört yılı aşkın tutukluluktan sonra tahliye edildi. Her iki dosyada mahkûmiyet dayanağı ByLock ve Bank Asya ölçütleri.",
-   "gunler": [
-    "2026-11-24"
-   ]
-  },
-  {
-   "id": "t12",
-   "baslik": "AİHM sınır dışı/giriş içtihadına ilişkin tematik belge ve EUAA verileri",
-   "hareket": "ilerledi",
-   "not": "AİHM'in Letonya, Litvanya ve Polonya'nın Belarus sınırındaki özet geri göndermelerine ilişkin üç kararı STK aktarımıyla dosyaya girdi; md. 3 korumasının 'açık kişisel kırılganlık' gösterenlerle sınırlandığı ileri sürülüyor. Karar metinleri ve başvuru numaraları kayıtlara girmedi.",
-   "gunler": [
-    "2026-11-25"
-   ]
-  },
-  {
-   "id": "t31",
-   "baslik": "Avukatların mesleki faaliyet ve beyanları nedeniyle hapis cezası",
-   "hareket": "ilerledi",
-   "not": "BM Keyfî Tutuklama Çalışma Grubu'nun 3 Eylül tarihli Kozağaçlı görüşü 23 Kasım'da duyuruldu: koşullu tahliye hakkı doğduktan sonraki hapis keyfî bulundu, serbest bırakma, tazminat ve bağımsız soruşturma istendi.",
-   "gunler": [
-    "2026-11-25"
-   ]
-  },
-  {
-   "id": "t33",
-   "baslik": "5651 md. 8/A ile ekonomi ve finans içerikli X hesaplarına toplu engel",
-   "hareket": "ilerledi",
-   "not": "Haftalık bülten engellenen hesaplar arasında bir ekonomist ve bir avukatı sayıyor; 'fon krizi' içerikli paylaşımlar da engellenenler arasında. Karar mercii, numarası ve dayanağı açıklanmadı; sayı ikinci bir kaynakta yinelendi.",
-   "gunler": [
-    "2026-11-23",
-    "2026-11-24"
-   ]
-  },
-  {
-   "id": "t40",
-   "baslik": "ICC yaptırımlarına karşı davada 38 STK'nın amicus dilekçesi",
-   "hareket": "yerinde",
-   "not": "Avrupa Parlamentosu uluslararası adalet sistemini dış baskıya karşı korumak için AB düzeyinde strateji istedi; kayıt özet düzeyinde ve ICC yaptırımlarına ya da amicus dosyasına açık atıf içermiyor.",
-   "gunler": [
-    "2026-11-26"
-   ]
-  },
-  {
-   "id": "t42",
-   "baslik": "'Fon krizi' haberlerine millî güvenlik gerekçeli erişim engelleri",
-   "hareket": "ilerledi",
-   "not": "Bülten, COP31 dönemi boyunca fon krizi içeriklerine yönelik engellemelerin sürdüğünü bildirdi; dayanak ve karar numarası yine açıklanmadı.",
-   "gunler": [
-    "2026-11-23"
-   ]
-  },
-  {
-   "id": "t47",
-   "baslik": "Engellenen hesapların platformca Türkiye'den 'görünmez kılınması'",
-   "hareket": "ilerledi",
-   "not": "Hafta başında en az 521 hesabın çoğunun Türkiye'den erişime kapatma biçiminde uygulandığı yinelendi. Hafta sonunda Ağustos ve Eylül'de engellenen iki yüksek takipçili Instagram hesabının platformca görünmez kılındığı duyuruldu; gecikme aylarla ölçülüyor ve pratik X dışına taşıyor.",
-   "gunler": [
-    "2026-11-23",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "t72",
-   "baslik": "DEAŞ isnadıyla çok illi operasyonda yakalananların akıbeti",
-   "hareket": "ilerledi",
-   "not": "İçişleri Bakanlığı 29 ilde 84 şüphelinin yakalandığını duyurdu; Ekim'deki 16 il/51 şüpheli bilançosuna göre artış var. Kayıt başlık düzeyinde, sevk sonuçları bilinmiyor.",
-   "gunler": [
-    "2026-11-28"
+    "2026-12-03",
+    "2026-12-04"
    ]
   },
   {
    "id": "t109",
-   "baslik": "Halk TV'ye kayyum atanması ve ilgili engeller",
+   "baslik": "Halk TV dosyası",
    "hareket": "ilerledi",
-   "not": "Altı kuruluşun ortak açıklamasında Halk TV, kayyım atanan üç yayın kuruluşundan biri olarak anıldı. Kayyım kararlarının hukuki dayanağı ve itiraz seyri hakkında yeni bilgi gelmedi.",
+   "not": "Kürşad Oğuz’un dönüşte gözaltı haberi eklendi; sevk sonucu doğrulanmadı.",
    "gunler": [
-    "2026-11-27"
+    "2026-12-04"
    ]
   },
   {
-   "id": "t134",
-   "baslik": "İsmail Arı dosyası: dezenformasyon isnadıyla tutuklama",
+   "id": "t259",
+   "baslik": "Kenya’da kayıp aktivist",
    "hareket": "ilerledi",
-   "not": "Hafta başında yargılamaya ilişkin haberlere erişim engeli getirildiği bildirildi; hafta sonunda 29 günlük tutukluluğun ardından ilk duruşmada beraat kaydedildi. Beraatin kesinleşip kesinleşmediği ve istinaf başvurusu kayıtlarda yok; duruşmaya bazı gözlemciler alınmadı.",
+   "not": "Mahkemeye gelmeyen soruşturma başkanı için 15 Aralık çağrısı bildirildi; kişinin yeri bilinmiyor.",
    "gunler": [
-    "2026-11-23",
-    "2026-11-27"
-   ]
-  },
-  {
-   "id": "t145",
-   "baslik": "Basın özgürlüğü yürüyüşleri ve tutuklu gazeteci sayımı",
-   "hareket": "ilerledi",
-   "not": "İstanbul'da 22 Kasım'da birkaç bin kişinin katıldığı medya baskısı karşıtı yürüyüş kayda geçti.",
-   "gunler": [
-    "2026-11-24"
-   ]
-  },
-  {
-   "id": "t156",
-   "baslik": "Frontex mandasının genişletilmesi önerisi",
-   "hareket": "ilerledi",
-   "not": "Frontex, Daimi Birlik için 500'e kadar yeni personel alımı açtı; manda tartışmasının personel ayağına ilişkin duyuru düzeyinde tek kayıt.",
-   "gunler": [
-    "2026-11-25"
-   ]
-  },
-  {
-   "id": "t159",
-   "baslik": "'Vulnerable Behind Bars': cezaevindeki anneler ve bebekler",
-   "hareket": "ilerledi",
-   "not": "2020'de bir kadın cezaevinde çıplak arama yapıldığı ve emzirilen çocuğun kısmen soyulduğu beyanı ilk kez kamuya açıklandı; beyan tek kaynaklı ve altı yıl sonra aktarılıyor. Hafta sonunda hamile mahpuslar serisinde yeni bir dosya başlık düzeyinde yayımlandı.",
-   "gunler": [
-    "2026-11-24",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "t166",
-   "baslik": "Belçika CCE'nin 9bis/9ter menfaat yokluğu kararı",
-   "hareket": "ilerledi",
-   "not": "9ter tıbbi nedenle ikamet izni usulüne ilişkin güncel açıklayıcı belge yayımlandı: taahhütlü posta zorunluluğu, iki aşamalı inceleme ve idare için karar süresi bulunmaması. Dosyanın usul çerçevesini belgeliyor.",
-   "gunler": [
-    "2026-11-23"
-   ]
-  },
-  {
-   "id": "t169",
-   "baslik": "1 Kasım tarihli Resmî Gazete'de yargı harçları düzenlemesi",
-   "hareket": "yerinde",
-   "not": "'Yargı Harçları' başlığı haftanın yedi gününde de içerik olmaksızın yinelendi. Bir günkü Resmî Gazete özetinde başlık hiç yer almadı; kapsam hâlâ kayıtlardan çıkarılamıyor.",
-   "gunler": [
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "t174",
-   "baslik": "Adalet Bakanlığı'nın Gülen soruşturmalarına ilişkin kümülatif istatistikleri",
-   "hareket": "yerinde",
-   "not": "Temmuz 2026 rakamları hafta içinde üç ayrı kayıtta güncellenmeden yinelendi; sonuncusu bir yabancı hükümet raporu üzerinden dolaşıma girdi. Ayrıca 'Albatros' kod adlı gizli tanık beyanına dayanılarak üç ilde 20 kişinin gözaltına alındığı bildirildi.",
-   "gunler": [
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-28"
-   ]
-  },
-  {
-   "id": "t179",
-   "baslik": "Nuriye Gülmen'in cenaze izni talebinin yanıtsız bırakılması",
-   "hareket": "yerinde",
-   "not": "Talebin yanıtsız bırakılması 25 Kasım duruşmasında yeniden dile getirildi; Adalet Bakanlığı'nın yanıt verdiğine ilişkin kayıt yok. AİHM kararıyla ad örtüşmesi dışında açık bağlantı kurulmuş değil.",
-   "gunler": [
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26"
-   ]
-  },
-  {
-   "id": "t182",
-   "baslik": "İmamoğlu başvurusunda üçüncü taraf müdahalesi ve AİHM soruları",
-   "hareket": "ilerledi",
-   "not": "AYM, tutukluluğa ilişkin bireysel başvuruyu Perşembe gündemine aldı; tutukluluğun 20. ayı. AİHM'deki başvurunun seyrine ilişkin yeni bilgi gelmedi ve gündem sonucu hafta içinde kayıtlara girmedi.",
-   "gunler": [
-    "2026-11-24"
-   ]
-  },
-  {
-   "id": "t185",
-   "baslik": "Hollanda'nın Gülen iltica politikası ve Danıştay onaması",
-   "hareket": "yerinde",
-   "not": "Mülteci Konseyi söyleşisi Pakt uyum yasasının 12 Haziran 2026'da yürürlüğe girdiğini ve öncesinde başvuranların üç yıla kadar karşılama merkezlerinde kalabileceğini aktarıyor; Gülen politikasına doğrudan değinmiyor.",
-   "gunler": [
-    "2026-11-25"
-   ]
-  },
-  {
-   "id": "t186",
-   "baslik": "İsviçre'den Türkiye'ye geri gönderme dosyaları",
-   "hareket": "ilerledi",
-   "not": "18 kuruluştan oluşan koalisyon, siyasi zulüm riskinin eksik değerlendirildiğini ve geri gönderilenlerin dönüşten kısa süre sonra tutuklandığını ileri sürerek sınır dışı etmelerin durdurulmasını istedi. 6 Kasım'dan bu yana dosyadaki ilk hareket.",
-   "gunler": [
-    "2026-11-28"
-   ]
-  },
-  {
-   "id": "t189",
-   "baslik": "Mersin 4. Ağır Ceza'da yeniden yargılamanın açılıp açılmayacağı",
-   "hareket": "yerinde",
-   "not": "Tahliye edilen bir kişinin adı takip maddesindeki isimlerden biriyle örtüşüyor; AYM kararının tarihi ve yetkili mahkeme belirtilmediği için aynı dosya olduğu doğrulanamadı.",
-   "gunler": [
-    "2026-11-24"
-   ]
-  },
-  {
-   "id": "t192",
-   "baslik": "COP31 ve ev sahibi ülke uygulamaları",
-   "hareket": "ilerledi",
-   "not": "Konferans kapanış kararı kabul edilmeden sona erdi; süreç Temmuz 2027 adil geçiş konferansı ve COP32'ye havale edildi. Aynı dönemde iklim ve enerji uzmanı ile üç çevre örgütünün hesaplarının engellendiği bildirildi. BM Genel Sekreteri'nin uzlaşısızlığa ilişkin mesajı ve Türkiye faaliyetlerine dair belge başlık düzeyinde kayda girdi.",
-   "gunler": [
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-25"
-   ]
-  },
-  {
-   "id": "t194",
-   "baslik": "KHK TV editörü ve KHK Platformları sözcüsü hakkındaki işlem",
-   "hareket": "yerinde",
-   "not": "Bülten, KHK ile ihraç edilenlerin kurduğu platformlara ait hesapların da engellenenler arasında olduğunu bildirdi; isim ve karar dayanağı verilmedi.",
-   "gunler": [
-    "2026-11-23"
-   ]
-  },
-  {
-   "id": "t199",
-   "baslik": "Statewatch'ın Frontex geri gönderme bulguları",
-   "hareket": "ilerledi",
-   "not": "Birleşik Krallık İçişleri Bakanlığı'nın Manş geçişlerine yönelik İHA ve kıyı sensörü alımlarına ilişkin belgeler yayımlandı. Frontex tarafında yalnızca 500 kişilik personel alımı duyurusu var.",
-   "gunler": [
-    "2026-11-23",
-    "2026-11-25"
-   ]
-  },
-  {
-   "id": "t201",
-   "baslik": "İnfaz kurullarının koşullu tahliyeyi erteleme kararları",
-   "hareket": "ilerledi",
-   "not": "BM Keyfî Tutuklama Çalışma Grubu'nun Kozağaçlı görüşü, koşullu tahliye hakkı doğmuş mahpusların içeride tutulmasını öngörülemez buldu; bu pratiğe ilişkin ilk uluslararası değerlendirme kaydı.",
-   "gunler": [
-    "2026-11-25"
-   ]
-  },
-  {
-   "id": "t204",
-   "baslik": "Ahmet Şık'ın eşinin casusluk soruşturmasında gözaltısı",
-   "hareket": "ilerledi",
-   "not": "Adalet Bakanı'nın milletvekili hakkındaki suç duyurusunu konu alan haberlere erişim engeli uygulandığı bildirildi; dosyaya haber engeli boyutu eklendi.",
-   "gunler": [
-    "2026-11-23"
-   ]
-  },
-  {
-   "id": "t208",
-   "baslik": "ÇHD-3 davasında zamanaşımı ve süren tutukluluklar",
-   "hareket": "yerinde",
-   "not": "Yeni bir yargısal adım kaydedilmedi; yalnızca derneğin onursal başkanına ilişkin BM görüşünün dernek tarafından duyurulması kayda girdi.",
-   "gunler": [
-    "2026-11-25"
-   ]
-  },
-  {
-   "id": "t226",
-   "baslik": "Can Atalay kararının icrası ve md. 46 tedbirleri",
-   "hareket": "ilerledi",
-   "not": "Kararın tam metni birincil belge olarak geldi: md. 5/1, 5/4, P1-3 ve 18 ihlalleri ile md. 46 tespitleri, ayrıca md. 18 ve 46 bulgularına katılmayan ayrık görüş. İcra takvimine ilişkin idari adım kayıtlara girmedi; hafta sonunda dosya yalnızca derinleştirildi.",
-   "gunler": [
-    "2026-11-23",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "t227",
-   "baslik": "17 Kasım tarihli dört Türkiye kararının icrası",
-   "hareket": "ilerledi",
-   "not": "Dört kararın tam metni geldi: iki dosyada kişi başına 5.000 avro, Akgül'de süresinde talep sunulmadığı için tazminat yok, Peksak'ta ihlal tespiti yeterli sayılıp 250 avro masraf; ödeme süreleri üç ay. İkincil aktarımla metin arasında kişi sayısı farkı doğdu. Hafta sonunda Peksak başvurucusunun kimliği ve Yargıtay'daki 12 Ocak 2027 duruşması açıklığa kavuştu.",
-   "gunler": [
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-27"
-   ]
-  },
-  {
-   "id": "t228",
-   "baslik": "Ağır hasta mahpuslar için Adalet Bakanlığı önündeki protesto",
-   "hareket": "ilerledi",
-   "not": "25 Eylül'de yeniden tutuklanan bir ihraç öğretmenin cezaevinde öldüğü duyuruldu; ölüm koşullarına ilişkin resmî bilgi alınamadığı ve cezaevi idaresinin savcılığa yönlendirdiği aktarıldı. Soruşturma açılıp açılmadığı belirsiz.",
-   "gunler": [
-    "2026-11-26"
-   ]
-  },
-  {
-   "id": "t230",
-   "baslik": "İzmir merkezli operasyonlarda gözaltına alınan avukatların akıbeti",
-   "hareket": "sessiz",
-   "not": "Hafta başında dosyaya yeni kayıt olmadığı açıkça belirtildi; izleyen günlerde de hareket gelmedi.",
-   "gunler": [
-    "2026-11-23"
-   ]
-  },
-  {
-   "id": "t232",
-   "baslik": "Resmî hesap engeli sayıları ile STK sayımları arasındaki fark",
-   "hareket": "ilerledi",
-   "not": "Bir haftalık izleme verisinin en az 521 hesap olması, resmî üç aylık 1.072 ve STK'nın 2.137 hesap sayımları arasındaki farkı büyüttü. Farkın kaynağına ilişkin açıklama gelmedi.",
-   "gunler": [
-    "2026-11-23"
-   ]
-  },
-  {
-   "id": "t233",
-   "baslik": "19 Kasım tarihli Resmî Gazete'de 7531 sayılı Kanun'un kapsamı",
-   "hareket": "yerinde",
-   "not": "Başlık hafta içinde en az iki kez içerik olmaksızın yeniden düştü; kanunun kapsamı hâlâ belirlenemiyor.",
-   "gunler": [
-    "2026-11-26",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "t236",
-   "baslik": "Rechtbank Den Haag NL25.57048 ve sonraki iltica başvurusu kararları",
-   "hareket": "ilerledi",
-   "not": "23 Kasım tarihli iki Lahey kararı kayda girdi: biri usul masraflarına hükmeden başlık düzeyinde bir karar, diğeri refoulement riskinin yeterince araştırılmadığı tespitiyle idari döngü uygulanan ara karar.",
-   "gunler": [
-    "2026-11-24",
-    "2026-11-25"
-   ]
-  },
-  {
-   "id": "t238",
-   "baslik": "Sözcü medya grubuna el koyma ve adli kontrol tedbirleri",
-   "hareket": "ilerledi",
-   "not": "El koymanın ardından İstanbul'da birkaç bin kişilik protesto yürüyüşü yapıldı. Hafta sonunda altı kuruluş, üç yayın kuruluşundaki devlet atamalı kayyımların kaldırılmasını isteyen ortak açıklama yayımladı; kuruluş adları ve tam metin kayıtta yok.",
-   "gunler": [
-    "2026-11-24",
-    "2026-11-27"
-   ]
-  },
-  {
-   "id": "t240",
-   "baslik": "Mustafa Özönder dosyası: 73 yaşındaki hükümlünün ev hapsi talebi",
-   "hareket": "sessiz",
-   "not": "Hafta başında dosyaya yeni kayıt olmadığı belirtildi; izleyen günlerde de hareket gelmedi.",
-   "gunler": [
-    "2026-11-23"
-   ]
-  },
-  {
-   "id": "t244",
-   "baslik": "COP31'in kapanış kararsız sona ermesi ve iklim hesaplarına engeller",
-   "hareket": "ilerledi",
-   "not": "Konferansın uzlaşısız kapanışına ilişkin BM ve STK değerlendirmeleri ile Avrupa Parlamentosu gündem kaydı dosyaya girdi. Engellenen iklim örgütü hesaplarına ilişkin yeni veri ya da itiraz bilgisi gelmedi.",
-   "gunler": [
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26"
-   ]
-  },
-  {
-   "id": "t246",
-   "baslik": "Özakça ve Gülmen kararının icrası",
-   "hareket": "ilerledi",
-   "not": "Karar ilk gün haber düzeyinde, ertesi gün tam metinle dosyaya girdi; md. 3 ihlali iki ayrı tutulma dönemi için kuruldu, md. 5/1 ve 5/3 ihlalleri saptandı, md. 2'de ihlal bulunmadı. Tazminatlar 12.500 ve 16.300 avro, üç aylık süre md. 44/2 uyarınca kesinleşmeden işlemiyor. Kararın tebliğinden bir gün sonra başvuruculardan biri ayrı dosyada 10 yıl hapse mahkûm edildi.",
-   "gunler": [
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "t252",
-   "baslik": "Belarus sınırında 'araçsallaştırma' kararları ve md. 3 eşiği",
-   "hareket": "ilerledi",
-   "not": "24 Kasım tarihli üç kararın adları ikincil kaynaklardan belirlendi ve iki akademik analize konu oldu; üç dosyada 17 yargıçla oybirliği ve mutlak korumaya görelilik girip girmediği tartışılıyor. Karar metinleri ve başvuru numaraları hâlâ kayıtlarda yok.",
-   "gunler": [
-    "2026-11-25",
-    "2026-11-27"
-   ]
-  },
-  {
-   "id": "t260",
-   "baslik": "26 Kasım tarihli Resmî Gazete'de AYM'nin 16/7/2026 tarihli kararı",
-   "hareket": "yerinde",
-   "not": "Kayıt iki kez başlık düzeyinde yinelendi; esas ve karar numarası ile iptal/ret sonucu belirlenemedi.",
-   "gunler": [
-    "2026-11-27",
-    "2026-11-28"
+    "2026-12-04"
    ]
   }
  ],
  "tek_seferlikler": [
   {
-   "baslik": "71 ilde 455 şüpheliye yönelik 'mali suç örgütleri' operasyonu",
-   "gun": "2026-11-24",
-   "not": "İçişleri Bakanlığı duyurusu başlık düzeyinde kaldı; isnat edilen suçlar, gözaltı-tutuklama dökümü ve malvarlığı tedbirleri açıklanmadı ve hafta içinde devamı gelmedi."
+   "baslik": "Tasarruf finansmanında şirket sahiplerinden tahsil hükmünün iptali",
+   "gun": "2026-12-02",
+   "not": "Özet kaydına dayanıyor; kararın E/K numarasıyla tam eşleşmesi ve uygulama kapsamı eksik. Genel eğilim olarak sunulmadı."
   },
   {
-   "baslik": "Silvan'daki mağarada bulunan kalıntılar için savcılığa başvuru",
-   "gun": "2026-11-24",
-   "not": "İHD, Diyarbakır Barosu ve ÖHD alanın koruma altına alınmasını, ATK incelemesini ve DNA karşılaştırmasını istedi; savcılığın yanıtına ilişkin kayıt gelmedi."
+   "baslik": "Lahey NL26.57358 iltica kararının kabul sonucu",
+   "gun": "2026-12-04",
+   "not": "Resmî özet mevcut; gerekçe ve idarenin sonraki işlemi doğrulanmadı."
   },
   {
-   "baslik": "Brüksel Hukuk Merkezi–Solidarity with Others ortak raporu",
-   "gun": "2026-11-25",
-   "not": "2013-2026 dönemini kapsayan 87 sayfalık ve 20 bölümlük rapor yayımlandı; iltica, iade ve non-refoulement dosyalarında kullanımına ilişkin izleyen kayıt oluşmadı."
-  },
-  {
-   "baslik": "M.V. ve diğerleri v. Belçika kararına ilişkin çözümleme",
-   "gun": "2026-11-28",
-   "not": "Karşılama krizinde md. 3 ile md. 6/1 ve 34 ihlalleri ve Camara'dan farklı kabul edilebilirlik yaklaşımı tartışıldı; karar metni ve hükmedilen tutar kayıtlara girmedi."
+   "baslik": "LİSTAG kurucularının yargılanması ve duruşma tarihi",
+   "gun": "2026-12-04",
+   "not": "31 Mart 2027 ilk duruşma tarihi bildirildi; henüz verilmiş bir hüküm değil."
   }
  ],
  "karsilanmayan_beklentiler": [
   {
-   "beklenti": "'Yargı Harçları' ve 7531 sayılı Kanun kayıtlarının içeriğinin Resmî Gazete metninden belirlenmesi",
-   "gun": "2026-11-23",
-   "not": "Beklenti hafta boyunca her gün yinelendi ve hiçbir gün karşılanmadı; başlıklar içeriksiz düşmeye devam ediyor. 26 Kasım tarihli AYM kararı kaydı da aynı durumda, izlemeye devam edilmeli."
+   "beklenti": "AYM’nin pilot karar talebine yanıtı",
+   "gun": "2026-12-03",
+   "not": "Sonraki mevcut brifingde yanıt yok; bu, talebin reddedildiğini göstermez."
   },
   {
-   "beklenti": "AYM'nin Perşembe günkü gündeminde İmamoğlu'nun tutukluluk başvurusuna ilişkin sonuç",
-   "gun": "2026-11-24",
-   "not": "İlgili gün geçtiği hâlde sonuca ilişkin hiçbir kayıt gelmedi. AİHM'de derdest dosya bakımından belirleyici olduğu için izlenmeli."
+   "beklenti": "Kürşad Oğuz’un sevk sonucu",
+   "gun": "2026-12-04",
+   "not": "5–6 Aralık brifingleri eksik olduğundan hafta sonu sonucu hakkında çıkarım yapılamaz."
   },
   {
-   "beklenti": "71 ilde 455 şüpheliye yönelik operasyonda gözaltı/tutuklama dökümü ve malvarlığı tedbirleri",
-   "gun": "2026-11-24",
-   "not": "Ölçeğine rağmen hafta içinde tek bir izleyen kayıt oluşmadı. Kayyım ve el koyma dosyalarıyla kesişme ihtimali nedeniyle açık tutulmalı."
-  },
-  {
-   "beklenti": "'Albatros' beyanına dayanan 20 gözaltının sevk sonucu ve beyanın başka delille desteklenip desteklenmediği",
-   "gun": "2026-11-25",
-   "not": "Sevk sonuçları kayıtlara girmedi. Aynı tanık beyanının OHAL Komisyonu kararlarında kullanıldığı iddiası nedeniyle izlenmeye değer."
+   "beklenti": "UCM’ye somut bankacılık erişimi",
+   "gun": "2026-12-03",
+   "not": "Çağrılar sürüyor; uygulanmış çözüm eldeki brifinglerle doğrulanmıyor."
   }
  ],
  "onumuzdeki_hafta": [
-  "17 Kasım ve 24 Kasım tarihli kararlarda kesinleşme (md. 44/2), üç aylık ödeme sürelerinin başlaması ve Akgül'de tazminatsız ihlalin Bakanlar Komitesi denetiminde ele alınışı",
-  "Can Atalay kararındaki md. 46 tespitlerinin iç hukuktaki ilk uygulama adımları ve Candar ve diğerleri dosyasının usul takvimi",
-  "İsmail Arı beraatine karşı istinaf başvurusu ile Sözcü TV, Halk TV ve TELE1'deki kayyım kararlarına yönelik itirazların seyri",
-  "Mustafa Tekinay'ın cezaevindeki ölümüne soruşturma açılıp açılmadığı ve ölüm nedeninin açıklanması",
-  "24 Kasım tarihli Letonya, Litvanya ve Polonya kararlarının tam metinlerinin elde edilmesi ve md. 3 eşiğinin metinden doğrulanması",
-  "'Yargı Harçları', 7531 sayılı Kanun, 7598 sayılı Türk Kızılay Kanunu ve AYM'nin 16/7/2026 tarihli kararının içeriklerinin belirlenmesi"
+  "9 Aralık AYM başkanlık seçimi: sonuç ve resmî açıklama (30 Kasım brifingi).",
+  "İFÖD’ün beş başvurusu ve pilot karar talebine AYM yanıtı (3 Aralık).",
+  "Kürşad Oğuz’un gözaltı sonrası sevk ve karar bilgisi (4 Aralık).",
+  "Malezya’nın 6–7 Aralık için duyurulan Myanmar sevklerinin gerçekleşme bilgisi; plan ile fiilî işlem ayrımı (3 Aralık).",
+  "Mwaipaya için 15 Aralık mahkeme çağrısı ve kişinin akıbeti (4 Aralık)."
  ],
- "baslangic": "2026-11-23",
- "bitis": "2026-11-29",
- "gun_sayisi": 7,
+ "baslangic": "2026-11-30",
+ "bitis": "2026-12-06",
+ "gun_sayisi": 5,
  "kullanilan_gunler": [
-  "2026-11-23",
-  "2026-11-24",
-  "2026-11-25",
-  "2026-11-26",
-  "2026-11-27",
-  "2026-11-28",
-  "2026-11-29"
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04"
  ],
- "olusturma": "2026-11-29T09:53+00:00",
- "model": "claude-opus-5",
- "maliyet_usd": 0.6958,
- "girdi_token": 61239,
- "cikti_token": 15584,
- "arka_uc": "api",
- "uyari": "Bu sentez, günlük brifinglerin kendisine dayanarak yapay zekâ ile üretilmiştir; hukuki tavsiye değildir ve birincil kaynakta doğrulanmadan dosyaya esas alınamaz."
+ "olusturma": "2026-12-07T09:25+00:00",
+ "model": "Codex",
+ "arka_uc": "codex-sohbet",
+ "uyari": "Hukuki tavsiye değildir."
 }

@@ -1,0 +1,126 @@
+{
+ "baslik": "Erişim engellerinde giderim arayışı, basın dosyalarında yeni işlemler",
+ "ozet": "30 Kasım–6 Aralık haftası için eldeki beş günlük brifing değerlendirildi; 5 ve 6 Aralık analizleri üretilmediği için bu günlerdeki gelişmelerin kapsandığı söylenemez. Sentez 7 Aralıkta gecikmeli hazırlanmıştır. Erişim engelleri hakkında ihlal kararları ile yeni engelleme sayımları aynı hafta görünürken, kararların uygulandığına ilişkin bilgi eksik kalıyor. Basın dosyalarında izleme raporlarından kişi bazında yeni gözaltı haberlerine uzanan bir seyir var; farklı veri setleri toplanamaz. UCM için bankacılık önerileri ve ortak hareket çağrıları somut hizmet erişimine dönüşmüş olarak doğrulanmıyor. Sınıraşan baskı kayıtları farklı ülkelerde farklı mekanizmalar gösteriyor; bunlar ortak bir operasyonun kanıtı değil. İzlenecek tarihler ile gerçekleşmiş usul adımları ayrı tutulmalıdır.",
+ "egilimler": [
+  {
+   "baslik": "Engelleme pratiğine karşı bireysel başvuru ve pilot karar arayışı",
+   "alan": "İfade ve basın özgürlüğü",
+   "yon": "sabit",
+   "not": "30 Kasım ve 1 Aralık brifingleri ihlal kararları ve güvence sorunlarını; 3 Aralık brifingi aylık döküm ve pilot karar talebini içeriyor. 4 Aralıktaki aynı sayımlar yeni artış sayılmadı. İhlal tespiti ile engelin fiilen kalkması aynı şey değil.",
+   "gunler": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "Basın özgürlüğü izlemesinde nicel raporlardan somut kişisel işleme",
+   "alan": "İfade ve basın özgürlüğü",
+   "yon": "sabit",
+   "not": "1 Aralıkta farklı dönem ve örneklemlere ait gazeteci/yargılama verileri; 4 Aralıkta Kürşad Oğuz’un gözaltı haberi yer alıyor. Bu kayıtlar izlenen baskı başlığının sürdüğünü gösterir, tek bir istatistiksel artış serisi oluşturmaz.",
+   "gunler": [
+    "2026-12-01",
+    "2026-12-04"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "UCM yaptırımlarında kurumsal mali erişim sorunu",
+   "alan": "Yaptırımlar",
+   "yon": "sabit",
+   "not": "3 Aralık brifingindeki kamu bankacılığı çözümü önerisini 4 Aralıkta Hollanda’nın ortak hareket çağrısı izliyor. Mevcut brifingler hesap açıldığını veya bankacılık kısıtının giderildiğini göstermiyor.",
+   "gunler": [
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "guven": "orta"
+  }
+ ],
+ "dosya_seyri": [
+  {
+   "id": "t276",
+   "baslik": "İFÖD pilot karar talebi",
+   "hareket": "ilerledi",
+   "not": "Beş hesap için başvuru ve pilot karar talebi bildirildi; kabul kararı henüz yok.",
+   "gunler": [
+    "2026-12-03",
+    "2026-12-04"
+   ]
+  },
+  {
+   "id": "t109",
+   "baslik": "Halk TV dosyası",
+   "hareket": "ilerledi",
+   "not": "Kürşad Oğuz’un dönüşte gözaltı haberi eklendi; sevk sonucu doğrulanmadı.",
+   "gunler": [
+    "2026-12-04"
+   ]
+  },
+  {
+   "id": "t259",
+   "baslik": "Kenya’da kayıp aktivist",
+   "hareket": "ilerledi",
+   "not": "Mahkemeye gelmeyen soruşturma başkanı için 15 Aralık çağrısı bildirildi; kişinin yeri bilinmiyor.",
+   "gunler": [
+    "2026-12-04"
+   ]
+  }
+ ],
+ "tek_seferlikler": [
+  {
+   "baslik": "Tasarruf finansmanında şirket sahiplerinden tahsil hükmünün iptali",
+   "gun": "2026-12-02",
+   "not": "Özet kaydına dayanıyor; kararın E/K numarasıyla tam eşleşmesi ve uygulama kapsamı eksik. Genel eğilim olarak sunulmadı."
+  },
+  {
+   "baslik": "Lahey NL26.57358 iltica kararının kabul sonucu",
+   "gun": "2026-12-04",
+   "not": "Resmî özet mevcut; gerekçe ve idarenin sonraki işlemi doğrulanmadı."
+  },
+  {
+   "baslik": "LİSTAG kurucularının yargılanması ve duruşma tarihi",
+   "gun": "2026-12-04",
+   "not": "31 Mart 2027 ilk duruşma tarihi bildirildi; henüz verilmiş bir hüküm değil."
+  }
+ ],
+ "karsilanmayan_beklentiler": [
+  {
+   "beklenti": "AYM’nin pilot karar talebine yanıtı",
+   "gun": "2026-12-03",
+   "not": "Sonraki mevcut brifingde yanıt yok; bu, talebin reddedildiğini göstermez."
+  },
+  {
+   "beklenti": "Kürşad Oğuz’un sevk sonucu",
+   "gun": "2026-12-04",
+   "not": "5–6 Aralık brifingleri eksik olduğundan hafta sonu sonucu hakkında çıkarım yapılamaz."
+  },
+  {
+   "beklenti": "UCM’ye somut bankacılık erişimi",
+   "gun": "2026-12-03",
+   "not": "Çağrılar sürüyor; uygulanmış çözüm eldeki brifinglerle doğrulanmıyor."
+  }
+ ],
+ "onumuzdeki_hafta": [
+  "9 Aralık AYM başkanlık seçimi: sonuç ve resmî açıklama (30 Kasım brifingi).",
+  "İFÖD’ün beş başvurusu ve pilot karar talebine AYM yanıtı (3 Aralık).",
+  "Kürşad Oğuz’un gözaltı sonrası sevk ve karar bilgisi (4 Aralık).",
+  "Malezya’nın 6–7 Aralık için duyurulan Myanmar sevklerinin gerçekleşme bilgisi; plan ile fiilî işlem ayrımı (3 Aralık).",
+  "Mwaipaya için 15 Aralık mahkeme çağrısı ve kişinin akıbeti (4 Aralık)."
+ ],
+ "baslangic": "2026-11-30",
+ "bitis": "2026-12-06",
+ "gun_sayisi": 5,
+ "kullanilan_gunler": [
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04"
+ ],
+ "olusturma": "2026-12-07T09:25+00:00",
+ "model": "Codex",
+ "arka_uc": "codex-sohbet",
+ "uyari": "Hukuki tavsiye değildir."
+}

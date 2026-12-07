@@ -211,7 +211,7 @@
    "neden": "Derdest Türkiye dosyaları 2026'nın ilk sekiz ayında 18.464'ten 23.850'ye çıktı; artış Mahkeme'nin toplam net birikim artışından büyük. Grup dosyalarının işlem hızı icra dosyaları için belirleyici olacak.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-12-01",
+   "son_hareket": "2026-12-07",
    "kayitlar": [
     "d5c63e300b"
    ],
@@ -389,6 +389,13 @@
      "kayitlar": [
       "001-253814"
      ]
+    },
+    {
+     "gun": "2026-12-07",
+     "not": "1–3 Aralık icra denetimine ilişkin haber, yeniden açılan dosyalarla kesin beraatleri ayırıyor; sayılar 7 Ekim durumunu aktarıyor [4daa96db03].",
+     "kayitlar": [
+      "4daa96db03"
+     ]
     }
    ]
   },
@@ -399,7 +406,7 @@
    "neden": "Ankete katılan ihraçların %79'u işe alınmadığını, %73,4'ü ciddi mali kayıp bildirdi; bu veriler ihraçların süregelen etkisine dair dosyalarda kullanılabilecek nitelikte. Raporun tam metni ve yöntemi kayıtlarda yer almıyor.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-12-04",
+   "son_hareket": "2026-12-07",
    "kayitlar": [
     "6bad902c60"
    ],
@@ -480,6 +487,13 @@
      "not": "793 kişiyle yapılan KHK anketine ilişkin yeni kayıt bulundu; asıl rapor ve yöntem görülmediği için oranların temsiliyeti doğrulanamadı [f27e888902].",
      "kayitlar": [
       "f27e888902"
+     ]
+    },
+    {
+     "gun": "2026-12-07",
+     "not": "Vicdan Vakfı araştırmasına ilişkin yeni haberde aile hayatındaki kötüleşme ele alındı; aynı araştırmanın istihdam verilerinden ayrı bir örneklem olduğu söylenemez [7a35a621c1].",
+     "kayitlar": [
+      "7a35a621c1"
      ]
     }
    ]
@@ -3370,7 +3384,9 @@
       "8dc168f678"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t67",
@@ -3421,7 +3437,9 @@
       "8dc168f678"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t70",
@@ -4436,7 +4454,9 @@
       "a5a6bb7020"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t103",
@@ -5096,7 +5116,9 @@
     "18d81da1d0",
     "21098b2ede"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t125",
@@ -5109,7 +5131,9 @@
    "kayitlar": [
     "a70e3bc152"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t126",
@@ -5186,7 +5210,9 @@
    "kayitlar": [
     "74d27e8b71"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t129",
@@ -5199,7 +5225,9 @@
    "kayitlar": [
     "a5a6bb7020"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t130",
@@ -5241,7 +5269,9 @@
       "81304436ff"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t132",
@@ -5255,7 +5285,9 @@
     "81304436ff",
     "8ceda097b3"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t133",
@@ -5326,7 +5358,9 @@
    "kayitlar": [
     "c02f3f0c53"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t136",
@@ -8106,7 +8140,7 @@
    "neden": "Amnesty'ye göre Mahkeme özet geri göndermede md. 3 korumasını 'açık kişisel kırılganlık' veya yakın risk gösterebilenlerle sınırladı; kararların tam metni ve başvuru numaraları henüz elimizde yok, non-refoulement argümanları açısından izlenmeli. [32fbaa85dc]",
    "acildi": "2026-11-25",
    "durum": "açık",
-   "son_hareket": "2026-11-27",
+   "son_hareket": "2026-12-07",
    "kayitlar": [
     "32fbaa85dc"
    ],
@@ -8117,6 +8151,13 @@
      "kayitlar": [
       "b5a07f16b3",
       "e364a7a99a"
+     ]
+    },
+    {
+     "gun": "2026-12-07",
+     "not": "7 Aralık tarihli ECHR Blog yazısı md. 3/15 ilişkisine yeni akademik yorum getiriyor; karar veya icra durumunda yeni usul adımı bildirmiyor [e19d0970e3].",
+     "kayitlar": [
+      "e19d0970e3"
      ]
     }
    ]
@@ -8540,8 +8581,47 @@
     "51e74cb549"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t282",
+   "baslik": "Genç LGBTİ+ Derneği fesih kararının kaldırılması sonrası ayrı ceza davasının 21 Nisan 2027 duruşması",
+   "alan": "Örgütlenme özgürlüğü",
+   "neden": "Hukuk davasının reddi ile 11 sanıklı ceza davasının sonucu ayrılmalı; diğer dernek dosyalarıyla aynı süreç değil [2f679b2b53].",
+   "acildi": "2026-12-07",
+   "durum": "açık",
+   "son_hareket": "2026-12-07",
+   "kayitlar": [
+    "2f679b2b53"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t283",
+   "baslik": "A.A. v. Türkiye (HUDOC 001-254070): geçici tedbirin kaldırılması sonrası sınır dışı işleminin akıbeti",
+   "alan": "İltica ve geri göndermeme",
+   "neden": "Karar metni ve fiilî işlem henüz doğrulanamadı; aileye yönelik risk ile başvurucuya özgü risk ayrımı izleniyor [560baa2f46].",
+   "acildi": "2026-12-07",
+   "durum": "açık",
+   "son_hareket": "2026-12-07",
+   "kayitlar": [
+    "560baa2f46"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t284",
+   "baslik": "İlayda Sorku’nun kamu ihalesi haberi nedeniyle polisçe sorgulanması sonrası ceza süreci",
+   "alan": "İfade ve basın özgürlüğü",
+   "neden": "Şirket sahibinin şikâyeti sonrasındaki işlem biliniyor; iddianame ve yargılama sonucu bilinmiyor [1dd676465a].",
+   "acildi": "2026-12-07",
+   "durum": "açık",
+   "son_hareket": "2026-12-07",
+   "kayitlar": [
+    "1dd676465a"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-04T11:12+00:00",
- "acik": 211
+ "guncelleme": "2026-12-07T09:35+00:00",
+ "acik": 214
 }
