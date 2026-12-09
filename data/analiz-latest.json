@@ -1,127 +1,166 @@
 {
- "baslik": "Yalçınkaya grubunda yeniden yargılamaların sonuçları icra denetiminde",
- "brifing": "Bu brifing, 4 Aralık 11.12 UTC’den sonraki yaklaşık 70 saatlik pencereyi kapsıyor; 5–6 Aralık için günlük analiz üretilmemişti. Bakanlar Komitesinin Yalçınkaya grubu denetimine ilişkin haber, yeniden yargılama açılması ile kesinleşmiş giderim arasındaki ayrımı öne çıkarıyor [4daa96db03]. Genç LGBTİ+ Derneğinin feshi davasının reddedildiği bildirildi; 25 Kasım tarihli karar bugün verilmiş bir karar değildir [2f679b2b53]. Myanmar sendikacıları hakkındaki yeni ICJ raporu, mahkûmiyet olmadan da örgüt faaliyetinin uzun süre durabildiğini belgeliyor [6d8dbba0e6]. İnceleme 45 kayıt ve seçki dışından eklenen bir sansür bülteniyle sınırlıdır; açık takiplerde “hareket yok”, yalnızca incelenen kaynaklarda yeni bilgi bulunmadığı anlamına gelir.",
+ "baslik": "AİHM, Korkmaz dosyasında soruşturmanın kapsamını yetersiz buldu",
+ "brifing": "Brifing, 7 Aralık 09.35 UTC’den sonraki yaklaşık 46 saati kapsıyor; 8 Aralık için ayrı bir günlük analiz üretilmemişti. AİHM’in Korkmaz kararında soruşturmanın usul boyutunda ihlal, Bekmezci kararında ise tutma ve sağlık koşulları yönünden ihlal bulunmaması sonuçları birincil metinlerden ayrıştırıldı [001-253948][001-253922]. Kavala dosyasında hâkimler hakkında HSK’ye başvuru, Koyun dosyasında gerekçeli karar hakkına ilişkin yeniden yargılama haberi var; bunlar tahliye veya beraat sonucu olarak okunamaz [0999a584cf][fdd61baff2]. HRW, LGBT hak savunucuları ve gazeteci Tuğba Tekerek için devam eden tutukluluk ile 9 ve 24 Aralık duruşmalarını bildiriyor [65d8e7c001]. İnceleme 45 seçilmiş kayda eklenen dört kayıt ve dört birincil karar notundan oluşuyor; “hareket yok”, yalnızca incelenen kaynaklarda yeni bilgi bulunmadığını ifade ediyor.",
  "one_cikanlar": [
   {
-   "baslik": "Yeniden açılan 1.499 dosya ile 24 kesin beraat aynı sonucu ifade etmiyor",
+   "baslik": "Korkmaz: Doğrudan faillerin mahkûmiyeti soruşturma yükümlülüğünü bütünüyle karşılamadı",
+   "alan": "AİHM ve yaşam hakkı",
+   "neden_onemli": "AİHM, olaya müdahale etmemiş olabilecek diğer görevliler ve operasyonun planlama/komuta boyutu yeterince araştırılmadığı için md. 2’nin usul boyutunda ihlal buldu. Karar, faillerin tespiti ve cezalandırılmasının yanında soruşturmanın kapsamını da ayrı değerlendiriyor [001-253948].",
+   "yenilik": "İlk kez: 8 Aralık 2026 tarihli Korkmaz ve diğerleri kararı ve Fransızca HUDOC metni incelendi.",
+   "ayrintilar": [
+    "Başvuru: 57385/22 ve diğer dört başvuru; usul ihlali 5’e karşı 2 oyla [001-253948].",
+    "Doğrudan uygulanan şiddete ilişkin maddi şikâyet kabul edilemez; maddi boyutun kalan kısmında oybirliğiyle ihlal yok [001-253948].",
+    "Her başvurucuya 5.000 avro manevi tazminat, birlikte 5.442 avro gider; kesinleşmeden itibaren üç ay [001-253948]."
+   ],
+   "mekanizma": "AİHS md. 2 — etkili soruşturma; md. 41",
+   "karsi_okuma": "Usul ihlali, diğer görevlilerin ölümden maddi sorumluluğunun kanıtlandığı anlamına gelmiyor. Karar henüz md. 44/2 kesinleşme koşullarına tabi; hükümde doğrudan yeniden yargılama emri yok.",
+   "kayitlar": [
+    "d2f88c83e9"
+   ],
+   "guven": "yüksek"
+  },
+  {
+   "baslik": "Bekmezci: Sağlık koşullarında ihlal yok; yakınların ayrı başvurusu kabul edilemez",
+   "alan": "Tutma koşulları ve sağlık",
+   "neden_onemli": "Mahkeme, somut tıbbi kayıtlar ve hastanede sürdürülen bakım üzerinden md. 3 ihlali bulunmadığına karar verdi. Bu sonuç, yaşlı veya hasta mahpusların bütün dosyalarında tutmanın uygun olduğu yönünde genel bir kabul değildir [001-253922].",
+   "yenilik": "İlk kez: 8 Aralık tarihli Bekmezci ve diğerleri kararının başvuru ehliyeti, esas ve kabul edilebilirlik bölümleri karşılaştırıldı.",
+   "ayrintilar": [
+    "6603/22 başvurusunu eş ve kızlar sürdürebiliyor; oğul yönünden kayıttan düşürüldü [001-253922].",
+    "34796/22 kabul edilemez: md. 2 şikâyeti açıkça dayanaktan yoksun; md. 3 ve 5 şikâyetlerinde kişi bakımından yetki sorunu var [001-253922].",
+    "Mahkeme, infazı durdurmama gerekçesini iç hukuk bakımından eleştirilebilir buldu; hastanede bakımın sürmesini md. 3 değerlendirmesinde belirleyici saydı (§114) [001-253922]."
+   ],
+   "mekanizma": "AİHS md. 3, 35 ve 37 — sağlık ve başvuru ehliyeti",
+   "karsi_okuma": "Hükümde tazminat yok. Yakınların sonradan ileri sürdüğü ayrı dolaylı mağdur şikâyeti süre aşımından reddedildi; bütün şikâyetler esastan reddedilmiş değildir.",
+   "kayitlar": [
+    "1609c5637e"
+   ],
+   "guven": "yüksek"
+  },
+  {
+   "baslik": "Koyun dosyasında arama kayıtlarına ilişkin savunmaların karşılanmaması yeniden yargılama nedeni",
+   "alan": "Adil yargılanma",
+   "neden_onemli": "Habere göre AYM, iletişim kayıtlarının örgütsel anlamına ilişkin sonucu değiştirebilecek savunmaların araştırılmaması ve gerekçede karşılanmaması nedeniyle ihlal buldu. İnceleme, tek başına arama kaydı bulunduğu bilgisinden farklı olarak delilin bireysel bağlamına odaklanıyor [fdd61baff2].",
+   "yenilik": "İlk kez: 8 Aralık haberi, 6 Ekim 2026 tarihli İskender Koyun kararını aktarıyor; karar bugün verilmedi.",
+   "ayrintilar": [
+    "Hukukun Ayaklı Gazetesi’nde çoğaltılan metindeki başvuru numarası 2021/60816; yeniden yargılama mercii Düzce 2. Ağır Ceza Mahkemesi [fdd61baff2].",
+    "Ardışık aranan diğer kişilerin dosyaları, tanıklıkları ve görev yerlerini kapsayan kayıt incelemesindeki eksikler aktarılıyor [fdd61baff2]."
+   ],
+   "mekanizma": "Anayasa md. 36 — gerekçeli karar ve yeniden yargılama",
+   "karsi_okuma": "AYM’nin resmî sayfasından metin alınamadı; haber ve hukuk sitesindeki çoğaltım karşılaştırıldı. Yeniden yargılama kararı beraat veya tahliye kararı değildir.",
+   "kayitlar": [
+    "fdd61baff2"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "Kavala’nın avukatları tahliye retleri için HSK ve Bakanlığa başvurdu",
    "alan": "AİHM kararlarının icrası",
-   "neden_onemli": "Haber, icra denetiminde yargılamanın açılmasının tek başına giderimin tamamlandığını göstermediğini ortaya koyuyor [4daa96db03].",
-   "yenilik": "İlk kez: 1–3 Aralık Bakanlar Komitesi toplantısına ilişkin 5 Aralık haberi bu pencereye girdi.",
+   "neden_onemli": "Habere göre avukatlar, iki mahkemenin ret kararları nedeniyle hâkimlerin disiplin ve ceza sorumluluğunun incelenmesini HSK’den istedi. Adalet Bakanlığına yapılan ayrı başvuru, Yargıtay aracılığıyla kararların kaldırılmasına yönelik bir usulün başlatılmasını amaçlıyor [0999a584cf].",
+   "yenilik": "Tahliye retleri daha önce izleniyordu; yenilik, bu retler üzerine HSK ve Adalet Bakanlığına başvuruların bildirilmesi.",
    "ayrintilar": [
-    "Hükümetin 12 Ekim planına atfedilen sayılar: 1.598 talebin 1.499’u kabul edilmiş; 7 Ekim itibarıyla 24 kesin beraat [4daa96db03].",
-    "Veriler 2025 tarihli dört karardaki 2.659 başvurucuyla ilişkilendiriliyor [4daa96db03]."
+    "İstanbul 13. Ağır Ceza Mahkemesinin 13 Ekim ret kararı, 14. Ağır Ceza Mahkemesince 13 Kasım’da onandı [0999a584cf]."
    ],
-   "mekanizma": "AİHS md. 46 — Bakanlar Komitesi icra denetimi",
-   "karsi_okuma": "Komite ve eylem planı bağlantılarından okunabilir birincil metin alınamadı; rakamlar haber aktarımıdır. Kalan dosyalar mahkûmiyet sayısı değildir; Eylül 2026’daki 947 başvurucuyla birleştirilmez.",
+   "mekanizma": "AİHM kararının icrası — HSK ve Bakanlık başvuruları",
+   "karsi_okuma": "Başvuru yapılması, soruşturma açıldığı veya kararların kaldırıldığı anlamına gelmiyor. Dilekçelerin aslı ve kurum yanıtları elde değil.",
    "kayitlar": [
-    "4daa96db03"
+    "0999a584cf"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Genç LGBTİ+ Derneğinin feshi kaldırıldı; ayrı ceza davası sürüyor",
-   "alan": "Örgütlenme özgürlüğü",
-   "neden_onemli": "İzmir BAM 30. Hukuk Dairesinin fesih kararını kaldırarak davayı reddettiği bildirildi. Habere göre salt LGBTİ+ görünürlüğü müstehcenlik ve fesih için yeterli görülmedi [2f679b2b53].",
-   "yenilik": "İlk kez değerlendirilen 4 Aralık haberi, 25 Kasım 2026 tarihli istinaf kararını aktarıyor.",
+   "baslik": "LGBT dosyalarında 9 ve 24 Aralık duruşmaları; tutukluluk sürüyor",
+   "alan": "Örgütlenme ve ifade özgürlüğü",
+   "neden_onemli": "HRW’nin iddianame incelemesine göre HEVİ ve Kaos GL dosyaları, savunuculuk faaliyetleri ile “müstehcenlik” ve dernek mevzuatı isnatlarını bir araya getiriyor. Örgütsel faaliyet, bireysel tutukluluk ve derneğin feshi farklı hukuki sonuçlar olarak izlenmeli [65d8e7c001].",
+   "yenilik": "İlk kez: 9 Aralık HRW açıklaması sekiz aktivist ve gazeteci Tekerek’in süren tutukluluğunu ve duruşma tarihlerini ayrıntılandırıyor.",
    "ayrintilar": [
-    "İlk derece fesih kararı: 11 Aralık 2025; istinaf kararı: 25 Kasım 2026 [2f679b2b53].",
-    "Aynı paylaşımlara ilişkin ceza davasında 11 eski yönetim/denetim kurulu üyesi yargılanıyor; sonraki duruşma 21 Nisan 2027 [2f679b2b53]."
+    "HEVİ için 9 Aralık, Kaos GL için 24 Aralık duruşması bildiriliyor; Kaos GL iddianamesi 17 kişiyi kapsıyor [65d8e7c001].",
+    "HRW daha geniş operasyonlarda en az 112 kişinin tutuklandığını, halen 45 kişinin tutulduğunu bildiriyor; bu sayı dokuz kişilik odak grubundan ayrıdır [65d8e7c001].",
+    "HEVİ için fesih talebi var; HRW, Kaos GL iddianamesinde özel bir fesih talebi bulunmadığını söylüyor [65d8e7c001]."
    ],
-   "mekanizma": "Dernek feshi — istinaf ve ölçülülük",
-   "karsi_okuma": "Kararın aslı incelenmedi. Hukuk davasındaki ret, ayrı ceza davasında beraat verildiği veya diğer dernek davalarının sona erdiği anlamına gelmiyor.",
+   "mekanizma": "TCK md. 226 — dernek mevzuatı ve tutukluluk",
+   "karsi_okuma": "HRW’nin keyfîlik değerlendirmesi mahkeme hükmü değildir. 9 Aralık duruşmasının sonucu henüz kaynakta yok; farklı operasyonların gözaltı/tutuklama sayıları toplanmadı.",
    "kayitlar": [
-    "2f679b2b53"
+    "65d8e7c001"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "ICJ: STUM dosyasında mahkûmiyet olmadan aylarca faaliyet engeli",
-   "alan": "Sivil alan ve keyfî tutma",
-   "neden_onemli": "Uluslararası Hukukçular Komisyonunun yeni raporu, ceza sürecinin örgütlenme üzerindeki etkisinin yalnızca nihai hükümle ölçülemeyeceğini gösteriyor. Keyfîlik değerlendirmesi ICJ’ye aittir; mahkeme hükmü değildir [6d8dbba0e6].",
-   "yenilik": "İlk kez: 7 Aralık raporu, Daw Myo Myo Aye ve dokuz STUM çalışanının Temmuz 2025 süreçlerini inceliyor.",
+   "baslik": "ABD kararı UCM’ye ifade temelli hizmetleri koruyor; mali yasaklar sürüyor",
+   "alan": "Yaptırımlar ve sivil alan",
+   "neden_onemli": "C&SN’nin aktardığına göre New York Güney Bölgesi mahkemesi, UCM’ye ifade niteliğinde hizmet veren veya alan herkes bakımından yaptırım uygulanmasını engelleyen sürekli karar verdi. İfade hizmeti ile finansal hizmet ayrımı, kararın kapsamını belirliyor [70af17a0da].",
+   "yenilik": "İlk kez: 8 Aralık yazısı, 23 Kasım kararını açıklıyor; 7 Aralık brifingindeki kurumsal çağrılardan ayrı bir yargısal gelişme.",
    "ayrintilar": [
-    "Shwe Pyi Tha mahkemesinde 1961 tarihli hareket/faaliyet kısıtlama ve 2022 tarihli dernek tescil yasaları kapsamında iki süreç [6d8dbba0e6].",
-    "On sanıktan hiçbiri sonunda mahkûm olmadı; tutma, teminat ve el koymalar faaliyetleri aylarca durdurdu [6d8dbba0e6]."
+    "Yargıç Jesse M. Furman; DAWN ve TAAG davası; ekim tedbiri davacılarla sınırlıyken 23 Kasım kararı ifade temelli hizmetler için genel koruma olarak aktarılıyor [70af17a0da]."
    ],
-   "mekanizma": "Örgütlenme özgürlüğü — ceza süreci ve tutma",
-   "karsi_okuma": "Bu rapor, Japonya’daki protestocular veya Malezya’dan geri gönderilecek kişiler hakkında yeni bir usul sonucu kanıtlamaz.",
+   "mekanizma": "ABD Birinci Değişikliği — yaptırım uygulamasının yasaklanması",
+   "karsi_okuma": "Kararın aslı doğrulanamadı; kapsam C&SN açıklamasına dayanıyor. UCM yaptırım rejimi tümüyle kaldırılmadı; bankacılık kısıtlarının sona erdiği veya kanun yolu bulunmadığı söylenemez.",
    "kayitlar": [
-    "6d8dbba0e6"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "İlayda Sorku, kamu ihalesi haberi üzerine polisçe sorgulandı",
-   "alan": "İfade ve basın özgürlüğü",
-   "neden_onemli": "BirGün’e dayandırılan habere göre şirket sahibinin şikâyeti, kamu alımı haberciliğini ceza soruşturmasına taşıdı. Haber ile şikâyet arasındaki bağ izlenebilir; soruşturmanın nihai sonucu bilinmiyor [1dd676465a].",
-   "yenilik": "İlk kez: 4 Aralık kaydı, önceki gün yapılan polis sorgusunu bildiriyor.",
-   "ayrintilar": [
-    "Haberde açık ihale olmadan verilen sözleşmenin değeri 174 milyon ABD doları olarak aktarılıyor [1dd676465a]."
-   ],
-   "mekanizma": "Gazetecilik faaliyeti hakkında ceza şikâyeti",
-   "karsi_okuma": "Sorgulama bilgisi tutuklama, iddianame veya mahkûmiyet bulunduğunu göstermez; şikâyetin hukuki nitelemesi özette yok.",
-   "kayitlar": [
-    "1dd676465a"
+    "70af17a0da"
    ],
    "guven": "orta"
   }
  ],
  "alan_notlari": [
   {
+   "alan": "Cezaevi kapasitesi ve sağlık",
+   "durum": "hareketli",
+   "not": "CİSST’nin 3 Aralık CTE verisine dayandırdığı kayıt, 402 cezaevinde 304.304 kapasiteye karşı 442.327 mahpus bildiriyor [fb68029819]. Bu toplam, hasta mahpusların sayısını vermiyor; o konuda bilgi verilmediği yönündeki başlık ayrı bir kayıt [56794e2346].",
+   "kayitlar": [
+    "fb68029819",
+    "56794e2346"
+   ]
+  },
+  {
+   "alan": "Gülen/KHK soruşturmaları",
+   "durum": "hareketli",
+   "not": "Diyarbakır’da 18 gözaltının sonucu dört tutuklama, beş adli kontrol ve dokuz savcılık salıvermesi olarak aktarılıyor; Ankara’daki ayrı dört gözaltının sevk sonucu belirtilmiyor [fa2e393eca]. Bu Ankara işlemi, 1 Aralıkta izlenen beş kişilik operasyonun devamı olarak doğrulanmadı.",
+   "kayitlar": [
+    "fa2e393eca"
+   ]
+  },
+  {
    "alan": "İltica ve geri göndermeme",
    "durum": "hareketli",
-   "not": "A.A. dosyasında 10 Kasım tarihli başvuru reddi ve geçici tedbirin kaldırılması haberle bildiriliyor; fiilî sınır dışı gerçekleştiği doğrulanmadı [560baa2f46]. Belarus sınırı kararlarına ilişkin 7 Aralık akademik yazısı yeni bir yorumdur, yeni mahkeme kararı değildir [e19d0970e3]. Hollanda’daki gecikme cezası tartışması da henüz nihai karar olarak sunulamaz [26630c0106].",
+   "not": "Af Örgütü, 7 Aralıkta Malezya’dan Myanmar’a yeni sevk dalgasının başladığı haberlerini aktarıyor; girişte yaklaşık 1.500, ayrıntıda üç gemiyle gönderilmesi beklenen yaklaşık 1.450 kişi deniyor, kesin varış sayısı yok [3deb9de2cf]. Lahey NL26.25649 özetinde süresinde karar verilmemesi davasının kabulü var; bu, iltica statüsünün verildiğini göstermiyor [08b5b708c3].",
    "kayitlar": [
-    "560baa2f46",
-    "e19d0970e3",
-    "26630c0106"
+    "3deb9de2cf",
+    "08b5b708c3"
    ]
   },
   {
-   "alan": "Gülen/KHK ve aile hayatı",
+   "alan": "Belçika — sağlık gerekçeli ikamet",
    "durum": "hareketli",
-   "not": "Vicdan Vakfı araştırmasının aile hayatı boyutu yeni haberde ele alındı: eşleriyle yaşamaya devam eden katılımcıların yaklaşık üçte ikisi kötüleşme bildiriyor [7a35a621c1]. Önceki 793 kişilik araştırmayla bağlantılı anlatım, bağımsız ikinci bir örneklem veya bütün ihraç edilenleri temsil eden oran olarak okunamaz [f27e888902].",
+   "not": "Medimmigrant, 9ter başvurularında 3 Aralıkta yeni sağlık raporu modeline geçildiğini; eski modelin 3 Mart 2027’den önce yapılan başvuru ve uzatma taleplerinde kabul edileceğini bildiriyor [73715abccc]. Bu geçiş, ikamet talebinin esastan kabulü anlamına gelmez; resmî düzenleme metni ayrıca doğrulanmadı.",
    "kayitlar": [
-    "7a35a621c1",
-    "f27e888902"
+    "73715abccc"
    ]
   },
   {
-   "alan": "İfade ve basın özgürlüğü",
+   "alan": "Yargı kurumları",
    "durum": "hareketli",
-   "not": "DFG’nin kasım raporu sekiz gazeteci gözaltısı ve dört gazeteciye toplam beş yıl üç ay ceza bildiriyor [21dcbdaa70]. MLSA’nın yeni haftalık bülteni 30 Kasım için en az 367 X hesabına engel aktarıyor; yalnızca özete erişildiğinden AYM kararları ve hesap listesi dosya bazında doğrulanamadı [e34c3a155d]. Bu ayrı dönem ve ölçümler toplanmadı.",
+   "not": "9 Aralık tarihli Diken ve TR724 kayıtları Muhterem İnce’nin AYM başkanı seçildiğini bildiriyor [10cbcd240b][312b6f8604]. Tarama sırasında resmî sonuç duyurusu doğrulanamadı; oy sayısı, devir tarihi veya gelecekteki karar çizgisi hakkında çıkarım yapılmadı.",
    "kayitlar": [
-    "21dcbdaa70",
-    "e34c3a155d"
+    "10cbcd240b",
+    "312b6f8604"
    ]
   },
   {
-   "alan": "Yaptırımlar ve mali suçlar",
-   "durum": "hareketli",
-   "not": "UBL’nin BAE şubesi hakkında iç soruşturma başlatıldığı ve BAE düzenleyicisinin yaptırım uygulayabileceği haberle bildiriliyor; olasılık gerçekleşmiş yaptırım değildir [f172d31c18]. MEDEL’in 6 Aralık çağrısındaki yaptırım atfı 18 Ağustos’a ait; bu kayıt yeni bir ABD yaptırım kararı kanıtlamıyor [3cdbcc2ae8].",
-   "kayitlar": [
-    "f172d31c18",
-    "3cdbcc2ae8"
-   ]
-  },
-  {
-   "alan": "BM mekanizmaları ve kaynak kapsamı",
+   "alan": "Dijital baskı",
    "durum": "olağan",
-   "not": "4714/2024 sayılı başvuru kaydında ve Portekiz/Avusturya belgelerinde başlık düzeyinde bilgi var; ihlal veya kabul edilebilirlik sonucu çıkarılmadı [7c00572d8e][380c002b4e][7e110cca2b]. Hollanda 200.356.965_01 kaydının özeti velayete ilişkin: iltica etiketi içerikle örtüşmüyor [51670b7657].",
+   "not": "Amnesty Security Lab özeti, Sea-Watch sözcüsü Giorgia Linardi’ye casus yazılım saldırısının doğrulandığını bildiriyor [336130e136]. Tam inceleme alınamadığından fail, yazılım türü ve teknik yöntem hakkında sonuç çıkarılmadı.",
    "kayitlar": [
-    "7c00572d8e",
-    "380c002b4e",
-    "7e110cca2b",
-    "51670b7657"
+    "336130e136"
    ]
   }
  ],
  "sureklilik": [
   {
    "id": "t1",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "HRW, halen 45 kişinin tutulduğunu ve HEVİ/Kaos GL duruşmalarını bildiriyor; gözaltı kararları ile tutukluluk ve farklı operasyonlar tek sayıya indirgenmedi [65d8e7c001].",
+   "kayitlar": [
+    "65d8e7c001"
+   ]
   },
   {
    "id": "t2",
@@ -131,31 +170,31 @@
   },
   {
    "id": "t3",
-   "durum": "hareket var",
-   "not": "1–3 Aralık icra denetimine ilişkin haber, yeniden açılan dosyalarla kesin beraatleri ayırıyor; sayılar 7 Ekim durumunu aktarıyor [4daa96db03].",
-   "kayitlar": [
-    "4daa96db03"
-   ]
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t4",
-   "durum": "hareket var",
-   "not": "Vicdan Vakfı araştırmasına ilişkin yeni haberde aile hayatındaki kötüleşme ele alındı; aynı araştırmanın istihdam verilerinden ayrı bir örneklem olduğu söylenemez [7a35a621c1].",
-   "kayitlar": [
-    "7a35a621c1"
-   ]
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t6",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "İskender Koyun hakkında gerekçeli karar hakkı ihlali ve yeniden yargılama kararı haberle bildirildi; 6 Ekim kararının 8 Aralık yayımıdır [fdd61baff2].",
+   "kayitlar": [
+    "fdd61baff2"
+   ]
   },
   {
    "id": "t7",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "Tuğba Tekerek’in Kaos GL dosyasında tutukluluğunun sürdüğü ve duruşmanın 24 Aralık olduğu bildiriliyor [65d8e7c001].",
+   "kayitlar": [
+    "65d8e7c001"
+   ]
   },
   {
    "id": "t11",
@@ -207,9 +246,11 @@
   },
   {
    "id": "t24",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "Kavala’nın avukatları tahliye ve yeniden yargılama retleri hakkında HSK ile Bakanlığa başvurdu; kurumların işlem yaptığı henüz doğrulanmadı [0999a584cf].",
+   "kayitlar": [
+    "0999a584cf"
+   ]
   },
   {
    "id": "t25",
@@ -249,9 +290,11 @@
   },
   {
    "id": "t40",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "Aynı yaptırım rejimine ilişkin DAWN/TAAG davasında ifade temelli hizmetler için sürekli koruma kararı aktarıldı; 38 kuruluşun amicus dosyasıyla aynı dava olduğu varsayılmadı [70af17a0da].",
+   "kayitlar": [
+    "70af17a0da"
+   ]
   },
   {
    "id": "t42",
@@ -327,9 +370,11 @@
   },
   {
    "id": "t83",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "CİSST’nin 3 Aralık CTE verisine atfı: 402 cezaevi, 304.304 kapasite ve 442.327 mahpus; önceki ekim sayımlarıyla aynı tarihli veri değildir [fb68029819].",
+   "kayitlar": [
+    "fb68029819"
+   ]
   },
   {
    "id": "t87",
@@ -999,9 +1044,11 @@
   },
   {
    "id": "t217",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "İç hukuk retleri sonrasında yeni adım olarak HSK’ye inceleme ve Bakanlığa kararların kaldırılmasına yönelik usul talebi bildirildi [0999a584cf].",
+   "kayitlar": [
+    "0999a584cf"
+   ]
   },
   {
    "id": "t218",
@@ -1209,11 +1256,9 @@
   },
   {
    "id": "t252",
-   "durum": "hareket var",
-   "not": "7 Aralık tarihli ECHR Blog yazısı md. 3/15 ilişkisine yeni akademik yorum getiriyor; karar veya icra durumunda yeni usul adımı bildirmiyor [e19d0970e3].",
-   "kayitlar": [
-    "e19d0970e3"
-   ]
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t253",
@@ -1295,9 +1340,12 @@
   },
   {
    "id": "t266",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "Muhterem İnce’nin 9 Aralıkta başkan seçildiği iki haber kaydında bildirildi; resmî sonuç duyurusu ve devir tarihi doğrulanmadığından takip kapatılmadı [10cbcd240b][312b6f8604].",
+   "kayitlar": [
+    "10cbcd240b",
+    "312b6f8604"
+   ]
   },
   {
    "id": "t267",
@@ -1367,9 +1415,11 @@
   },
   {
    "id": "t278",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "Af Örgütü, 7 Aralıkta ikinci sevk dalgasının başladığı haberlerini aktarıyor; yaklaşık 1.450 kişilik üç gemi sevki planı ile fiilî varış sayısı ayrılmalı [3deb9de2cf].",
+   "kayitlar": [
+    "3deb9de2cf"
+   ]
   },
   {
    "id": "t279",
@@ -1388,35 +1438,79 @@
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
+  },
+  {
+   "id": "t282",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t283",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t284",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   }
  ],
  "yeni_takip": [
   {
-   "baslik": "Genç LGBTİ+ Derneği fesih kararının kaldırılması sonrası ayrı ceza davasının 21 Nisan 2027 duruşması",
-   "alan": "Örgütlenme özgürlüğü",
-   "neden": "Hukuk davasının reddi ile 11 sanıklı ceza davasının sonucu ayrılmalı; diğer dernek dosyalarıyla aynı süreç değil [2f679b2b53].",
+   "baslik": "Korkmaz ve diğerleri (57385/22 ve diğerleri): kesinleşme ve eksik soruşturma yönlerinin giderilmesi",
+   "alan": "AİHM ve yaşam hakkı",
+   "neden": "8 Aralık kararında usul ihlali var; kesinleşme, olası sevk ve iç hukuk işlemleri izlenmeli [001-253948][d2f88c83e9].",
    "kayitlar": [
-    "2f679b2b53"
+    "d2f88c83e9"
    ]
   },
   {
-   "baslik": "A.A. v. Türkiye (HUDOC 001-254070): geçici tedbirin kaldırılması sonrası sınır dışı işleminin akıbeti",
-   "alan": "İltica ve geri göndermeme",
-   "neden": "Karar metni ve fiilî işlem henüz doğrulanamadı; aileye yönelik risk ile başvurucuya özgü risk ayrımı izleniyor [560baa2f46].",
+   "baslik": "Bekmezci ve diğerleri (6603/22, 34796/22): 8 Aralık kararının kesinleşme ve olası sevk seyri",
+   "alan": "Tutma koşulları ve sağlık",
+   "neden": "İhlal bulunmayan esas kararı ile kabul edilemezlik gerekçeleri farklı; Daire kararının sonraki usul durumu açık [001-253922][1609c5637e].",
    "kayitlar": [
-    "560baa2f46"
+    "1609c5637e"
    ]
   },
   {
-   "baslik": "İlayda Sorku’nun kamu ihalesi haberi nedeniyle polisçe sorgulanması sonrası ceza süreci",
-   "alan": "İfade ve basın özgürlüğü",
-   "neden": "Şirket sahibinin şikâyeti sonrasındaki işlem biliniyor; iddianame ve yargılama sonucu bilinmiyor [1dd676465a].",
+   "baslik": "Belçika 9ter sağlık raporu modeli: 3 Mart 2027 öncesi başvuruların geçiş uygulaması",
+   "alan": "Belçika ve sağlık gerekçeli ikamet",
+   "neden": "Yeni ve eski formun kabul dönemleri ayrı; resmî metinle ve uygulama duyurularıyla teyit gerekli [73715abccc].",
    "kayitlar": [
-    "1dd676465a"
+    "73715abccc"
    ]
   }
  ],
  "birincil_notlar": [
+  {
+   "itemid": "001-253948",
+   "baslik": "Korkmaz ve diğerleri — soruşturmanın usul boyutunda ihlal",
+   "maddeler": [
+    "2",
+    "41"
+   ],
+   "ne_dedi": "8 Aralık 2026 kararında md. 2’nin usul boyutunda 5’e karşı 2 oyla ihlal bulundu. Doğrudan şiddete ilişkin maddi şikâyet kabul edilemez, maddi boyutun kalan kısmında oybirliğiyle ihlal yok. Her başvurucuya 5.000 avro manevi tazminat ve başvuruculara birlikte 5.442 avro gider, kesinleşmeden itibaren üç ay içinde ödenecek.",
+   "merkez_icin": "§§195–201, olay yerindeki diğer görevlilerin davranışı ile planlama/komuta sorumluluğunun araştırılmasını ayırıyor. Hüküm yeni bir iç hukuk işlemi yapıldığını kanıtlamıyor.",
+   "haberle_fark": "Haberin usul ihlali aktarımı doğrulandı; aile üyesinin “yeniden yargılama olmayacak” değerlendirmesi, bütün gelecekteki usul yollarını kapatan bir hüküm olarak alınmadı."
+  },
+  {
+   "itemid": "001-253922",
+   "baslik": "Bekmezci ve diğerleri — sağlık koşullarında ihlal bulunmadı",
+   "maddeler": [
+    "2",
+    "3",
+    "5/3",
+    "5/4",
+    "35",
+    "37"
+   ],
+   "ne_dedi": "8 Aralık 2026 kararında 6603/22 sayılı başvuruda md. 3 ihlali bulunmadı; eş ve kızların devam ehliyeti kabul edildi, oğul yönünden kayıt düşürüldü. 34796/22 sayılı başvuru kabul edilemez bulundu: ölümle bağlantı yeterince temellendirilmedi, bazı haklar yönünden başvuru ehliyeti yok ve sonradan eklenen dolaylı mağdur şikâyeti süresinde değil. Tazminat hükmedilmedi.",
+   "merkez_icin": "§§78–83 devam eden bakım ihtiyacı için yalnızca tazminat yolunun yeterliliğini; §114 ise infazın durdurulmaması ile fiilî hastane bakımını ayırıyor. İleri yaş veya tanı tek başına bütün dosyaların sonucunu belirlemiyor.",
+   "haberle_fark": "Haberin ihlal bulunmadığı aktarımı doğrulandı; başlıkta yer almayan ayrı kabul edilemezlik ve ehliyet sonuçları tamamlandı."
+  },
   {
    "itemid": "001-253814",
    "baslik": "Barış Karabulut v. Türkiye — önceki kararın kaynak kontrolü",
@@ -1441,131 +1535,94 @@
    "ne_dedi": "24 Kasım 2026 tarihli kararda iki başvurucu bakımından md. 5/1 ve 5/3 ihlali; Gülmen’in Numune Hastanesindeki koşulları bakımından md. 3 ihlali saptandı. Manevi tazminat Özakça için 12.500, Gülmen için 16.300 avro; ödeme süresi kesinleşmeden itibaren üç ay.",
    "merkez_icin": "Cezaevi, cezaevi hastanesi ve sivil hastane koşulları tek sonuca indirgenmemeli. Bu brifingde yeni icra gelişmesi yok. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı.",
    "haberle_fark": ""
+  }
+ ],
+ "kronoloji": [
+  {
+   "tarih": "2026-10-13",
+   "adim": "Kavala’nın tahliye ve yeniden yargılama taleplerinin İstanbul 13. Ağır Ceza Mahkemesince reddedildiği bildirildi [0999a584cf].",
+   "kayitlar": [
+    "0999a584cf"
+   ]
   },
   {
-   "itemid": "001-253529",
-   "baslik": "Bulut v. Türkiye — önceki kararın giderimi",
-   "maddeler": [
-    "5/1"
-   ],
-   "ne_dedi": "17 Kasım 2026 tarihli kararda ilk tutuklamada makul şüphe yokluğu nedeniyle md. 5/1 ihlali bulundu. Manevi zarar ile giderler için birlikte 5.000 avro; üç ay içinde ödeme.",
-   "merkez_icin": "Tazminat talebi ile hükmedilen tutarın ayrılması gereken önceki karar; yeni icra bilgisi yok. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı.",
-   "haberle_fark": ""
+   "tarih": "2026-11-13",
+   "adim": "İstanbul 14. Ağır Ceza Mahkemesinin ret kararını onadığı aktarılıyor [0999a584cf].",
+   "kayitlar": [
+    "0999a584cf"
+   ]
   },
   {
-   "itemid": "001-253530",
-   "baslik": "Akgül v. Türkiye — ihlal var, parasal hüküm yok",
-   "maddeler": [
-    "5/1"
-   ],
-   "ne_dedi": "17 Kasım 2026 tarihli kararda ilk tutuklamanın hukuka aykırılığı nedeniyle md. 5/1 ihlali bulundu. Süresinde adil tazmin talebi verilmediği için bir tutara hükmedilmedi.",
-   "merkez_icin": "İhlal tespiti otomatik tazminat anlamına gelmiyor; bu dosyada ödeme tutarı uydurulmamalı. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı.",
-   "haberle_fark": ""
-  },
-  {
-   "itemid": "001-253531",
-   "baslik": "Bakırcı ve diğerleri v. Türkiye — üç başvurunun giderimi",
-   "maddeler": [
-    "5/1"
-   ],
-   "ne_dedi": "17 Kasım 2026 tarihli kararda ilk tutuklamada makul şüphe yokluğu nedeniyle md. 5/1 ihlali bulundu. Üç başvurucunun her biri için manevi zarar ve giderleri birlikte karşılayan 5.000 avro, üç ay içinde ödenecek.",
-   "merkez_icin": "Toplam ve kişi başına tutarlar karıştırılmamalı; bugün yeni bir icra işlemi gösterilmiyor. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı.",
-   "haberle_fark": ""
-  },
-  {
-   "itemid": "001-253532",
-   "baslik": "Peksak v. Türkiye — yazışmaya müdahale",
-   "maddeler": [
-    "8"
-   ],
-   "ne_dedi": "17 Kasım 2026 tarihli kararda ilk mektup yönünden md. 8 ihlali bulundu; ikinci mektuba ilişkin başvuru kabul edilemez bulundu. İhlal tespiti manevi zarar için yeterli görüldü; giderler için 250 avro öngörüldü.",
-   "merkez_icin": "250 avro manevi tazminat değil giderdir; yazışmaya müdahaledeki güvenceler bakımından izleniyor. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı.",
-   "haberle_fark": ""
+   "tarih": "2026-12-07",
+   "adim": "Avukatların HSK ve Adalet Bakanlığına başvuruları Euronews Türkçe haberine konu oldu; eldeki aktarım 8 Aralık tarihli [0999a584cf].",
+   "kayitlar": [
+    "0999a584cf"
+   ]
   }
  ],
  "dosya_derinlesmesi": [],
- "kronoloji": [
-  {
-   "tarih": "2026-10-07",
-   "adim": "Haberin aktardığı yeniden yargılama sayılarının durum tarihi [4daa96db03].",
-   "kayitlar": [
-    "4daa96db03"
-   ]
-  },
-  {
-   "tarih": "2026-10-12",
-   "adim": "Sayıların yer aldığı hükümet eylem planının tarihi [4daa96db03].",
-   "kayitlar": [
-    "4daa96db03"
-   ]
-  },
-  {
-   "tarih": "2026-12-01 – 2026-12-03",
-   "adim": "Bakanlar Komitesi Yalçınkaya ve Yasak kararlarının icrasını değerlendirdi [4daa96db03].",
-   "kayitlar": [
-    "4daa96db03"
-   ]
-  }
- ],
  "izlenecekler": [
-  "Yalçınkaya grubunda Bakanlar Komitesi kararının ve 12 Ekim eylem planının tam metni; yeniden açılan dosyaların kesinleşme dağılımı [4daa96db03].",
-  "Genç LGBTİ+ Derneği hakkındaki ayrı ceza yargılamasının 21 Nisan 2027 duruşması; hukuk davasındaki sonuç ceza dosyasına otomatik aktarılmamalı [2f679b2b53].",
-  "A.A. sınır dışı dosyasında HUDOC 001-254070 kararının tam gerekçesi ve fiilen sınır dışı işlemi yapılıp yapılmadığı [560baa2f46].",
-  "İlayda Sorku hakkındaki şikâyetin devamında iddianame veya başka bir usul işlemi bulunup bulunmadığı [1dd676465a].",
-  "MLSA sansür bültenindeki engelleme kararlarının numaraları ve AYM sonuçlarının dosya bazında ayrıştırılması [e34c3a155d]."
+  "Korkmaz kararının kesinleşme/Büyük Daireye sevk durumu ve soruşturmanın eksik kalan yönlerine ilişkin iç hukuk işlemleri [001-253948][d2f88c83e9].",
+  "HEVİ’nin 9 Aralık ve Kaos GL’nin 24 Aralık duruşmaları: sonuç, tutukluluk incelemesi ve fesih talepleri ayrı izlenmeli [65d8e7c001].",
+  "Kavala’nın avukatlarının HSK ve Adalet Bakanlığı başvurularına verilecek yanıtlar [0999a584cf].",
+  "UCM’ye ifade niteliğindeki hizmetlerle ilgili 23 Kasım kararının tam hükmü ve olası kanun yolu/uygulama gelişmeleri [70af17a0da].",
+  "Belçika 9ter sağlık raporunda eski form için 3 Mart 2027 öncesi başvuru geçişi ve resmî formun sürümü [73715abccc]."
  ],
- "gun": "2026-12-07",
- "olusturma": "2026-12-07T09:35+00:00",
+ "gun": "2026-12-09",
+ "olusturma": "2026-12-09T08:01+00:00",
  "model": "Codex",
  "arka_uc": "codex-sohbet",
- "kayit_sayisi": 46,
+ "kayit_sayisi": 49,
  "kullanilan_kayitlar": [
-  "4daa96db03",
-  "560baa2f46",
+  "fb68029819",
+  "0999a584cf",
+  "d2f88c83e9",
+  "fa2e393eca",
+  "fdd61baff2",
+  "08b5b708c3",
+  "a376eee76c",
+  "e12ded5bd1",
+  "7064c747d9",
+  "ec445226e1",
+  "9ce0ef9740",
+  "e615758035",
+  "1609c5637e",
+  "336130e136",
+  "65d8e7c001",
+  "fd8fe61021",
+  "6d474940b9",
+  "a98377f19f",
+  "6e3ef24351",
+  "82f382dc30",
+  "9daa4a4381",
+  "b8e1d5b321",
+  "c800c26202",
+  "bae1e8fbbe",
+  "814860bb82",
+  "6b7e22ed3f",
+  "3dd3b3014e",
+  "56794e2346",
+  "0bc33da34e",
+  "eda1538952",
+  "70af17a0da",
+  "339956604f",
+  "807b82927a",
+  "8e49dcc852",
+  "9a67b6fa52",
+  "1763fd8b10",
+  "28dc2593d7",
+  "cb667119d8",
+  "f4b47add78",
+  "783d972cf9",
+  "b45cea6279",
   "e19d0970e3",
   "6d8dbba0e6",
-  "7a35a621c1",
-  "21dcbdaa70",
-  "1dd676465a",
-  "2f679b2b53",
-  "26630c0106",
   "3cdbcc2ae8",
-  "8875365ef8",
-  "4f1b695e9c",
-  "1c5185c068",
-  "6710bf8ed6",
-  "f172d31c18",
-  "8ea4ab61a2",
   "2a9aafb669",
-  "66e770054e",
-  "a8b490005b",
-  "12d5e4707d",
-  "d05a8b7c5f",
-  "ea96c1f0c1",
-  "62c95b6f33",
-  "a12f3020d4",
-  "70b108434f",
-  "07f0f4f5e9",
-  "e1836ae1c9",
-  "1b3ba98a38",
-  "32990b7fb3",
-  "f27e888902",
-  "b40f4a889c",
-  "985e018d74",
-  "9310271c5b",
-  "b29bae4963",
-  "571820501c",
-  "62987578ff",
-  "673dd445f6",
-  "7c00572d8e",
-  "380c002b4e",
-  "7e110cca2b",
-  "218265fdce",
-  "51670b7657",
-  "6a2ae41a41",
-  "3071a6fa95",
-  "27ebbeb6e8",
-  "e34c3a155d"
+  "10cbcd240b",
+  "312b6f8604",
+  "3deb9de2cf",
+  "73715abccc"
  ],
  "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
  "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
@@ -1575,8 +1632,8 @@
    "baslik": "\"Ailem Güvende\" operasyonunda tutuklu sayısı, iki derneğe yönelik kapatma davası ve erişim engelleri",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-17",
-   "son_hareket": "2026-12-04",
-   "hareket_sayisi": 18
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 19
   },
   {
    "id": "t2",
@@ -1607,16 +1664,16 @@
    "baslik": "Anayasa Mahkemesi'nin darbe/ihraç bağlantılı dosyalarda ihlal kararları (Serdar Uzel; yayın el koyma kararları)",
    "alan": "AİHM başvuruları ve kararların icrası",
    "acildi": "2026-09-17",
-   "son_hareket": "2026-11-24",
-   "hareket_sayisi": 12
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 13
   },
   {
    "id": "t7",
    "baslik": "Anti-LGBTİ+ operasyonunda gazetecilerin yargılanması (Tuğba Tekerek) ve Adalet Bakanlığı genelgesinin savcılara talimat niteliği",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-17",
-   "son_hareket": "2026-11-14",
-   "hareket_sayisi": 9
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 10
   },
   {
    "id": "t11",
@@ -1687,8 +1744,8 @@
    "baslik": "Kavala dosyasında Avrupa Konseyi'nin Türkiye'den 'somut adım' talebi",
    "alan": "AİHM başvuruları ve kararların icrası",
    "acildi": "2026-09-21",
-   "son_hareket": "2026-11-17",
-   "hareket_sayisi": 8
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 9
   },
   {
    "id": "t25",
@@ -1743,8 +1800,8 @@
    "baslik": "ABD'de 14203 sayılı Başkanlık Kararnamesi uyarınca ICC'ye uygulanan yaptırımlara karşı açılan davada 38 STK'nın amicus dilekçesi",
    "alan": "Yaptırım listeleri ve malvarlığı dondurma",
    "acildi": "2026-09-24",
-   "son_hareket": "2026-12-04",
-   "hareket_sayisi": 10
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 11
   },
   {
    "id": "t42",
@@ -1847,8 +1904,8 @@
    "baslik": "CİSST'in Ekim 2026 verisi: 304.184 kapasiteli 402 hapishanede 434.337 mahpus",
    "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
    "acildi": "2026-10-07",
-   "son_hareket": "2026-11-21",
-   "hareket_sayisi": 5
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 6
   },
   {
    "id": "t87",
@@ -2743,8 +2800,8 @@
    "baslik": "Kavala dosyasında iç hukuk yolunun tükenmesi sonrası izlenecek usul adımı (itirazın reddi sonrası başvuru seçenekleri)",
    "alan": "AİHM başvuruları ve kararların icrası",
    "acildi": "2026-11-15",
-   "son_hareket": "2026-11-17",
-   "hareket_sayisi": 2
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 3
   },
   {
    "id": "t218",
@@ -3135,8 +3192,8 @@
    "baslik": "Anayasa Mahkemesi'nde 9 Aralık 2026'da yapılacak başkanlık seçimi ve Kadir Özkaya'nın 22 Aralık'ta dolacak görev süresi",
    "alan": "AİHM başvuruları ve kararların icrası",
    "acildi": "2026-11-30",
-   "son_hareket": "2026-11-30",
-   "hareket_sayisi": 0
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 1
   },
   {
    "id": "t267",
@@ -3231,8 +3288,8 @@
    "baslik": "Malezya’nın Myanmar’a 6–7 Aralık deniz sevki ve ay içindeki hava sevkleri",
    "alan": "İade, adli yardım ve iltica",
    "acildi": "2026-12-03",
-   "son_hareket": "2026-12-03",
-   "hareket_sayisi": 0
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 1
   },
   {
    "id": "t279",
@@ -3280,6 +3337,30 @@
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-12-07",
    "son_hareket": "2026-12-07",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t285",
+   "baslik": "Korkmaz ve diğerleri (57385/22 ve diğerleri): kesinleşme ve eksik soruşturma yönlerinin giderilmesi",
+   "alan": "AİHM ve yaşam hakkı",
+   "acildi": "2026-12-09",
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t286",
+   "baslik": "Bekmezci ve diğerleri (6603/22, 34796/22): 8 Aralık kararının kesinleşme ve olası sevk seyri",
+   "alan": "Tutma koşulları ve sağlık",
+   "acildi": "2026-12-09",
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t287",
+   "baslik": "Belçika 9ter sağlık raporu modeli: 3 Mart 2027 öncesi başvuruların geçiş uygulaması",
+   "alan": "Belçika ve sağlık gerekçeli ikamet",
+   "acildi": "2026-12-09",
+   "son_hareket": "2026-12-09",
    "hareket_sayisi": 0
   }
  ]

@@ -7,7 +7,7 @@
    "neden": "Kaynaklar aynı gün için 53 ve 62 gibi farklı tutuklu sayıları veriyor; kapatma girişimi ve engel listeleri günlük güncelleniyor. Sayıların ve idari/yargısal adımların seyri, olası AİHM ve BM başvuruları açısından izlenmeli.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-12-04",
+   "son_hareket": "2026-12-09",
    "kayitlar": [
     "164e080299",
     "6aa16a463f",
@@ -157,6 +157,13 @@
      "kayitlar": [
       "9a12d1b9b0",
       "9c55442a18"
+     ]
+    },
+    {
+     "gun": "2026-12-09",
+     "not": "HRW, halen 45 kişinin tutulduğunu ve HEVİ/Kaos GL duruşmalarını bildiriyor; gözaltı kararları ile tutukluluk ve farklı operasyonlar tek sayıya indirgenmedi [65d8e7c001].",
+     "kayitlar": [
+      "65d8e7c001"
      ]
     }
    ]
@@ -529,7 +536,7 @@
    "neden": "İç hukuk yolunun gerekçeli karar ve ifade özgürlüğü boyutunda ihlal bulması, aynı grup dosyalarda AİHM önündeki tükenme ve yeniden yargılama tartışmalarını etkiler.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-11-24",
+   "son_hareket": "2026-12-09",
    "kayitlar": [
     "f64bb53604",
     "1387ffbabe"
@@ -622,6 +629,13 @@
       "686af52e8f",
       "718fd93e34"
      ]
+    },
+    {
+     "gun": "2026-12-09",
+     "not": "İskender Koyun hakkında gerekçeli karar hakkı ihlali ve yeniden yargılama kararı haberle bildirildi; 6 Ekim kararının 8 Aralık yayımıdır [fdd61baff2].",
+     "kayitlar": [
+      "fdd61baff2"
+     ]
     }
    ]
   },
@@ -632,7 +646,7 @@
    "neden": "Gazetecinin iki yıl önce yayımlanmış bir yazı üzerinden tutuklanması ve bakanlık genelgesinin yargıya müdahale olarak nitelenmesi, 10. madde ve yargı bağımsızlığı dosyalarında ayrı bir izleme başlığı gerektiriyor.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-11-14",
+   "son_hareket": "2026-12-09",
    "kayitlar": [
     "89ee1abf99",
     "fd403aaaec"
@@ -702,6 +716,13 @@
      "not": "MLSA haftalık bülteni, Tuğba Tekerek hakkındaki iddianamenin Ankara 27. Asliye Ceza Mahkemesi'nce kabul edildiğini ve Kaos GL yönetiminde yer alan 16 kişiyle birlikte dava açıldığını bildiriyor. Aynı kayıtta denetim kurulu üyeleri Burçin Kalkın, Selin Berghan ve Metin Uzun'un tahliyesine karar verildiği yazıyor.",
      "kayitlar": [
       "3a6eb793ae"
+     ]
+    },
+    {
+     "gun": "2026-12-09",
+     "not": "Tuğba Tekerek’in Kaos GL dosyasında tutukluluğunun sürdüğü ve duruşmanın 24 Aralık olduğu bildiriliyor [65d8e7c001].",
+     "kayitlar": [
+      "65d8e7c001"
      ]
     }
    ]
@@ -847,7 +868,9 @@
       "8bb7ab2a7e"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t12",
@@ -1148,7 +1171,9 @@
       "b293452e25"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t20",
@@ -1296,7 +1321,7 @@
    "neden": "Bakanlar Komitesi'nin Demirtaş ve Yüksekdağ dosyasındaki çağrısıyla aynı dönemde gelen bir icra baskısı; kayıt yalnızca başlık düzeyinde olduğu için talebin hangi organda ve hangi usulle dile getirildiği doğrulanmalı.",
    "acildi": "2026-09-21",
    "durum": "açık",
-   "son_hareket": "2026-11-17",
+   "son_hareket": "2026-12-09",
    "kayitlar": [
     "8c71808e1f"
    ],
@@ -1355,6 +1380,13 @@
      "not": "SCF, İstanbul 14. Ağır Ceza Mahkemesi'nin 13 Ekim tarihli İstanbul 13. Ağır Ceza kararını onadığını aktarırken Bakanlar Komitesi'nin 30 Ekim'de kabul ettiği kararı da hatırlatıyor: Komite, yargı dahil tüm devlet organlarının AİHM kararlarına uymakla yükümlü olduğunu yineledi ve Aralık ayındaki insan hakları toplantısından önce icra adımlarına ilişkin bilgi istedi.",
      "kayitlar": [
       "e881ffd884"
+     ]
+    },
+    {
+     "gun": "2026-12-09",
+     "not": "Kavala’nın avukatları tahliye ve yeniden yargılama retleri hakkında HSK ile Bakanlığa başvurdu; kurumların işlem yaptığı henüz doğrulanmadı [0999a584cf].",
+     "kayitlar": [
+      "0999a584cf"
      ]
     }
    ]
@@ -2107,7 +2139,9 @@
       "95d8d17ef8"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t35",
@@ -2300,7 +2334,7 @@
    "neden": "Dosya, kişi ve kuruluş bazlı yaptırım listelerinin sivil toplum ve mağdur temsili üzerindeki dolaylı etkisini bir mahkeme önünde tartışmaya açıyor; merkezin yaptırım listesi dosyalarında doğrudan emsal değeri izlenmeli.",
    "acildi": "2026-09-24",
    "durum": "açık",
-   "son_hareket": "2026-12-04",
+   "son_hareket": "2026-12-09",
    "kayitlar": [
     "9a0f5a3998"
    ],
@@ -2375,6 +2409,13 @@
      "not": "Hollanda’nın UCM üyesi ülkelere ortak hareket çağrısı haberi eklendi; banka erişimi sağlandığı veya yaptırım kaldırıldığı gösterilmiyor [bacfd517f7].",
      "kayitlar": [
       "bacfd517f7"
+     ]
+    },
+    {
+     "gun": "2026-12-09",
+     "not": "Aynı yaptırım rejimine ilişkin DAWN/TAAG davasında ifade temelli hizmetler için sürekli koruma kararı aktarıldı; 38 kuruluşun amicus dosyasıyla aynı dava olduğu varsayılmadı [70af17a0da].",
+     "kayitlar": [
+      "70af17a0da"
      ]
     }
    ]
@@ -3810,7 +3851,7 @@
    "neden": "Doluluk oranı, merkezin sağlık erişimi ve tutma koşulları dosyalarında (Boydak, ATK raporlu hükümlüler) olgusal zemin sağlıyor. Aylık serinin seyri izlenmeli.",
    "acildi": "2026-10-07",
    "durum": "açık",
-   "son_hareket": "2026-11-21",
+   "son_hareket": "2026-12-09",
    "kayitlar": [
     "d024f7fb66"
    ],
@@ -3848,6 +3889,13 @@
      "not": "12-17 yaş aralığında cezaevinde bulunanların sayısı bir yılda %9,4 artarak 4.682'den 5.121'e çıktı (3.809 tutuklu, 1.312 hükümlü). Cezaevi nüfusu verisi bu kez çocuklar üzerinden güncellendi.",
      "kayitlar": [
       "ba6acbbb82"
+     ]
+    },
+    {
+     "gun": "2026-12-09",
+     "not": "CİSST’nin 3 Aralık CTE verisine atfı: 402 cezaevi, 304.304 kapasite ve 442.327 mahpus; önceki ekim sayımlarıyla aynı tarihli veri değildir [fb68029819].",
+     "kayitlar": [
+      "fb68029819"
      ]
     }
    ]
@@ -4514,7 +4562,9 @@
       "001-252752"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t104",
@@ -5248,7 +5298,9 @@
       "001-252903"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t131",
@@ -5309,7 +5361,9 @@
       "92cbfa5ddc"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t134",
@@ -5382,7 +5436,9 @@
       "fd8985ece2"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t137",
@@ -5477,7 +5533,9 @@
       "001-253442"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t140",
@@ -5490,7 +5548,9 @@
    "kayitlar": [
     "3a5714d75c"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t141",
@@ -5503,7 +5563,9 @@
    "kayitlar": [
     "b637ea5a8e"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t142",
@@ -5516,7 +5578,9 @@
    "kayitlar": [
     "c353aa5f7d"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t143",
@@ -5529,7 +5593,9 @@
    "kayitlar": [
     "fd3d9920fa"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t144",
@@ -7370,7 +7436,7 @@
    "neden": "t24 Avrupa Konseyi'nin 'somut adım' talebini izliyor; 13 Kasım tarihli ret kararı bu talebin iç yargıdaki karşılığının ne olduğunu gösteren ayrı bir usul adımı ve izlenmesi gereken kendi seyri var.",
    "acildi": "2026-11-15",
    "durum": "açık",
-   "son_hareket": "2026-11-17",
+   "son_hareket": "2026-12-09",
    "kayitlar": [
     "4305371730"
    ],
@@ -7387,6 +7453,13 @@
      "not": "İtirazın reddi gerekçesi kayıtta açıkça yer alıyor: derdest AYM başvurusu nedeniyle iç hukuk yollarının tüketilmediği. Kayıt, Büyük Daire'nin 25 Ağustos kararında bu argümanı AYM'deki gecikmeler ve önceki kararların uygulanmaması nedeniyle reddettiğini belirtiyor.",
      "kayitlar": [
       "e881ffd884"
+     ]
+    },
+    {
+     "gun": "2026-12-09",
+     "not": "İç hukuk retleri sonrasında yeni adım olarak HSK’ye inceleme ve Bakanlığa kararların kaldırılmasına yönelik usul talebi bildirildi [0999a584cf].",
+     "kayitlar": [
+      "0999a584cf"
      ]
     }
    ]
@@ -8372,11 +8445,20 @@
    "neden": "AYM'nin bireysel başvuru pratiği merkezin iç hukuk yolu ve icra dosyalarının doğrudan parçası; başkanlık değişiminin takvimi izlenmeli.",
    "acildi": "2026-11-30",
    "durum": "açık",
-   "son_hareket": "2026-11-30",
+   "son_hareket": "2026-12-09",
    "kayitlar": [
     "c9c4dfcffa"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-09",
+     "not": "Muhterem İnce’nin 9 Aralıkta başkan seçildiği iki haber kaydında bildirildi; resmî sonuç duyurusu ve devir tarihi doğrulanmadığından takip kapatılmadı [10cbcd240b][312b6f8604].",
+     "kayitlar": [
+      "10cbcd240b",
+      "312b6f8604"
+     ]
+    }
+   ]
   },
   {
    "id": "t267",
@@ -8537,11 +8619,19 @@
    "neden": "Sevkin gerçekleşmesi, bireysel risk taraması ve bağımsız koruma erişimi izlenecek.",
    "acildi": "2026-12-03",
    "durum": "açık",
-   "son_hareket": "2026-12-03",
+   "son_hareket": "2026-12-09",
    "kayitlar": [
     "44f502a4d6"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-09",
+     "not": "Af Örgütü, 7 Aralıkta ikinci sevk dalgasının başladığı haberlerini aktarıyor; yaklaşık 1.450 kişilik üç gemi sevki planı ile fiilî varış sayısı ayrılmalı [3deb9de2cf].",
+     "kayitlar": [
+      "3deb9de2cf"
+     ]
+    }
+   ]
   },
   {
    "id": "t279",
@@ -8620,8 +8710,47 @@
     "1dd676465a"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t285",
+   "baslik": "Korkmaz ve diğerleri (57385/22 ve diğerleri): kesinleşme ve eksik soruşturma yönlerinin giderilmesi",
+   "alan": "AİHM ve yaşam hakkı",
+   "neden": "8 Aralık kararında usul ihlali var; kesinleşme, olası sevk ve iç hukuk işlemleri izlenmeli [001-253948][d2f88c83e9].",
+   "acildi": "2026-12-09",
+   "durum": "açık",
+   "son_hareket": "2026-12-09",
+   "kayitlar": [
+    "d2f88c83e9"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t286",
+   "baslik": "Bekmezci ve diğerleri (6603/22, 34796/22): 8 Aralık kararının kesinleşme ve olası sevk seyri",
+   "alan": "Tutma koşulları ve sağlık",
+   "neden": "İhlal bulunmayan esas kararı ile kabul edilemezlik gerekçeleri farklı; Daire kararının sonraki usul durumu açık [001-253922][1609c5637e].",
+   "acildi": "2026-12-09",
+   "durum": "açık",
+   "son_hareket": "2026-12-09",
+   "kayitlar": [
+    "1609c5637e"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t287",
+   "baslik": "Belçika 9ter sağlık raporu modeli: 3 Mart 2027 öncesi başvuruların geçiş uygulaması",
+   "alan": "Belçika ve sağlık gerekçeli ikamet",
+   "neden": "Yeni ve eski formun kabul dönemleri ayrı; resmî metinle ve uygulama duyurularıyla teyit gerekli [73715abccc].",
+   "acildi": "2026-12-09",
+   "durum": "açık",
+   "son_hareket": "2026-12-09",
+   "kayitlar": [
+    "73715abccc"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-07T09:35+00:00",
- "acik": 214
+ "guncelleme": "2026-12-09T08:01+00:00",
+ "acik": 217
 }
