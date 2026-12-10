@@ -1,7 +1,38 @@
 {
- "guncelleme": "2026-12-10T07:45+00:00",
+ "guncelleme": "2026-12-10T16:19+00:00",
  "pencere_gun": 21,
  "belgeler": [
+  {
+   "itemid": "001-253937",
+   "ad": "CASE OF İNAM AND OTHERS v. TÜRKİYE",
+   "tur": "karar",
+   "tarih": "2026-12-10",
+   "maddeler": [
+    "3"
+   ],
+   "sonuc": "Violation of Article 3 - Prohibition of torture (Article 3 - Degrading treatment) (Substantive aspect)",
+   "basvuru": "15602/19;43511/19;40197/20;4650/21;6305/21",
+   "url": "https://hudoc.echr.coe.int/eng?i=001-253937",
+   "kaynak": "HUDOC / AİHM",
+   "kelime": 1058,
+   "giris": "CASE OF İNAM AND OTHERS v. TÜRKİYE (Applications nos. 15602/19 and 4 others – This judgment is final but it may be subject to editorial revision."
+  },
+  {
+   "itemid": "001-253938",
+   "ad": "CASE OF GİDEN v. TÜRKİYE",
+   "tur": "karar",
+   "tarih": "2026-12-10",
+   "maddeler": [
+    "6",
+    "6-1"
+   ],
+   "sonuc": "Violation of Article 6 - Right to a fair trial (Article 6 - Disciplinary proceedings;Article 6-1 - Access to court)",
+   "basvuru": "12935/20",
+   "url": "https://hudoc.echr.coe.int/eng?i=001-253938",
+   "kaynak": "HUDOC / AİHM",
+   "kelime": 1214,
+   "giris": "(Application no. 12935/20) This judgment is final but it may be subject to editorial revision. In the case of Giden v. Türkiye,"
+  },
   {
    "itemid": "001-253922",
    "ad": "CASE OF BEKMEZCİ AND OTHERS v. TÜRKİYE",
