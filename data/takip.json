@@ -2799,7 +2799,7 @@
    "neden": "Ulusoy hesabında engel kararı 21 Eylül, platform uygulaması 26 Eylül; karar ile uygulama arasındaki gecikme ve platformun rolü ayrı bir veri hattı oluşturuyor.",
    "acildi": "2026-09-27",
    "durum": "açık",
-   "son_hareket": "2026-12-10",
+   "son_hareket": "2026-12-12",
    "kayitlar": [
     "cbac04a267",
     "0148433813"
@@ -2979,6 +2979,14 @@
      "not": "Onlar TV engelleme kararı haber yayımlandığında henüz uygulanmamıştı; karar tarihi ile X’te fiilî engelleme zamanı ayrılmalı [5293ca665e].",
      "kayitlar": [
       "5293ca665e"
+     ]
+    },
+    {
+     "gun": "2026-12-12",
+     "not": "Ajansa Welat hesabında yeni engelleme bildirimi var; karar numarası ve platform uygulama saati açıklanmıyor. Milletvekili hesaplarına ilişkin haberde Saki için kararın henüz uygulanmadığı belirtiliyor; yıl içi kaldırmalar yeni Aralık işlemi sayılmadı [5ec32c8ae5] [42a7a4403b].",
+     "kayitlar": [
+      "5ec32c8ae5",
+      "42a7a4403b"
      ]
     }
    ]
@@ -4007,7 +4015,7 @@
    "neden": "Avrupa Konseyi işkenceyi önleme organının tespitleri, hem AİHM md. 3 başvurularında hem de iade/iltica dosyalarında geri gönderme riski değerlendirmesinde dayanak oluşturur. Raporların tam metni ve hükümet yanıtı izlenmeli.",
    "acildi": "2026-10-09",
    "durum": "açık",
-   "son_hareket": "2026-11-05",
+   "son_hareket": "2026-12-12",
    "kayitlar": [
     "6ee08c8b19"
    ],
@@ -4024,6 +4032,13 @@
      "not": "AİHM'in Süleyman Kul ve İlhan Akıllı kararı, CPT raporlarında ele alınan uzun süreli tecrit ve cezaevinde ruh sağlığına erişim başlığıyla doğrudan örtüşüyor: karar, tek kişilik hücrede tutmanın disiplin cezası olarak değil cezaevi idaresi kararıyla uygulandığını ve tecrit ihtiyacının yeniden değerlendirilmediğini saptıyor.",
      "kayitlar": [
       "f415441a1e"
+     ]
+    },
+    {
+     "gun": "2026-12-12",
+     "not": "CPT’nin 10 Aralık kadın mahpus standardı tutma alternatifleri, doğum ve sağlık güvenceleri getiren yeni referans belge olarak incelendi. Bu, Türkiye ziyaret raporuna yeni bir hükümet yanıtı veya Türkiye hakkında yeni ihlal kararı değil [64f083d69d].",
+     "kayitlar": [
+      "64f083d69d"
      ]
     }
    ]
@@ -4147,7 +4162,7 @@
    "neden": "Seçilmiş görevlilerin görevden uzaklaştırılması ve kayyım atamaları, merkezin kayyım/el koyma dosyalarıyla aynı mekanizmayı kullanıyor; sayı tek kaynağa dayandığı için doğrulanması gerekiyor.",
    "acildi": "2026-10-10",
    "durum": "açık",
-   "son_hareket": "2026-12-11",
+   "son_hareket": "2026-12-12",
    "kayitlar": [
     "1768a5c012"
    ],
@@ -4241,6 +4256,13 @@
      "not": "Yeni rapor haberi Ağustos 2026 itibarıyla 36 tutuklama, 45 görevden uzaklaştırma ve 13 kayyım bildiriyor. Tarih ve kapsam farkı nedeniyle eski 40 CHP’li başkan sayısıyla doğrudan karşılaştırılmadı [afbc24b629].",
      "kayitlar": [
       "afbc24b629"
+     ]
+    },
+    {
+     "gun": "2026-12-12",
+     "not": "10 Aralıkta Ahmet Türk ve Sofya Alağaş’ın göreve iadesi, Türk’ün 11 Aralıkta belediyeye dönüşü bildirildi. Bu iki DEM dosyası önceki CHP toplamından düşülmedi; kayyım uygulamasının genel olarak sona erdiği sonucu yok [0fcdd86780].",
+     "kayitlar": [
+      "0fcdd86780"
      ]
     }
    ]
@@ -5877,7 +5899,9 @@
    "kayitlar": [
     "002b23d4f9"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t152",
@@ -6021,7 +6045,7 @@
    "neden": "Rapor, cezaevi sağlık erişimi dosyasına çocuklu anneler boyutunu ekliyor; merkezin CPT ve md. 3 argümanlarında kullanılabilecek yeni bir veri kümesi. Raporu yayımlayan kuruluşun adı kayıtta kesik, tam metnin görülmesi gerekiyor.",
    "acildi": "2026-10-29",
    "durum": "açık",
-   "son_hareket": "2026-11-29",
+   "son_hareket": "2026-12-12",
    "kayitlar": [
     "8a1da943ed"
    ],
@@ -6045,6 +6069,13 @@
      "not": "Solidarity with OTHERS, cezaevindeki kadınlara ilişkin serisinde 'Pregnant Women in Prisons – Esma Bozgeyik' başlıklı yeni bir dosya yayımladı. Kayıtta yalnızca başlık düzeyinde bilgi var; dosyanın içeriği, tutulma yeri ve sağlık erişimi ayrıntıları görünmüyor.",
      "kayitlar": [
       "b2c3287480"
+     ]
+    },
+    {
+     "gun": "2026-12-12",
+     "not": "Yeni CPT standardının §45’i, annenin bebeğinin dış uzman hekim ziyaretine rutin kelepçeleme olmaksızın refakat edebilmesini açıkça ele alıyor. Raporlanan somut ailelerde uygulamanın düzeldiği doğrulanmadı [64f083d69d].",
+     "kayitlar": [
+      "64f083d69d"
      ]
     }
    ]
@@ -6459,7 +6490,7 @@
    "neden": "Resmî kaynaklı bu sayılar, AİHM'deki Yalçınkaya grubu başvuru hacminin ve yeniden yargılama taleplerinin ölçeğini değerlendirmede referans oluşturuyor; dönemsel güncellemeleri izlenmeli.",
    "acildi": "2026-11-03",
    "durum": "açık",
-   "son_hareket": "2026-11-28",
+   "son_hareket": "2026-12-12",
    "kayitlar": [
     "9552dc6f13"
    ],
@@ -6535,6 +6566,13 @@
      "not": "Alman hükümetinin din özgürlüğü raporuna ilişkin aktarım, Adalet Bakanı Gürlek'in Temmuz 2026 rakamlarını yineliyor: 720.338 kişi hakkında işlem, 127.000'den fazla mahkûmiyet, 83.404 kişi hakkında derdest soruşturma/dava, 10.485 kişi cezaevinde [1718ea8110]. Rakamlar önceki brifinglerdeki düzeyle aynı; yeni bir resmî güncelleme yok.",
      "kayitlar": [
       "1718ea8110"
+     ]
+    },
+    {
+     "gun": "2026-12-12",
+     "not": "Hasan Demir yakalama haberi, Bakanlığa atıfla 1 Ocak–30 Kasım 2026 için 2.657 operasyon, 5.393 gözaltı, 1.434 tutuklama, 1.304 adli kontrol aktarıyor. Bu dönemsel kolluk serisi, takip başlığındaki yıllara yayılan Adalet Bakanlığı dava/mahkûmiyet toplamının yerine geçmez; seriler toplanmadı [28dcdf0e9b].",
+     "kayitlar": [
+      "28dcdf0e9b"
      ]
     }
    ]
@@ -8619,11 +8657,19 @@
    "neden": "Görevden uzaklaştırılmış belediye başkanlarına ilişkin tutuklama–kayyım zincirinde (t92) ilk kez istinaf onaması aşamasına geçilmiş bir dosya; kesinleşmenin görevden düşme sonuçları izlenmeli.",
    "acildi": "2026-12-01",
    "durum": "açık",
-   "son_hareket": "2026-12-01",
+   "son_hareket": "2026-12-12",
    "kayitlar": [
     "6d1221cd8e"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-12",
+     "not": "11 Aralık tarihli 10Haber, avukatların 8 Aralıkta mahkûmiyeti Yargıtay’a taşıdıklarını açıkladığını bildiriyor. Temyiz dilekçesi ve kayıt numarası görülmedi; göreve iade veya bozma kararı olarak değerlendirilmedi [46cf3b9538].",
+     "kayitlar": [
+      "46cf3b9538"
+     ]
+    }
+   ]
   },
   {
    "id": "t273",
@@ -8916,8 +8962,61 @@
     "6ad52bb5c9"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t295",
+   "baslik": "Cevheri Güven’e bilgi aktarma iddiasıyla 11 Aralıkta gözaltına alınan dokuz kişinin sevk ve isnat durumu",
+   "alan": "Gülen/KHK ve ifade özgürlüğü",
+   "neden": "Kişilerin kimliği, suç maddesi ve sevk sonuçları açıklanmıyor; Öncü işlemiyle örtüşme de doğrulanmış değil.",
+   "acildi": "2026-12-12",
+   "durum": "açık",
+   "son_hareket": "2026-12-12",
+   "kayitlar": [
+    "2cd8486aef",
+    "a60b984aa0"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t296",
+   "baslik": "Hasan Demir’in 11 Aralık yakalaması: infaz evrakı ve ters kelepçe uygulaması",
+   "alan": "Gülen/KHK dosyaları",
+   "neden": "Kesinleşmiş cezaya ilişkin infaz ile yeni tutuklama ayrımı ve görüntüdeki muamelenin koşulları belge üzerinden izlenmeli.",
+   "acildi": "2026-12-12",
+   "durum": "açık",
+   "son_hareket": "2026-12-12",
+   "kayitlar": [
+    "28dcdf0e9b"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t297",
+   "baslik": "Vadim Saburov’un Alanya’da yakalanması sonrası Türkiye’deki tutma ve iade süreci",
+   "alan": "INTERPOL ve iade",
+   "neden": "Yakalama bildirildi; bülten, ulusal karar ve tamamlanmış iade belgesi henüz görülmedi.",
+   "acildi": "2026-12-12",
+   "durum": "açık",
+   "son_hareket": "2026-12-12",
+   "kayitlar": [
+    "bc12cb319a"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t298",
+   "baslik": "Hasan Turgay Taş’ın 8 Aralık sonrası onkoloji ve biyopsiye erişimi",
+   "alan": "Mahpus sağlığı",
+   "neden": "Yeni rapordaki aile anlatımının sağlık kayıtları ve kurum yanıtıyla karşılaştırılması gerekiyor.",
+   "acildi": "2026-12-12",
+   "durum": "açık",
+   "son_hareket": "2026-12-12",
+   "kayitlar": [
+    "ea2f64dd01"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-11T07:53+00:00",
- "acik": 224
+ "guncelleme": "2026-12-12T07:55+00:00",
+ "acik": 228
 }
