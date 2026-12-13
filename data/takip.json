@@ -4162,7 +4162,7 @@
    "neden": "Seçilmiş görevlilerin görevden uzaklaştırılması ve kayyım atamaları, merkezin kayyım/el koyma dosyalarıyla aynı mekanizmayı kullanıyor; sayı tek kaynağa dayandığı için doğrulanması gerekiyor.",
    "acildi": "2026-10-10",
    "durum": "açık",
-   "son_hareket": "2026-12-12",
+   "son_hareket": "2026-12-13",
    "kayitlar": [
     "1768a5c012"
    ],
@@ -4263,6 +4263,13 @@
      "not": "10 Aralıkta Ahmet Türk ve Sofya Alağaş’ın göreve iadesi, Türk’ün 11 Aralıkta belediyeye dönüşü bildirildi. Bu iki DEM dosyası önceki CHP toplamından düşülmedi; kayyım uygulamasının genel olarak sona erdiği sonucu yok [0fcdd86780].",
      "kayitlar": [
       "0fcdd86780"
+     ]
+    },
+    {
+     "gun": "2026-12-13",
+     "not": "12 Aralık Bakan açıklaması aktarımında iki göreve iade sonrasında 8 DEM ve 3 CHP belediyesinde kayyım yönetimi kaldığı belirtiliyor. Yeni iade yalnız olasılık; bütün tutuklu belediye başkanlarının sayısı değil [a0de2b5b2f].",
+     "kayitlar": [
+      "a0de2b5b2f"
      ]
     }
    ]
@@ -5914,7 +5921,9 @@
    "kayitlar": [
     "8f5b62807e"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t153",
@@ -5927,7 +5936,9 @@
    "kayitlar": [
     "4e53c1dfe9"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t154",
@@ -5961,7 +5972,9 @@
    "kayitlar": [
     "868b1b7a77"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t156",
@@ -7856,7 +7869,7 @@
    "neden": "Lawyers for Lawyers ve imzacı kuruluşlar gözaltıları kınayıp serbest bırakılma çağrısı yaptı; mesleki faaliyet nedeniyle avukat gözaltısı merkezin avukat hakları dosyalarıyla doğrudan bağlantılı. Gözaltıların isnadı ve sevk sonuçları kayıtlarda yok.",
    "acildi": "2026-11-19",
    "durum": "açık",
-   "son_hareket": "2026-12-01",
+   "son_hareket": "2026-12-13",
    "kayitlar": [
     "4117b4c935"
    ],
@@ -7889,6 +7902,13 @@
      "not": "17-19 Kasım İzmir operasyonunda gözaltına alınan ÇHD'li avukatlardan Erdoğan Akdoğdu hakkındaki kesin tahliye kararı, savcılık itirazı üzerine 30 Kasım'da iptal edildi ve yeniden yakalama kararı verildi; tahliyeyi veren hâkim İzmir 16. Asliye Ceza Mahkemesi'nden ayrılmış, itirazı 53. Asliye Ceza hâkimi karara bağlamıştır. Cankan, Özdemir ve Çetin'in itirazları reddedildi, üçü tutuklu. Ankara Barosu 30 Kasım'da kanunda öngörülmeyen usulle kesin tahliye kararının kaldırılmasını eleştiren açıklama yaptı.",
      "kayitlar": [
       "ad5a309c35"
+     ]
+    },
+    {
+     "gun": "2026-12-13",
+     "not": "ETHA’nın 11 Aralık haberi Yemen Cankan’ın tahliyesini bildiriyor; diğer üç avukat için incelemenin sürdüğü belirtiliyor. Operasyonun tamamı kapanmış sayılmadı [5ff8801d51].",
+     "kayitlar": [
+      "5ff8801d51"
      ]
     }
    ]
@@ -9010,13 +9030,49 @@
    "neden": "Yeni rapordaki aile anlatımının sağlık kayıtları ve kurum yanıtıyla karşılaştırılması gerekiyor.",
    "acildi": "2026-12-12",
    "durum": "açık",
-   "son_hareket": "2026-12-12",
+   "son_hareket": "2026-12-13",
    "kayitlar": [
     "ea2f64dd01"
+   ],
+   "gelismeler": [
+    {
+     "gun": "2026-12-13",
+     "not": "11 Aralık MA haberi Taş’ın tahliyesini, MA kaynaklı İlke TV metni altı aylık infaz ertelemesini bildiriyor. Bu bilgi dünkü notta eksikti ve bugün güncellendi; karar aslı ve tedavi kayıtları görülmediği için takip açık [9bd03373ed] [b85c0d211c].",
+     "kayitlar": [
+      "9bd03373ed",
+      "b85c0d211c"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t299",
+   "baslik": "Müslüm Koyun’un 12–13 Aralık gözaltı ve salıverilmesi: yakalama, tebligat ve eski davanın seyri",
+   "alan": "İfade ve basın özgürlüğü",
+   "neden": "Salıverme bildirildi; 2024 paylaşımıyla ilgili dava ve SEGBİS/tebligat iddialarının belgeleri görülmedi.",
+   "acildi": "2026-12-13",
+   "durum": "açık",
+   "son_hareket": "2026-12-13",
+   "kayitlar": [
+    "57e63bac69"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t300",
+   "baslik": "12128 sayılı malvarlığı dondurma listesi değişikliğinin özgün eki ve kimlik güncellemeleri",
+   "alan": "Yaptırım listeleri",
+   "neden": "İkincil değerlendirme bilgi güncellemesi diyor; özgün PDF ve kişi bazında değişiklik dökümü alınamadı.",
+   "acildi": "2026-12-13",
+   "durum": "açık",
+   "son_hareket": "2026-12-13",
+   "kayitlar": [
+    "f05d4e59b2",
+    "b2bbd9fc5c"
    ],
    "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-12T07:55+00:00",
- "acik": 228
+ "guncelleme": "2026-12-13T14:14+00:00",
+ "acik": 230
 }
