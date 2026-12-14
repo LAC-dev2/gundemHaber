@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T07:53+00:00",
+ "guncelleme": "2026-12-14T16:47+00:00",
  "pencere_gun": 21,
  "belgeler": [
   {
@@ -74,30 +74,20 @@
    "giris": "CASE OF BARIŞ KARABULUT v. TÜRKİYE (Application no. 49012/21) This judgment is final but it may be subject to editorial revision."
   },
   {
-   "itemid": "001-253649",
-   "ad": "CASE OF ÖZAKÇA AND GÜLMEN v. TÜRKİYE",
-   "tur": "karar",
-   "tarih": "2026-11-24",
+   "itemid": "001-254220",
+   "ad": "NAYIR v. TÜRKİYE",
+   "tur": "komisyon",
+   "tarih": "2026-11-26",
    "maddeler": [
-    "35",
-    "35-2-b",
-    "35-3-a",
     "2",
-    "2-1",
-    "3",
-    "5",
-    "5-1",
-    "5-3",
-    "41",
-    "15",
-    "15-1"
+    "2-1"
    ],
-   "sonuc": "Preliminary objection dismissed (Art. 35) Admissibility criteria;(Art. 35-2-b) Matter already submitted to another international procedure;Remainder inadmissible (Art. 35) Admissibility criteria;(Art. 35-3-a) Manifestly ill-founded;No violation of Article 2 - Right to life (Article 2 - Positive obligations;Article 2-1 - Life) (Substantive aspect);No violation of Article 3 - Prohibition of torture (Article 3 - Degrading treatment;Inhuman treatment;Positive obligations) (Substantive aspect);No violation of Article 2 - Right to life (Article 2 - Positive obligations;Article 2-1 - Life) (Substantive aspect);No violation of Article 3 - Prohibition of torture (Article 3 - Degrading treatment;Inhuman treatment;Positive obligations) (Substantive aspect);Violation of Article 3 - Prohibition of torture (Article 3 - Degrading treatment;Inhuman treatment) (Substantive aspect);Violation of Article 5 - Right to liberty and security (Article 5-1 - Lawful arrest or detention);Violation of Article 5 - Right to liberty and security (Article 5-3 - Reasonableness of pre-trial detention);Non-pecuniary damage - award (Article 41 - Non-pecuniary damage;Just satisfaction)",
-   "basvuru": "45940/17;46171/17",
-   "url": "https://hudoc.echr.coe.int/eng?i=001-253649",
+   "sonuc": "Communicated",
+   "basvuru": "10746/26",
+   "url": "https://hudoc.echr.coe.int/eng?i=001-254220",
    "kaynak": "HUDOC / AİHM",
-   "kelime": 38425,
-   "giris": "CASE OF ÖZAKÇA AND GÜLMEN v. TÜRKİYE (Applications nos. 45940/17 and 46171/17) Art 2 and Art 3 (substantive) • Positive obligations • Adequate medical assistance and care provided to both applicants in pre-trial detention while on hunger strike in protest against their dismissals from the civil service in the aftermath of the coup attempt of 15 July 2016 • Sufficient efforts made in the prison and"
+   "kelime": 1327,
+   "giris": "Publié le 14 décembre 2026 Requête no 10746/26 Behiye NAYIR contre la Türkiye introduite le 11 février 2026 communiquée le 26 novembre 2026 La requête concerne les circonstances dans lesquelles Pakize Nayır, fille de la requérante, est décédée."
   }
  ]
 }
