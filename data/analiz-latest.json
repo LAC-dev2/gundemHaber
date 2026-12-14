@@ -1,125 +1,131 @@
 {
- "baslik": "Hasan Turgay Taş’ın infaz ertelemesi ve tahliyesiyle sağlık takibi yeni aşamaya geçti",
- "brifing": "Yaklaşık 30 saatlik pencere taraması, seçki dışındaki açık dosya kontrolleriyle tamamlandı. Dünkü Taş notunda eksik kalan 11 Aralık tahliye haberi bugün tespit edildi; altı aylık infaz ertelemesi bildiriliyor, fakat tedavinin başladığı doğrulanmıyor [9bd03373ed] [b85c0d211c]. İzmir’de avukat Yemen Cankan’ın 11 Aralık tahliyesi ve gazeteci Müslüm Koyun’un 13 Aralık salıverilmesi farklı dosyalardaki usul değişiklikleri [5ff8801d51] [57e63bac69]. Kayyım uygulamasında yeni iadeler henüz olasılık düzeyinde; 12128 sayılı malvarlığı dondurma listesi değişikliğinin özgün ekine ise erişilemedi [a0de2b5b2f] [b2bbd9fc5c]. İnceleme 51 kayıt ve beş önceki AİHM belgesiyle sınırlı; 228 açık takipte hareket yok ifadesi yalnızca incelenen kaynaklarda yeni bilgi bulunmadığını gösteriyor.",
+ "baslik": "Onlar TV’nin hesap engellerine iki itiraz; kararın kapsamı somutlaştı",
+ "brifing": "Yaklaşık 18 saatlik pencerede Onlar TV’nin 11 Aralık itirazları ve YouTube kararının numarası ilk kez bu brifinge işlendi [4c69cbf107]. Amnesty’nin yeni araştırması, casus yazılım tedarikindeki şirket bağlantılarını inceliyor; kod benzerliği ile belirli bir işlemin tedarikçisi aynı kesinlikte saptanamıyor [d0b9f98671]. Ezgi Önalan’ın 22 Aralık duruşması öncesi mesleki faaliyetlerin delilleştirilmesi iddiası ayrıca izlemeye alındı [b927c06219]. İnceleme 39 kayıt, önceki beş AİHM belgesi ve hedefli aramalarla sınırlı; 16 kaynakta tarama hatası var ve 230 açık takip için hareket yok ifadesi yalnızca incelenen kaynaklarda yeni bilgi bulunmadığını gösteriyor.",
  "one_cikanlar": [
   {
-   "baslik": "Taş: Dünkü değerlendirmeye tarihli düzeltme; 11 Aralıkta tahliye bildirildi",
-   "alan": "Mahpus sağlığı",
-   "neden_onemli": "12 Aralık brifingi, 8 Aralık sonrasındaki tedavi durumunu açık bırakmıştı. Bugün bulunan MA haberi, Hasan Turgay Taş’ın 11 Aralıkta infaz ertelemesiyle Sincan’dan çıktığını bildiriyor; geçmiş analiz değiştirilmeden eksik bilgi bu brifingde güncelleniyor [9bd03373ed].",
-   "yenilik": "Düne göre yenilik: 11 Aralık tahliye haberi ve altı aylık erteleme bilgisi bugün kaynak kontrolüne eklendi; olay 13 Aralıkta gerçekleşmiş gibi sunulmadı.",
-   "ayrintilar": [
-    "MA, Taş’ın cezaevi çıkışında ailesi ve dernek temsilcilerince karşılandığını bildiriyor [9bd03373ed].",
-    "İlke TV’nin MA kaynaklı güncellenmiş haberinde erteleme süresi altı ay; bu yayın bağımsız ikinci teyit sayılmadı [b85c0d211c].",
-    "Haberler: https://mezopotamyaajansi.com/tum-haberler/content/view/331734 ve https://ilketv.com.tr/kanser-hastasi-tutuklu-hasan-turgay-tas-icin-infaz-erteleme-karari/"
-   ],
-   "mekanizma": "Sağlık nedeniyle infazın ertelenmesi",
-   "karsi_okuma": "Kararın aslı, koşulları ve güncel tıbbi kayıtlar yok. Tahliye, mahkûmiyetin kaldırılması veya tedavinin tamamlanması değildir; t298 açık tutuldu.",
-   "kayitlar": [
-    "9bd03373ed",
-    "b85c0d211c"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "İzmir: Avukat Yemen Cankan’ın tahliyesi bildirildi",
-   "alan": "Avukat hakları",
-   "neden_onemli": "ETHA, 17 Kasım İzmir operasyonu sonrasında tutuklanan ÇHD üyesi Yemen Cankan’ın 11 Aralıkta tahliye edildiğini bildiriyor [5ff8801d51]. t230 için yeni bulunan kişi bazında sonuç, aynı operasyonun tamamının sona erdiği anlamına gelmiyor.",
-   "yenilik": "İlk kez: 11 Aralık tarihli tahliye haberi bugün açık dosya kontrolünde bulundu.",
-   "ayrintilar": [
-    "Kaynak, diğer üç avukatın dosyalarının hâlâ incelendiğini belirtiyor [5ff8801d51].",
-    "Haber: https://etha57.com/haber/izmir-de-tutuklanan-4-avukattan-1-i-tahliye-edildi-1796997064850"
-   ],
-   "mekanizma": "Tutukluluk incelemesi ve tahliye",
-   "karsi_okuma": "Gerekçeli karar, olası adli kontrol ve diğer kişilerin sonuçları açıklanmıyor. Erdoğan Akdoğdu dosyasındaki hâkim değişikliği meselesinin çözüldüğü varsayılmadı.",
-   "kayitlar": [
-    "5ff8801d51"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Müslüm Koyun ifade sonrası serbest; eski dosyadaki yakalama işlemi gündemde",
+   "baslik": "Onlar TV: Hesabın tamamına engel gerekçesi ve iki itiraz bilgisi",
    "alan": "İfade ve basın özgürlüğü",
-   "neden_onemli": "ETHA, muhabiri Müslüm Koyun’un 12 Aralıkta Ankara’da haber takibinin ardından gözaltına alınıp 13 Aralıkta ifade sonrası salıverildiğini bildiriyor [57e63bac69]. Kaynak, işlemi 2024 karikatür paylaşımına ilişkin davaya bağlıyor; mitingi izlemenin tek başına gözaltı gerekçesi olduğu sonucu çıkarılmadı.",
-   "yenilik": "İlk kez: 12 Aralık gözaltısının ardından 13 Aralık salıverme ve eski davaya ilişkin açıklama.",
+   "neden_onemli": "MLSA’nın yeni bülteni, Ankara 2. Sulh Ceza Hâkimliğinin dört YouTube yayını ve iki X paylaşımından hareketle bütün hesapları engellediğini aktarıyor [4c69cbf107]. İçerik bazındaki isnatla gelecekteki yayınları da kapsayan tedbirin orantılılığı itirazın merkezinde.",
+   "yenilik": "Düne göre yenilik: 9 Aralık YouTube kararının 2026/17215 numarası ve 11 Aralıkta duyurulan iki itiraz bugün kaynaklara eklendi; yeni karar tarihi değil.",
    "ayrintilar": [
-    "Haberde ilk duruşmaya SEGBİS arızası yüzünden katılım sağlanamadığı ve yakalama kararının tebliğ edilmediği ileri sürülüyor [57e63bac69].",
-    "Haber: https://etha57.com/haber/muhabirimiz-muslum-koyun-serbest-birakildi-1797164254672"
+    "Soruşturma TCK 217/A; engelleme dayanağı 5651 md. 8/A. X kararının numarası açıklanmıyor [4c69cbf107].",
+    "11 Aralık itiraz açıklaması ayrıca şu haberde aktarılıyor: https://mansethaber.com/news/onlar-tvnin-erisim-engeli-kararina-itiraz-edildi [a844a01e07]."
    ],
-   "mekanizma": "Yakalama, duruşmaya katılım ve tebligat",
-   "karsi_okuma": "Yakalama kararı ve duruşma tutanağı görülmedi. Kaynak gazetecinin çalıştığı kurum; salıverme beraat veya davanın düşmesi değildir. İskender Koyun’un AYM dosyasıyla aynı kişi/dava sayılmadı.",
+   "mekanizma": "TCK 217/A; 5651 md. 8/A; erişim engeline itiraz",
+   "karsi_okuma": "Karar ve itiraz dilekçelerinin asılları görülmedi. Bültenin 10 Aralıkta uygulanmadığı bilgisi, 14 Aralık erişim durumunu kanıtlamaz; itiraz sonucu yok.",
    "kayitlar": [
-    "57e63bac69"
+    "4c69cbf107",
+    "a844a01e07"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Çiftçi’nin yeni açıklaması: Kayyım yönetiminde 11 belediye, yeni iadeler olası",
-   "alan": "Seçilmişlerin görevden uzaklaştırılması",
-   "neden_onemli": "12 Aralık Iğdır açıklamasını aktaran haber, Türk ve Alağaş’ın dönüşünden sonra kayyım yönetiminde kalan belediyeleri 8 DEM ve 3 CHP olarak bildiriyor [a0de2b5b2f]. Bu, dünki iki göreve iade haberine yeni bir idari bilanço ve beklenti ekliyor.",
-   "yenilik": "Düne göre yenilik: Bakanın 12 Aralık açıklamasında kalan 11 belediye ve sürece bağlı yeni iadeler olasılığı aktarılıyor.",
+   "baslik": "Intellexa: Tedarik zincirinin teknik kanıtları ve isnat sınırları",
+   "alan": "Dijital sınıraşan baskı ve yaptırımlar",
+   "neden_onemli": "Amnesty Security Lab, mahkeme kayıtları, sektör tanıkları ve teknik izlerle Kryptos Logic’in 2021–2024 döneminde Intellexa’ya açık istismar araçları sağladığı sonucuna varıyor [d0b9f98671]. Dijital baskıda yalnız son kullanıcı değil tedarikçi bağlantısının da belgelenmesi bakımından yeni bir araştırma; kesinleşmiş sorumluluk hükmü değil.",
+   "yenilik": "İlk kez: 14 Aralık Hidden Exploits araştırması ve teknik brifingi; önceki telefon kırma teknolojisi veya üretken yapay zekâ dosyalarıyla aynı araç sayılmadı.",
    "ayrintilar": [
-    "Kaynak önceki 13 belediyeyi 10 DEM ve 3 CHP, iki iade sonrasını 8 DEM ve 3 CHP olarak veriyor [a0de2b5b2f].",
-    "Açıklama aktarımı: https://www.gazetekritik.com/siyaset/icisleri-bakani-ciftciden-igdirda-kayyim-aciklamasi-surecin-ilerlemesine-bagli-olarak-yeni-iadeler-olabilir/417632"
+    "Temmuz 2023 ABD Ticaret Bakanlığı Entity List kaydı ile Mart 2024 Hazine yaptırımları ayrı işlemler. Şirket, Hazine yaptırımını öğrendikten sonra ilişkiyi kestiğini belirtiyor [0900d9d609].",
+    "2025 araçlarında önceki kodla bağlantı saptanıyor, fakat bunları kimin sağladığı belirlenemiyor [d0b9f98671].",
+    "PARS Defense bağlantısı raporda Google bulgularına dayanıyor; belirli bir Türkiye mağdurunun hedeflendiği sonucu çıkarılmadı [0900d9d609]."
    ],
-   "mekanizma": "Görevden uzaklaştırma ve göreve iade",
-   "karsi_okuma": "Yeni isimli bir iade kararı veya takvim yok. Bu sayı bütün tutuklu/uzaklaştırılan başkanların sayısı değil; eski 40 CHP başkanı istatistiğiyle aynı ölçüm değil. Özer hakkında yeni karar saptanmadı.",
+   "mekanizma": "Ticari gözetim; ihracat kontrolü ve yaptırım denetimi",
+   "karsi_okuma": "Kryptos Logic casus yazılım sattığı nitelemesine itiraz ediyor; Claritas/Q Insight, Intellexa ile bilerek tedarik veya iş ilişkisini reddediyor. Teknik rapor da açık istismar kodunu casus yazılımdan ayırıyor; 2025 tedarikçisi belirsiz [d0b9f98671].",
    "kayitlar": [
-    "a0de2b5b2f"
+    "d0b9f98671",
+    "0900d9d609"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "12128 sayılı karar: Dondurma listesindeki kimlik bilgileri güncelleniyor",
-   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
-   "neden_onemli": "13 Aralık Resmî Gazete fihristi 12128 sayılı kararı gösteriyor; hukuk bürosunun erişilebilen indekslenmiş değerlendirmesi, değişikliği 2013/5428 eki (1) listesinin DEAŞ/El-Kaide bağlantılı gerçek kişiler bölümündeki bilgi güncellemesi olarak açıklıyor [f05d4e59b2] [b2bbd9fc5c]. Kimlik kaydı güncellemesi ile yeni dondurma/çözme işlemi ayrılmalı.",
-   "yenilik": "İlk kez: 13 Aralık yayımındaki 12128 sayılı karar tespit edildi; özgün PDF ve ek tablo alınamadı.",
+   "baslik": "Ezgi Önalan: Mesleki temasların delil gösterildiği iddiası; 22 Aralık duruşması",
+   "alan": "Avukat hakları",
+   "neden_onemli": "MLSA bülteni, tutuklu avukat Önalan’ın ilk duruşmasını 22 Aralık olarak bildiriyor; dosya masrafları, 350 liralık kahvaltı ödemesi ve gazetecilerle görüşmelerin delil olarak kullanıldığını aktarıyor [b927c06219]. Mesleki faaliyet ile isnat arasındaki bağ, iddianame ve duruşma tutanağı üzerinden izlenecek.",
+   "yenilik": "İlk kez: Önceki tarihli tutukluluk dosyası, bugün gelen bültenle takibe alındı; 14 Aralıkta yeni tutuklama yok.",
    "ayrintilar": [
-    "İkincil değerlendirme 6415 sayılı Kanun md. 5 dayanağını ve yayımı izleyen 60 gün içinde Danıştay’da dava açılabileceği hükmünü aktarıyor [b2bbd9fc5c].",
-    "İndekslenmiş değerlendirme: https://www.sagiroglubayur.av.tr/resmi-gazete-2026-12-13.html"
+    "Evrensel’in indekslenmiş haberinde duruşma 22 Aralık 13.45, İstanbul 26. Ağır Ceza Mahkemesi: https://www.evrensel.net/haber/6013179/chd-istanbul-sube-baskani-ezgi-onalan-a-orgut-uyeligi-suclamasi-kahvalti-parasi-dosya-masraflari-ve-gazetecilerle-gorusmeleri-delil-sayildi/ [7cfebd0388]."
    ],
-   "mekanizma": "6415 md. 5; BM listelerinin ulusal uygulanması",
-   "karsi_okuma": "Özgün ek karşılaştırılamadığı için kişi adları, kimlik numaraları ve kesin değişiklik dökümü doğrulanmış sayılmadı. Belirli bir kişiye yönelik yeni yaptırım, kaldırma veya başvuru süresi hesabı yapılmadı.",
+   "mekanizma": "Tutukluluk denetimi; savunma ve avukatlık faaliyeti",
+   "karsi_okuma": "İddianamenin aslı görülmedi; isnadın tüm delilleri hakkında sonuç çıkarılamaz. 17 Kasım İzmir avukat operasyonu ayrı dosyadır.",
    "kayitlar": [
-    "f05d4e59b2",
-    "b2bbd9fc5c"
+    "b927c06219",
+    "7cfebd0388"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "Macaristan: Reformlara rağmen md. 7 denetimini sürdürme çağrısı",
+   "alan": "Belçika ve AB mevzuatı",
+   "neden_onemli": "HRW, yeni hükümetin reformlarını kabul etmekle birlikte Avrupa Parlamentosunun 12 başlıktaki kaygılar giderilene kadar md. 7 denetimini korumasını istiyor [72942b13fb]. Reformun duyurulması ile uygulanmasının izlenmesi ayrımı, AB’nin hukukun üstünlüğü denetimi açısından önemli.",
+   "yenilik": "İlk kez: HRW’nin 14 Aralık çağrısı; denetimi kaldıran veya sürdüren yeni bir AB kararı olarak sunulmuyor.",
+   "ayrintilar": [
+    "Kaynak, genel olağanüstü tehlike rejiminin ve Egemenliği Koruma Ofisinin kaldırıldığını; kalan reformlarda süre ve uygulama kanıtı istediğini aktarıyor [72942b13fb]."
+   ],
+   "mekanizma": "AB Antlaşması md. 7",
+   "karsi_okuma": "Bu kayıt bir STK değerlendirmesi. AB kurumlarının nihai usul kararı veya bütün reformların tamamlandığı doğrulanmıyor.",
+   "kayitlar": [
+    "72942b13fb"
    ],
    "guven": "orta"
   }
  ],
  "alan_notlari": [
   {
-   "alan": "Gülen/KHK ve kaynakların güncelliği",
+   "alan": "Gülen/KHK",
    "durum": "olağan",
-   "not": "12 Aralık tarihli 1.434 tutuklama/5.393 gözaltı haberi, dün Hasan Demir haberinden incelenen 1 Ocak–30 Kasım Bakanlık bilançosunu tekrarlıyor; yeni toplam veya yeni operasyon değil [c0f244bd02]. SCF’nin Mehmet söyleşisi çocukluk, aile ayrılığı ve sürgün deneyimine ilişkin tek kişinin anlatımıdır; anonim kişinin hukuki dosyası doğrulanmış bir emsal veya tüm ailelere genellenebilir örneklem sayılamaz [63db3457a1].",
+   "not": "1.434 tutuklama ve 5.393 gözaltı haberi, önceki brifinglerdeki ocak-kasım bilançosunun yeniden yayımı; yeni operasyon toplamı değil. Hasan Demir hakkında yeni infaz işlemi veya 118 kişilik operasyonun kalan 27 kişisine ilişkin sonuç içermiyor [0898367b73].",
    "kayitlar": [
-    "c0f244bd02",
-    "63db3457a1"
+    "0898367b73"
    ]
   },
   {
-   "alan": "Belçika ve AB",
+   "alan": "Dijital sansür",
    "durum": "olağan",
-   "not": "Belçika haberleri hükümetin bütçe anlaşmazlığı nedeniyle istifasının kabulünü aktarıyor [afe03ddca2]. Bu kayıtlardan 9ter form geçişinin, iltica usullerinin veya diğer yürürlükteki düzenlemelerin değiştiği sonucu çıkarılmadı; erken seçim tarihi de kesinleşmiş kabul edilmedi.",
+   "not": "MLSA, MA ile Ajansa Welat X hesaplarının Kars 2026/4477 kararı sonrası Türkiye’de gizlendiğini aktarıyor; karar tarihi açıklanmıyor. Onlar TV’nin durumu bu hesaplarla aynı sayılmadı [4c69cbf107].",
    "kayitlar": [
-    "afe03ddca2"
+    "4c69cbf107"
    ]
   },
   {
-   "alan": "BM ve uluslararası yargı",
+   "alan": "Yargılama izlemesi",
    "durum": "olağan",
-   "not": "Gambiya–Myanmar hakkındaki yeni Opinio Juris yazıları kararın icrası ve üçüncü taraf olgu tespit raporlarını tartışan akademik değerlendirmeler; yeni bir UAD hükmü veya devletlerin uygulamaya geçtiğinin kanıtı değil [c1cc4090cc] [3f7447b21e]. HRW’nin 13 Aralık AB-Körfez görüşmesine yönelik çağrısı, toplantı sonucu veya kabul edilmiş yaptırım kararı yerine kullanılmadı [e1e2030b8a].",
+   "not": "MLSA’nın 47 kişi/11 dava/15 gazeteci bülteni, geçen haftanın duruşmalarını topluyor; HEVİ tahliyeleri, Gültekin’in HAGB hükmü ve Gürbüz’ün tahliyesi yeni sonuçlar olarak sayılmadı [b927c06219].",
    "kayitlar": [
-    "c1cc4090cc",
-    "3f7447b21e",
-    "e1e2030b8a"
+    "b927c06219"
    ]
   },
   {
-   "alan": "Kaynak denetimi ve kapsam",
+   "alan": "Avrupa’da toplantı hakkı",
    "durum": "olağan",
-   "not": "45 otomatik seçki kaydına altı hedefli kaynak eklendi; 228 açık takip, güncel seçki dışı akış ve ilgili dosya aramalarıyla kontrol edildi. Sağlık verisinde 15 kaynağın hata alanı dolu; kapsam eksiksiz değil. Eski HUDOC kararları bağlamda tutuldu; tarih etiketi yenilenen Yargı Harçları kaydı yeni mevzuat sayılmadı [673dd445f6].",
+   "not": "Amnesty, Portekiz’de 15 Ekim–1 Kasım arasındaki altı polis müdahalesini inceliyor; konut hareketine dayanarak en az 178 yaralı ve 99 gözaltı bildiriyor. Sağlık yardımının engellenmesi ve gazetecilere müdahale iddiaları bağımsız soruşturma çağrısına konu; yeni mahkeme kararı değil [addc57c3d4].",
    "kayitlar": [
-    "673dd445f6"
+    "addc57c3d4"
+   ]
+  },
+  {
+   "alan": "Sınıraşan siyasi faaliyetler",
+   "durum": "olağan",
+   "not": "Nordic Monitor, Perinçek ağının Londra ve Almanya’daki geçmiş kampanyalarını inceliyor. Haberin kendisi yabancı hükümetlerden finansman ve koordinasyonun kapsamını belirsiz bırakıyor; siyasi gösteri veya görüş yakınlığı tek başına hukuka aykırı sınıraşan baskı kanıtı sayılmadı [8b1fdefa71].",
+   "kayitlar": [
+    "8b1fdefa71"
+   ]
+  },
+  {
+   "alan": "Belçika ve AB kaynak kontrolü",
+   "durum": "olağan",
+   "not": "Jubel’in iki dilli kanun metinleri yazısı yorum niteliğinde; yeni kanun değil. Politico’nun Rusya yaptırım paketi için bugün onay beklentisi, gerçekleşmiş kabul kararı yerine kullanılmadı [0c02ab58df] [26dc99b3cf].",
+   "kayitlar": [
+    "0c02ab58df",
+    "26dc99b3cf"
+   ]
+  },
+  {
+   "alan": "Kaynak kapsamı",
+   "durum": "olağan",
+   "not": "36 otomatik seçkiye bir güncel Resmî Gazete özeti ve iki hedefli haber eklendi; 16 kaynağın hata alanı dolu. TBMM etiketiyle gelen Özal dönemi kitap başlığı kanun teklifi sayılmadı; 14 Aralık fihristinin kesik özeti tam mevzuat incelemesi yerine geçmez [28e1d7b9f0] [3e5932a004].",
+   "kayitlar": [
+    "28e1d7b9f0",
+    "3e5932a004"
    ]
   }
  ],
@@ -258,9 +264,11 @@
   },
   {
    "id": "t42",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "Onlar TV için 2026/17215 YouTube kararı ve 11 Aralık iki itiraz bilgisi eklendi; itiraz sonucu veya güncel uygulama doğrulanmadı [4c69cbf107].",
+   "kayitlar": [
+    "4c69cbf107"
+   ]
   },
   {
    "id": "t43",
@@ -276,9 +284,11 @@
   },
   {
    "id": "t47",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "MLSA, MA ve Ajansa Welat hesaplarının Kars 2026/4477 sonrası Türkiye’de gizlendiğini bildiriyor; önceki engel haberine karar numarası eklendi, yeni engel tarihi sayılmadı [4c69cbf107].",
+   "kayitlar": [
+    "4c69cbf107"
+   ]
   },
   {
    "id": "t56",
@@ -342,11 +352,9 @@
   },
   {
    "id": "t92",
-   "durum": "hareket var",
-   "not": "12 Aralık Bakan açıklaması aktarımında iki göreve iade sonrasında 8 DEM ve 3 CHP belediyesinde kayyım yönetimi kaldığı belirtiliyor. Yeni iade yalnız olasılık; bütün tutuklu belediye başkanlarının sayısı değil [a0de2b5b2f].",
-   "kayitlar": [
-    "a0de2b5b2f"
-   ]
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t94",
@@ -1082,11 +1090,9 @@
   },
   {
    "id": "t230",
-   "durum": "hareket var",
-   "not": "ETHA’nın 11 Aralık haberi Yemen Cankan’ın tahliyesini bildiriyor; diğer üç avukat için incelemenin sürdüğü belirtiliyor. Operasyonun tamamı kapanmış sayılmadı [5ff8801d51].",
-   "kayitlar": [
-    "5ff8801d51"
-   ]
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t231",
@@ -1492,30 +1498,40 @@
   },
   {
    "id": "t298",
-   "durum": "hareket var",
-   "not": "11 Aralık MA haberi Taş’ın tahliyesini, MA kaynaklı İlke TV metni altı aylık infaz ertelemesini bildiriyor. Bu bilgi dünkü notta eksikti ve bugün güncellendi; karar aslı ve tedavi kayıtları görülmediği için takip açık [9bd03373ed] [b85c0d211c].",
-   "kayitlar": [
-    "9bd03373ed",
-    "b85c0d211c"
-   ]
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t299",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t300",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   }
  ],
  "yeni_takip": [
   {
-   "baslik": "Müslüm Koyun’un 12–13 Aralık gözaltı ve salıverilmesi: yakalama, tebligat ve eski davanın seyri",
-   "alan": "İfade ve basın özgürlüğü",
-   "neden": "Salıverme bildirildi; 2024 paylaşımıyla ilgili dava ve SEGBİS/tebligat iddialarının belgeleri görülmedi.",
+   "baslik": "Intellexa’nın açık istismar aracı tedarik zinciri: Hidden Exploits bulguları ve resmî denetim adımları",
+   "alan": "Dijital sınıraşan baskı ve yaptırımlar",
+   "neden": "Teknik araştırma yayımlandı; şirket yanıtları ve 2025 tedarikçisi belirsizliğiyle birlikte resmî denetim seyri izlenecek.",
    "kayitlar": [
-    "57e63bac69"
+    "d0b9f98671",
+    "0900d9d609"
    ]
   },
   {
-   "baslik": "12128 sayılı malvarlığı dondurma listesi değişikliğinin özgün eki ve kimlik güncellemeleri",
-   "alan": "Yaptırım listeleri",
-   "neden": "İkincil değerlendirme bilgi güncellemesi diyor; özgün PDF ve kişi bazında değişiklik dökümü alınamadı.",
+   "baslik": "Ezgi Önalan’ın 22 Aralık 2026 ilk duruşması ve mesleki faaliyetlerin delil gösterilmesi",
+   "alan": "Avukat hakları",
+   "neden": "Tutukluluk ve mesleki delil iddiaları var; ilk duruşma sonucu ve özgün belgeler bekleniyor.",
    "kayitlar": [
-    "f05d4e59b2",
-    "b2bbd9fc5c"
+    "b927c06219",
+    "7cfebd0388"
    ]
   }
  ],
@@ -1528,8 +1544,8 @@
     "41"
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararı, HSK kararına karşı yargı yolu yokluğu nedeniyle md. 6/1 ihlali buldu. Başvurucuya 2.000 avro manevi tazminat üç ay içinde ödenecek. Önceki ihraç ile sonraki kınama iki ayrı idari işlem olarak değerlendirildi.",
-   "merkez_icin": "§§8–9, hâkimlik statüsündeki kişinin daha önce ihraç edilmiş olmasını sonraki disiplin uyuşmazlığının yargısal denetim dışı bırakılması için yeterli görmüyor. 13 Aralık paketinde önceki karar olarak kontrol edildi; yeni icra veya kesinleşme haberi bulunmadı.",
-   "haberle_fark": "Haberden değil doğrudan karardan değerlendirildi; otomatik metin çıkarımında görünmeyen 2.000 avro tutarı özgün HTML tablosundan doğrulandı."
+   "merkez_icin": "§§8–9, hâkimlik statüsündeki kişinin daha önce ihraç edilmiş olmasını sonraki disiplin uyuşmazlığının yargısal denetim dışı bırakılması için yeterli görmüyor. 14 Aralık paketinde önceki karar olarak kontrol edildi; yeni icra veya kesinleşme haberi bulunmadı.",
+   "haberle_fark": "Önceki brifinglerde özgün HUDOC tablosuyla doğrulanan tutarlar korundu; bugünkü seçkide yeni karşılaştırılabilir haber yok."
   },
   {
    "itemid": "001-253937",
@@ -1540,8 +1556,8 @@
     "41"
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararında beş başvurucu için md. 3 ihlali bulundu; 15602/19 ve 6305/21’in diğer dönem şikâyetleri kabul edilemez. Manevi tazminatlar sırasıyla İnam 1.000, Demirtaş 5.000, Avcı 1.000, Tekelioğlu 1.000, Tosuner 3.000 avro; Demirtaş ve Avcı için 250’şer avro gider. Ödeme süresi üç ay.",
-   "merkez_icin": "§9’daki kişi başına alan ve sürenin ağırlığı testi, ülke genelindeki kapasite istatistiğinden farklıdır. Karar başvurucuların tüm tutma dönemlerini kapsamaz. 13 Aralık paketinde önceki karar olarak kontrol edildi; yeni icra veya kesinleşme haberi bulunmadı.",
-   "haberle_fark": "Otomatik metin aktarımında tablo hücreleri eksikti; kişi bazında tutarlar özgün HUDOC HTML tablosuyla tamamlandı."
+   "merkez_icin": "§9’daki kişi başına alan ve sürenin ağırlığı testi, ülke genelindeki kapasite istatistiğinden farklıdır. Karar başvurucuların tüm tutma dönemlerini kapsamaz. 14 Aralık paketinde önceki karar olarak kontrol edildi; yeni icra veya kesinleşme haberi bulunmadı.",
+   "haberle_fark": "Önceki brifinglerde özgün HUDOC tablosuyla doğrulanan tutarlar korundu; bugünkü seçkide yeni karşılaştırılabilir haber yok."
   },
   {
    "itemid": "001-253922",
@@ -1555,7 +1571,7 @@
     "37"
    ],
    "ne_dedi": "8 Aralık 2026 kararında 6603/22 sayılı başvuruda md. 3 ihlali bulunmadı; eş ve kızların devam ehliyeti kabul edildi, oğul yönünden kayıt düşürüldü. 34796/22 sayılı başvuru kabul edilemez bulundu: ölümle bağlantı yeterince temellendirilmedi, bazı haklar yönünden başvuru ehliyeti yok ve sonradan eklenen dolaylı mağdur şikâyeti süresinde değil. Tazminat hükmedilmedi.",
-   "merkez_icin": "8 Aralık Bekmezci kararı önceki brifinglerde incelendi; bugünkü pakette bağlam belgesi olarak var. Yeni kesinleşme veya usul adımı saptanmadı; günün yeni kararı olarak sunulmadı. 13 Aralık paketinde önceki karar olarak kontrol edildi; yeni icra veya kesinleşme haberi bulunmadı.",
+   "merkez_icin": "8 Aralık Bekmezci kararı önceki brifinglerde incelendi; bugünkü pakette bağlam belgesi olarak var. Yeni kesinleşme veya usul adımı saptanmadı; günün yeni kararı olarak sunulmadı. 14 Aralık paketinde önceki karar olarak kontrol edildi; yeni icra veya kesinleşme haberi bulunmadı.",
    "haberle_fark": "Bugünkü seçkide bu karara ilişkin yeni karşılaştırılabilir haber yok."
   },
   {
@@ -1567,7 +1583,7 @@
     "5/4"
    ],
    "ne_dedi": "1 Aralık 2026 tarihli kararda md. 5/1 ve 5/3 ihlali bulundu; md. 5/4 şikâyetinin esasını ayrıca incelemeye gerek görülmedi. 4.000 avro manevi tazminat ve 1.000 avro gider için üç aylık ödeme süresi öngörüldü.",
-   "merkez_icin": "Makul şüphe ve devam eden tutukluluğun gerekçesi bakımından izleniyor; bugün yeni bir icra işlemi saptanmadı. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı. 13 Aralık paketinde önceki karar olarak kontrol edildi; yeni icra veya kesinleşme haberi bulunmadı.",
+   "merkez_icin": "Makul şüphe ve devam eden tutukluluğun gerekçesi bakımından izleniyor; bugün yeni bir icra işlemi saptanmadı. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı. 14 Aralık paketinde önceki karar olarak kontrol edildi; yeni icra veya kesinleşme haberi bulunmadı.",
    "haberle_fark": ""
   },
   {
@@ -1580,76 +1596,64 @@
     "5/3"
    ],
    "ne_dedi": "24 Kasım 2026 tarihli kararda iki başvurucu bakımından md. 5/1 ve 5/3 ihlali; Gülmen’in Numune Hastanesindeki koşulları bakımından md. 3 ihlali saptandı. Manevi tazminat Özakça için 12.500, Gülmen için 16.300 avro; ödeme süresi kesinleşmeden itibaren üç ay.",
-   "merkez_icin": "Cezaevi, cezaevi hastanesi ve sivil hastane koşulları tek sonuca indirgenmemeli. Bu brifingde yeni icra gelişmesi yok. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı. 13 Aralık paketinde önceki karar olarak kontrol edildi; yeni icra veya kesinleşme haberi bulunmadı.",
+   "merkez_icin": "Cezaevi, cezaevi hastanesi ve sivil hastane koşulları tek sonuca indirgenmemeli. Bu brifingde yeni icra gelişmesi yok. Bugünkü paketteki önceki karar metni yeniden karşılaştırıldı; yeni karar olarak sunulmadı. 14 Aralık paketinde önceki karar olarak kontrol edildi; yeni icra veya kesinleşme haberi bulunmadı.",
    "haberle_fark": ""
   }
  ],
  "kronoloji": [],
  "dosya_derinlesmesi": [],
  "izlenecekler": [
-  "Taş dosyasında altı aylık ertelemenin gerekçeli kararı, kesin başlangıç/bitiş kaydı ve onkolojik tedaviye fiilî erişim [b85c0d211c].",
-  "Yemen Cankan’ın tahliye koşulları ve diğer üç avukatın kişi bazında sonucu; Müslüm Koyun’un yakalama ve tebligat belgeleri ayrı dosyalarda [5ff8801d51] [57e63bac69].",
-  "Kayyımla yönetildiği belirtilen 11 belediyede isimli göreve iade işlemleri; genel açıklama veya siyasi çağrı işlem yerine geçmez [a0de2b5b2f].",
-  "12128 sayılı kararın özgün eki ve değişen kimlik kayıtları; özetlerden yeni dondurma veya listeden çıkarma sonucu üretilmemeli [f05d4e59b2] [b2bbd9fc5c].",
-  "Cevheri Güven’e bilgi aktarma iddiasıyla gözaltına alınan dokuz kişinin sevk sonuçları; mevcut haberlerde yeni tutuklama veya salıverilme sonucu bulunmadı [2cd8486aef]."
+  "Onlar TV itirazlarının sonucu ve güncel platform uygulaması; eski erişim durumunu bugüne taşımamak [4c69cbf107].",
+  "Önalan’ın 22 Aralık duruşması, iddianamenin aslı ve tutukluluk gerekçeleri [b927c06219].",
+  "Intellexa tedarik zincirinde düzenleyici veya yargısal işlem; araştırma yayımı henüz böyle bir işlem değil [d0b9f98671].",
+  "12128 sayılı kararın özgün eki; 13 Aralık fihristi kişi bazında değişiklikleri doğrulamaya yetmiyor [f05d4e59b2].",
+  "Macaristan hakkında AB Antlaşması md. 7 denetiminin devamına ilişkin resmî karar ve reformların uygulama verileri [72942b13fb]."
  ],
- "gun": "2026-12-13",
- "olusturma": "2026-12-13T14:14+00:00",
+ "gun": "2026-12-14",
+ "olusturma": "2026-12-14T07:59+00:00",
  "model": "Codex",
  "arka_uc": "codex-sohbet",
- "kayit_sayisi": 51,
+ "kayit_sayisi": 39,
  "kullanilan_kayitlar": [
+  "b927c06219",
+  "26dc99b3cf",
+  "8b1fdefa71",
+  "0898367b73",
   "63db3457a1",
   "f05d4e59b2",
-  "c0f244bd02",
-  "63e25b85da",
-  "c6cb391543",
-  "b1c4735232",
-  "4424c01bab",
-  "2f7ac98c68",
-  "2cd8486aef",
-  "0fcdd86780",
-  "e805f849e0",
-  "d175bc02fd",
-  "8483ac5914",
-  "ea2f64dd01",
-  "458aef36d9",
+  "4c69cbf107",
+  "01e816ecc4",
+  "0900d9d609",
+  "44fea0b0e5",
+  "8761b799ac",
+  "72942b13fb",
+  "b8c1258b64",
+  "addc57c3d4",
+  "54a1bd08bd",
+  "28e1d7b9f0",
+  "d0b9f98671",
+  "a2393ce10c",
+  "eec5861c76",
+  "abdeb86a57",
+  "0c02ab58df",
   "673dd445f6",
+  "7385f025c5",
   "1d3efbde9e",
   "c5f2bcfa9f",
   "9898b734c6",
   "29f741d2f0",
   "3e4f7aa84b",
-  "6a402db982",
-  "bcbfc8f88a",
   "32277da7b9",
   "72ad814d69",
   "afe03ddca2",
-  "61d3715456",
   "f9b11e4029",
   "c1cc4090cc",
   "85fb868692",
   "22480f59ce",
   "3f7447b21e",
-  "3b3eb52a78",
-  "b8449d8177",
-  "07bd828c4a",
-  "e1e2030b8a",
-  "f5570394ff",
-  "511e3e664d",
-  "b10f345720",
-  "d63ff06628",
-  "60d19fe8bd",
-  "6d9399a297",
-  "c333bf3642",
-  "9fcab7ad46",
-  "fc1e9fdee2",
-  "9bd03373ed",
-  "b85c0d211c",
-  "5ff8801d51",
-  "57e63bac69",
-  "a0de2b5b2f",
-  "b2bbd9fc5c"
+  "3e5932a004",
+  "a844a01e07",
+  "7cfebd0388"
  ],
  "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
  "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
@@ -1835,8 +1839,8 @@
    "baslik": "'Fon krizi' haberlerine millî güvenlik ve kamu düzeni gerekçesiyle uygulanan erişim engelleri",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-25",
-   "son_hareket": "2026-12-10",
-   "hareket_sayisi": 20
+   "son_hareket": "2026-12-14",
+   "hareket_sayisi": 21
   },
   {
    "id": "t43",
@@ -1859,8 +1863,8 @@
    "baslik": "Engellenen X hesaplarının X tarafından Türkiye'den 'görünmez kılınma' pratiğinin zamanlaması",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-09-27",
-   "son_hareket": "2026-12-12",
-   "hareket_sayisi": 24
+   "son_hareket": "2026-12-14",
+   "hareket_sayisi": 25
   },
   {
    "id": "t56",
@@ -3492,6 +3496,22 @@
    "alan": "Yaptırım listeleri",
    "acildi": "2026-12-13",
    "son_hareket": "2026-12-13",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t301",
+   "baslik": "Intellexa’nın açık istismar aracı tedarik zinciri: Hidden Exploits bulguları ve resmî denetim adımları",
+   "alan": "Dijital sınıraşan baskı ve yaptırımlar",
+   "acildi": "2026-12-14",
+   "son_hareket": "2026-12-14",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t302",
+   "baslik": "Ezgi Önalan’ın 22 Aralık 2026 ilk duruşması ve mesleki faaliyetlerin delil gösterilmesi",
+   "alan": "Avukat hakları",
+   "acildi": "2026-12-14",
+   "son_hareket": "2026-12-14",
    "hareket_sayisi": 0
   }
  ]

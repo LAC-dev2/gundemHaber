@@ -2504,7 +2504,7 @@
    "neden": "İFÖD, yatırım ve portföy yönetim şirketleri ile yönetici/ortaklarının tanınan isimlerle bağlantısına dair haberlerin engellendiğini bildirdi; engelin haber içeriğine yönelmesi, hesap engellerinden ayrı bir hat oluşturuyor.",
    "acildi": "2026-09-25",
    "durum": "açık",
-   "son_hareket": "2026-12-10",
+   "son_hareket": "2026-12-14",
    "kayitlar": [
     "b290622139"
    ],
@@ -2657,6 +2657,13 @@
      "kayitlar": [
       "5293ca665e"
      ]
+    },
+    {
+     "gun": "2026-12-14",
+     "not": "Onlar TV için 2026/17215 YouTube kararı ve 11 Aralık iki itiraz bilgisi eklendi; itiraz sonucu veya güncel uygulama doğrulanmadı [4c69cbf107].",
+     "kayitlar": [
+      "4c69cbf107"
+     ]
     }
    ]
   },
@@ -2799,7 +2806,7 @@
    "neden": "Ulusoy hesabında engel kararı 21 Eylül, platform uygulaması 26 Eylül; karar ile uygulama arasındaki gecikme ve platformun rolü ayrı bir veri hattı oluşturuyor.",
    "acildi": "2026-09-27",
    "durum": "açık",
-   "son_hareket": "2026-12-12",
+   "son_hareket": "2026-12-14",
    "kayitlar": [
     "cbac04a267",
     "0148433813"
@@ -2987,6 +2994,13 @@
      "kayitlar": [
       "5ec32c8ae5",
       "42a7a4403b"
+     ]
+    },
+    {
+     "gun": "2026-12-14",
+     "not": "MLSA, MA ve Ajansa Welat hesaplarının Kars 2026/4477 sonrası Türkiye’de gizlendiğini bildiriyor; önceki engel haberine karar numarası eklendi, yeni engel tarihi sayılmadı [4c69cbf107].",
+     "kayitlar": [
+      "4c69cbf107"
      ]
     }
    ]
@@ -5702,7 +5716,9 @@
       "e3bf8ff006"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t145",
@@ -6028,7 +6044,9 @@
    "kayitlar": [
     "15562d66b5"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t158",
@@ -9071,8 +9089,36 @@
     "b2bbd9fc5c"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t301",
+   "baslik": "Intellexa’nın açık istismar aracı tedarik zinciri: Hidden Exploits bulguları ve resmî denetim adımları",
+   "alan": "Dijital sınıraşan baskı ve yaptırımlar",
+   "neden": "Teknik araştırma yayımlandı; şirket yanıtları ve 2025 tedarikçisi belirsizliğiyle birlikte resmî denetim seyri izlenecek.",
+   "acildi": "2026-12-14",
+   "durum": "açık",
+   "son_hareket": "2026-12-14",
+   "kayitlar": [
+    "d0b9f98671",
+    "0900d9d609"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t302",
+   "baslik": "Ezgi Önalan’ın 22 Aralık 2026 ilk duruşması ve mesleki faaliyetlerin delil gösterilmesi",
+   "alan": "Avukat hakları",
+   "neden": "Tutukluluk ve mesleki delil iddiaları var; ilk duruşma sonucu ve özgün belgeler bekleniyor.",
+   "acildi": "2026-12-14",
+   "durum": "açık",
+   "son_hareket": "2026-12-14",
+   "kayitlar": [
+    "b927c06219",
+    "7cfebd0388"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-13T14:14+00:00",
- "acik": 230
+ "guncelleme": "2026-12-14T07:59+00:00",
+ "acik": 232
 }
