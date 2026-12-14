@@ -1059,6 +1059,10 @@
 "checked": "2026-12-14T18:17:48+00:00",
 "img": ""
 },
+"https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBOVE:2026:7598&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken": {
+"checked": "2026-12-14T20:26:39+00:00",
+"img": ""
+},
 "https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2026:15551&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken": {
 "checked": "2026-11-09T12:33:12+00:00",
 "img": ""
@@ -5137,6 +5141,10 @@
 },
 "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGxWeFB1MTloUm9qVENELWgtdTl4WVY5bmRBR05RNk9rZ1NaS3lIaTd1Yzl0QmF2WWRYbXd2clFCVDFKc0hVY1RvZjg1cWlydEk4NlIyNXFsbUJBbkJPR2xJX0ZES0M5UzZNOGZoLU41T2Y4T2tQb3drMDdsN0NPbUlCYXdEa1NZ?oc=5": {
 "checked": "2026-12-08T00:14:02+00:00",
+"img": ""
+},
+"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV2NGdU9GcXJ4UjEyVlBlOVQxLTRwQjQ2RFpNb1QxeEVoM3FJYkMxTUZ3MktjY3NWck1YNDIyTm5tQlh3YnQyeTlzSDRGWXpXa21CZDJyRjZsVHprSXBTZVZ1b3VlYnFCNXJiZ212Z01kZkVQbXhBcmtyTWMyZk1IS29wVVpqVlY1?oc=5": {
+"checked": "2026-12-14T20:26:39+00:00",
 "img": ""
 },
 "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1BWd3pRRmpFdWZOdFoyWlZvNkZoSEZMWHhRNTBFdTMzSDVqamdINkRIWmJtYjJBQ092VGMtcUlJdXRrWHg2SUFkbmZCZnJITWs2amsxTWtMN1BBelQ3SGZoWDg2ZkVIeFVRbV8xdEozbkZGNE9iTlF1Z24wSkNKSmRZc21mWkZ3blE?oc=5": {
@@ -9851,6 +9859,10 @@
 "checked": "2026-11-27T10:28:14+00:00",
 "img": ""
 },
+"https://www.europarl.europa.eu/news/en/press-room/20261123IPR49036/": {
+"checked": "2026-12-14T20:26:39+00:00",
+"img": ""
+},
 "https://www.europarl.europa.eu/news/en/press-room/20261123IPR49045/": {
 "checked": "2026-11-24T13:09:19+00:00",
 "img": ""
@@ -9935,8 +9947,16 @@
 "checked": "2026-12-14T16:46:21+00:00",
 "img": ""
 },
+"https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384/": {
+"checked": "2026-12-14T20:26:39+00:00",
+"img": ""
+},
 "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49389/": {
 "checked": "2026-12-14T18:17:48+00:00",
+"img": ""
+},
+"https://www.europarl.europa.eu/news/en/press-room/20261214IPR49398/": {
+"checked": "2026-12-14T20:26:39+00:00",
 "img": ""
 },
 "https://www.europol.europa.eu/media-press/newsroom/news/19-arrested-in-eur-153-million-fuel-fraud-crackdown": {
@@ -12782,6 +12802,10 @@
 "https://www.turkinfo.nl/hollanda-saglik-sigortasi-degistirme-2027/45535": {
 "checked": "2026-11-14T08:29:58+00:00",
 "img": "https://images.turkinfo.nl/media/2026/11/hollanda-saglik-sigortasi-degistirme-2027_6af810c3caf42_h.png"
+},
+"https://www.turkinfo.nl/hollanda-saglik-sigortasi-degistirme-2027/45830": {
+"checked": "2026-12-14T20:26:39+00:00",
+"img": "https://images.turkinfo.nl/media/2026/12/hollanda-saglik-sigortasi-degistirme-2027_6b204d8b0f80b_h.jpg"
 },
 "https://www.turkinfo.nl/hollanda-saglik-sigortasi-primleri-2027/45528": {
 "checked": "2026-11-13T09:00:37+00:00",
