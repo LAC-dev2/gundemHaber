@@ -6122,7 +6122,9 @@
    "kayitlar": [
     "f3f56c046f"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t161",
@@ -6156,7 +6158,9 @@
    "kayitlar": [
     "f3750c4c18"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t163",
@@ -6169,7 +6173,9 @@
    "kayitlar": [
     "812849c50f"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t164",
@@ -9117,8 +9123,63 @@
     "7cfebd0388"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t303",
+   "baslik": "Nayır v. Türkiye (10746/26): hükümet yanıtı ve Silopi ölümüne ilişkin ceza soruşturması",
+   "alan": "AİHM başvuruları",
+   "neden": "İletişim belgesi yeni yayımlandı; md. 2 ve 6/1 soruları ile soruşturma evrakı bekleniyor.",
+   "acildi": "2026-12-15",
+   "durum": "açık",
+   "son_hareket": "2026-12-15",
+   "kayitlar": [
+    "35f556d693"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t304",
+   "baslik": "Avcı, Babat ve Arslan: 17 Kasım takipsizliği sonrası dinleme kayıtlarının imhası",
+   "alan": "Basın özgürlüğü",
+   "neden": "Karar aslı ve imhanın gerçekleştiğine ilişkin belge görülmedi.",
+   "acildi": "2026-12-15",
+   "durum": "açık",
+   "son_hareket": "2026-12-15",
+   "kayitlar": [
+    "e5e6c0d8c9",
+    "42cf15dddf"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t305",
+   "baslik": "15 Aralık ameliyat soruşturması: 39 gözaltının sevki ve aranan beş kişinin durumu",
+   "alan": "Gözaltı ve kişi özgürlüğü",
+   "neden": "44 hedef ile 39 gözaltı ayrımı korunarak bireysel işlemler izlenecek.",
+   "acildi": "2026-12-15",
+   "durum": "açık",
+   "son_hareket": "2026-12-15",
+   "kayitlar": [
+    "726008deb6",
+    "9527dac54e"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t306",
+   "baslik": "15 Aralık arama yönetmeliği: özgün metin, dijital delil ve onay süreleri",
+   "alan": "Ceza usulü",
+   "neden": "Özgün metne erişim eksik; CMK ve önceki yönetmelikle karşılaştırma tamamlanmalı.",
+   "acildi": "2026-12-15",
+   "durum": "açık",
+   "son_hareket": "2026-12-15",
+   "kayitlar": [
+    "ab04380788",
+    "fd5945a91a"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-14T07:59+00:00",
- "acik": 232
+ "guncelleme": "2026-12-15T08:00+00:00",
+ "acik": 236
 }
