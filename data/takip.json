@@ -225,7 +225,7 @@
    "neden": "Derdest Türkiye dosyaları 2026'nın ilk sekiz ayında 18.464'ten 23.850'ye çıktı; artış Mahkeme'nin toplam net birikim artışından büyük. Grup dosyalarının işlem hızı icra dosyaları için belirleyici olacak.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-12-07",
+   "son_hareket": "2026-12-16",
    "kayitlar": [
     "d5c63e300b"
    ],
@@ -409,6 +409,13 @@
      "not": "1–3 Aralık icra denetimine ilişkin haber, yeniden açılan dosyalarla kesin beraatleri ayırıyor; sayılar 7 Ekim durumunu aktarıyor [4daa96db03].",
      "kayitlar": [
       "4daa96db03"
+     ]
+    },
+    {
+     "gun": "2026-12-16",
+     "not": "Küçük ve diğerleri, 30 başvurucunun ilk tutukluluğunda md.5/1 ihlalini saptayan yeni kesin karar olarak eklendi; güncel toplam derdest sayısı verilmedi ve Yalçınkaya mahkûmiyetleriyle karıştırılmadı [d65c10f485].",
+     "kayitlar": [
+      "d65c10f485"
      ]
     }
    ]
@@ -2686,7 +2693,9 @@
       "5018b66e45"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t44",
@@ -3236,7 +3245,9 @@
       "dc9d5f7ca0"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t57",
@@ -6188,7 +6199,9 @@
    "kayitlar": [
     "b586e2df07"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t165",
@@ -9178,8 +9191,60 @@
     "fd5945a91a"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t307",
+   "baslik": "Küçük ve diğerleri (41571/18 ve 29 başvuru): md.5/1 ihlalinin giderimi ve ödeme",
+   "alan": "AİHM kararlarının icrası",
+   "neden": "Kesin karar; 29 başvurucu için giderler dahil 5.000’er avro ve üç aylık ödeme süresi.",
+   "acildi": "2026-12-16",
+   "durum": "açık",
+   "son_hareket": "2026-12-16",
+   "kayitlar": [
+    "d65c10f485"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t308",
+   "baslik": "Filitoğlu (6127/24): yeniden yargılamada gerekçe ihlalinin giderimi",
+   "alan": "KHK ve adil yargılanma",
+   "neden": "AYM sonrası yeniden yargılama yetersiz bulundu; 1.500 avro ve sonraki iç hukuk işlemleri izlenecek.",
+   "acildi": "2026-12-16",
+   "durum": "açık",
+   "son_hareket": "2026-12-16",
+   "kayitlar": [
+    "0f984e2b84"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t309",
+   "baslik": "Tezel ve diğerleri (11228/20 ve 16 başvuru): yazışma sansürü ihlalinin giderimi",
+   "alan": "Mahpus hakları",
+   "neden": "Manevi tazminat yok; gider ödemeleri ve sansür kararlarına ilişkin giderim izlenecek.",
+   "acildi": "2026-12-16",
+   "durum": "açık",
+   "son_hareket": "2026-12-16",
+   "kayitlar": [
+    "f15eef1803"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t310",
+   "baslik": "Rümeysa Şanal’ın tutukluluğu ve Said Emin’in akciğer ameliyatına erişimi",
+   "alan": "Gülen/KHK ve çocuk hakları",
+   "neden": "Ameliyat takvimi ve bakım ihtiyacı haberle aktarılıyor; özgün sağlık belgeleri ve sonraki tutukluluk değerlendirmesi bekleniyor.",
+   "acildi": "2026-12-16",
+   "durum": "açık",
+   "son_hareket": "2026-12-16",
+   "kayitlar": [
+    "3d19e0e198"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-15T08:00+00:00",
- "acik": 236
+ "guncelleme": "2026-12-16T07:57+00:00",
+ "acik": 240
 }
