@@ -550,7 +550,7 @@
    "neden": "İç hukuk yolunun gerekçeli karar ve ifade özgürlüğü boyutunda ihlal bulması, aynı grup dosyalarda AİHM önündeki tükenme ve yeniden yargılama tartışmalarını etkiler.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-12-09",
+   "son_hareket": "2026-12-17",
    "kayitlar": [
     "f64bb53604",
     "1387ffbabe"
@@ -649,6 +649,13 @@
      "not": "İskender Koyun hakkında gerekçeli karar hakkı ihlali ve yeniden yargılama kararı haberle bildirildi; 6 Ekim kararının 8 Aralık yayımıdır [fdd61baff2].",
      "kayitlar": [
       "fdd61baff2"
+     ]
+    },
+    {
+     "gun": "2026-12-17",
+     "not": "Semih Çınar hakkında mülkiyet hakkı ihlali bildirildi. Özgün kararın gerekçesi teyit edilemedi. [fedfd29d8d]",
+     "kayitlar": [
+      "fedfd29d8d"
      ]
     }
    ]
@@ -7314,11 +7321,19 @@
    "neden": "Şüpheli ölüm soruşturmasını takip eden ailenin fiziksel tehditle caydırılması iddiası, md. 2 usul yükümlülüğü ve mağdur güvenliği başlığı altında izlenmesi gereken bir olgu. Saldırı hakkında soruşturma açılıp açılmadığı bilinmiyor.",
    "acildi": "2026-11-11",
    "durum": "açık",
-   "son_hareket": "2026-11-11",
+   "son_hareket": "2026-12-17",
    "kayitlar": [
     "dbe6fb6aec"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-17",
+     "not": "Bağlantılı dosyada dokuz yurt ve güvenlik görevlisi hakkında iddianame hazırlandı. Aileye yönelik tehdit iddiasında yeni bir adım bildirilmedi. [49b5958ed8]",
+     "kayitlar": [
+      "49b5958ed8"
+     ]
+    }
+   ]
   },
   {
    "id": "t204",
@@ -8415,11 +8430,19 @@
    "neden": "Dosya, KHK ihraçlarının idari mi cezai mi sayılacağı ve md. 15 derogasyonunun 'durumun gerektirdiği ölçüde' ölçütü üzerine doğrudan bir karar üretebilir; merkezin KHK dosyalarının tamamını ilgilendirir.",
    "acildi": "2026-11-26",
    "durum": "açık",
-   "son_hareket": "2026-11-26",
+   "son_hareket": "2026-12-17",
    "kayitlar": [
     "6780375d65"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-17",
+     "not": "Üç kuruluşun 14 Aralık tarihli ortak görüşü 16 Aralık’ta duyuruldu. Delile erişim ve kişisel gerekçenin yeterliliği tartışılıyor. [f18308c79d]",
+     "kayitlar": [
+      "f18308c79d"
+     ]
+    }
+   ]
   },
   {
    "id": "t255",
@@ -9243,8 +9266,34 @@
     "3d19e0e198"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t311",
+   "baslik": "Jaafar Ahmed Abdullah Salman’ın Lübnan’da tutulmasının dayanağı ve Bahreyn’e iade süreci",
+   "alan": "INTERPOL ve iade",
+   "neden": "INTERPOL yanıtı sonrası ulusal karar ve işkence riskinin incelenip incelenmediği belirsiz. [51ae7cea5c]",
+   "acildi": "2026-12-17",
+   "durum": "açık",
+   "son_hareket": "2026-12-17",
+   "kayitlar": [
+    "51ae7cea5c"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t312",
+   "baslik": "Hrant Dink cinayetinde iki rapora dayanan yeni soruşturma talebi",
+   "alan": "Yaşam hakkı ve basın",
+   "neden": "Savcılığın raporlar hakkında vereceği karar henüz bilinmiyor. [cf672d04f0]",
+   "acildi": "2026-12-17",
+   "durum": "açık",
+   "son_hareket": "2026-12-17",
+   "kayitlar": [
+    "cf672d04f0"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-16T07:57+00:00",
- "acik": 240
+ "guncelleme": "2026-12-17T07:58+00:00",
+ "acik": 242
 }
