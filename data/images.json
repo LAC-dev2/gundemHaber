@@ -1139,6 +1139,10 @@
 "checked": "2026-12-18T07:41:49+00:00",
 "img": ""
 },
+"https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBDHA:2026:37795&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken": {
+"checked": "2026-12-18T11:55:20+00:00",
+"img": ""
+},
 "https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBGEL:2026:9488&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken": {
 "checked": "2026-12-07T12:28:50+00:00",
 "img": ""
@@ -6467,6 +6471,10 @@
 "checked": "2026-11-23T22:20:45+00:00",
 "img": ""
 },
+"https://news.google.com/rss/articles/CBMixgFBVV95cUxQUFptdEgzaVVya0J1eHBJc3dNcm1IMGI3UnlBR1ZBRWF1WEJadkdyMWdOcVZKQ1hHQnQ3LWJxMGRYVGZwR2t4OVlBdkZjOVNRTHhKRDZRUkx1N0V2Nlk4WHcyUmxZWEdCcGJWYklmd3JYek5aWVZOZDU0QlJuZU40SHNCejd0UmFkV3NQVWo1ejRVSTlnM1ZLYlc2TlN4Ym9yY3ZDaWctUFRTeDBkc3BDTFVKQWM5XzZlTlpZQW5JN21vOEdZX3c?oc=5": {
+"checked": "2026-12-18T11:55:20+00:00",
+"img": ""
+},
 "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUNocjlTUU1NdjZDSjBLUXRBVGx3Q1Zwbzh6SXBQWE9sal9BLU5IZ0Z5M0htNW1Xa1lJSVVYVkJsT1VRZXNjM3duUGxDdDNYSU5XSy15SFZMWWpUNFBqOXNHQzRJelRkaFczSWNLV1ZpS3hqc2RkbUpkWjhYMDV4ZmZFQktFQVlnc0FDdy1yYVNXM3RaR3otNXBSVVU3M1VqdURWcENuRHJZcUE5Z1puSXFOUXZQejZMZ1FqMzc0OFJZT3RvRi04?oc=5": {
 "checked": "2026-11-30T18:13:33+00:00",
 "img": ""
@@ -7190,6 +7198,10 @@
 "https://rednoticemonitor.com/how-to-remove-a-chinese-red-notice/": {
 "checked": "2026-11-27T10:28:14+00:00",
 "img": "https://rednoticemonitor.com/wp-content/uploads/2026/11/how-to-remove-a-chinese-red-notice-featured-e1795772265436.png"
+},
+"https://rednoticemonitor.com/how-to-remove-a-russian-red-notice/": {
+"checked": "2026-12-18T11:55:20+00:00",
+"img": "https://rednoticemonitor.com/wp-content/uploads/2026/12/1.-Half-flag-half-emblem@2x-1024x538.png"
 },
 "https://rednoticemonitor.com/how-to-remove-an-indian-red-notice/": {
 "checked": "2026-12-16T15:44:53+00:00",
@@ -8258,6 +8270,10 @@
 "https://regtechanalyst.com/why-test-pipelines-are-a-hidden-data-breach-risk/": {
 "checked": "2026-11-18T19:12:19+00:00",
 "img": "https://regtechanalyst.com/wp-content/uploads/2026/11/Why-test-pipelines-are-a-hidden-data-breach-risk.jpg"
+},
+"https://regtechanalyst.com/why-trust-not-tech-is-the-real-barrier-to-scaling-ai/": {
+"checked": "2026-12-18T11:55:20+00:00",
+"img": "https://regtechanalyst.com/wp-content/uploads/2026/12/Trust-not-tech-is-the-barrier-to-scaling-AI-in-finance.jpg"
 },
 "https://regtechanalyst.com/why-video-calls-are-no-longer-proof-of-identity/": {
 "checked": "2026-11-04T11:51:45+00:00",
@@ -9443,6 +9459,10 @@
 "checked": "2026-12-08T15:11:37+00:00",
 "img": "https://verfassungsblog.de/wp-content/uploads/2025/10/feature_vb.png"
 },
+"https://verfassungsblog.de/please-mind-the-gap-between-the-rich-and-the-poor/": {
+"checked": "2026-12-18T11:55:20+00:00",
+"img": "https://verfassungsblog.de/wp-content/uploads/2025/10/feature_vb.png"
+},
 "https://verfassungsblog.de/polands-captured-judiciary-and-the-challenges-of-repair/": {
 "checked": "2026-11-16T10:28:05+00:00",
 "img": "https://verfassungsblog.de/wp-content/uploads/2025/10/feature_vb.png"
@@ -9493,6 +9513,10 @@
 },
 "https://verfassungsblog.de/the-court-giveth-and-the-court-taketh-away/": {
 "checked": "2026-12-15T21:07:56+00:00",
+"img": "https://verfassungsblog.de/wp-content/uploads/2025/10/feature_vb.png"
+},
+"https://verfassungsblog.de/the-courts-child/": {
+"checked": "2026-12-18T11:55:20+00:00",
 "img": "https://verfassungsblog.de/wp-content/uploads/2025/10/feature_vb.png"
 },
 "https://verfassungsblog.de/the-delegitimisation-of-the-arab-vote-in-israel/": {
@@ -11405,6 +11429,10 @@
 },
 "https://www.fca.org.uk/news/press-releases/fca-explore-quantum-computing-tackle-financial-crime": {
 "checked": "2026-11-05T10:08:50+00:00",
+"img": "https://www.fca.org.uk/sites/default/files/media/images/fca_social_share.jpg"
+},
+"https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data": {
+"checked": "2026-12-18T11:55:20+00:00",
 "img": "https://www.fca.org.uk/sites/default/files/media/images/fca_social_share.jpg"
 },
 "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation": {
@@ -14522,6 +14550,10 @@
 "https://www.turkinfo.nl/hollanda-trafik-yogunlugu-1000-kilometre/45631": {
 "checked": "2026-11-24T11:56:47+00:00",
 "img": "https://images.turkinfo.nl/media/2026/11/hollanda-trafik-yogunlugu-1000-kilometre_6b0540065c06c_h.png"
+},
+"https://www.turkinfo.nl/hollanda-tu-delft-siber-saldiri/45870": {
+"checked": "2026-12-18T11:55:20+00:00",
+"img": "https://images.turkinfo.nl/media/2026/12/post45870_6b2518c8daa0e_h.jpg"
 },
 "https://www.turkinfo.nl/hollanda-turkiye-yatirim-2026/45809": {
 "checked": "2026-12-12T16:24:52+00:00",
