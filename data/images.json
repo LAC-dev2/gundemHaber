@@ -1147,6 +1147,10 @@
 "checked": "2026-11-28T09:44:01+00:00",
 "img": ""
 },
+"https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBMNE:2026:10035&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken": {
+"checked": "2026-12-18T10:54:54+00:00",
+"img": ""
+},
 "https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBMNE:2026:7841&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken": {
 "checked": "2026-11-06T11:49:58+00:00",
 "img": ""
@@ -5191,6 +5195,10 @@
 "checked": "2026-12-06T09:48:55+00:00",
 "img": ""
 },
+"https://news.google.com/rss/articles/CBMibkFVX3lxTE02bDRJREdLSEluTGZmVHRTbWZnbGlKcUxqeHhMa3NyM05EcFRGb216U0lVOWI5dk95RENBRDM2SXZ5U0NicHUxcGFMVXlFYUxXLUc3N3VMWnN5WFRfS2pac1RWNmZrQ0JPZ3NONGln?oc=5": {
+"checked": "2026-12-18T10:54:54+00:00",
+"img": ""
+},
 "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CVTZQV3ZDU2VTWF8yUW14QTBndHRNQ1hHVnRZR3ZpcXVZZ2xfbkVRT21iY2Ntek5vZ0JrTXFwSGJJVERvak5IOW5KUElXdXAyN1lkOHBXb0xqMlRjMjdYVU1qRG5DejJNemJpdU53?oc=5": {
 "checked": "2026-11-04T08:31:44+00:00",
 "img": ""
@@ -7834,6 +7842,10 @@
 "https://regtechanalyst.com/nasdaq-bets-on-agentic-ai-to-cut-regulatory-reporting-toil/": {
 "checked": "2026-12-16T13:07:15+00:00",
 "img": "https://regtechanalyst.com/wp-content/uploads/2026/12/Nasdaq-AxiomSL-bets-on-agentic-AI-to-cut-reporting-time.jpg"
+},
+"https://regtechanalyst.com/ncinos-phased-ai-playbook-puts-governance-ahead-of-speed/": {
+"checked": "2026-12-18T10:54:54+00:00",
+"img": "https://regtechanalyst.com/wp-content/uploads/2026/12/Banks-tripled-AI-use-but-can-examiners-trust-it.jpg"
 },
 "https://regtechanalyst.com/njordium-bets-on-one-platform-to-tame-software-supply-chains/": {
 "checked": "2026-11-10T12:08:06+00:00",
@@ -11453,6 +11465,10 @@
 },
 "https://www.fca.org.uk/news/statements/fca-acts-protect-consumers-demands-disguised-remuneration-scheme-loan-repayments": {
 "checked": "2026-11-05T13:54:49+00:00",
+"img": "https://www.fca.org.uk/sites/default/files/media/images/fca_social_share.jpg"
+},
+"https://www.fca.org.uk/news/statements/fca-acts-support-consumers-affected-invalid-latent-defects-insurance": {
+"checked": "2026-12-18T10:54:54+00:00",
 "img": "https://www.fca.org.uk/sites/default/files/media/images/fca_social_share.jpg"
 },
 "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans": {
