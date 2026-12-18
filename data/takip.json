@@ -3737,7 +3737,9 @@
       "44e97e1221"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t75",
@@ -5927,7 +5929,9 @@
       "7b2742f642"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t151",
@@ -6094,7 +6098,7 @@
    "neden": "Rapor, cezaevi sağlık erişimi dosyasına çocuklu anneler boyutunu ekliyor; merkezin CPT ve md. 3 argümanlarında kullanılabilecek yeni bir veri kümesi. Raporu yayımlayan kuruluşun adı kayıtta kesik, tam metnin görülmesi gerekiyor.",
    "acildi": "2026-10-29",
    "durum": "açık",
-   "son_hareket": "2026-12-12",
+   "son_hareket": "2026-12-18",
    "kayitlar": [
     "8a1da943ed"
    ],
@@ -6125,6 +6129,14 @@
      "not": "Yeni CPT standardının §45’i, annenin bebeğinin dış uzman hekim ziyaretine rutin kelepçeleme olmaksızın refakat edebilmesini açıkça ele alıyor. Raporlanan somut ailelerde uygulamanın düzeldiği doğrulanmadı [64f083d69d].",
      "kayitlar": [
       "64f083d69d"
+     ]
+    },
+    {
+     "gun": "2026-12-18",
+     "not": "Bahadır’ın oğlunun kaçırdığı randevuya ilişkin geçmiş anlatım yeniden yayımlandı. Bu örnek raporla aynı konuyu ilgilendiriyor. Raporda veya uygulamada yeni bir değişiklik doğrulanmadı. [6f16d5bc3a] [0f599a3830]",
+     "kayitlar": [
+      "6f16d5bc3a",
+      "0f599a3830"
      ]
     }
    ]
@@ -6317,7 +6329,9 @@
       "9e654699e9"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t169",
@@ -6489,7 +6503,9 @@
    "kayitlar": [
     "fabf4e512c"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t171",
@@ -6503,7 +6519,9 @@
     "c69674a394",
     "0157815439"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t172",
@@ -6517,7 +6535,9 @@
     "c69674a394",
     "0157815439"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t173",
@@ -9292,8 +9312,36 @@
     "cf672d04f0"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t313",
+   "baslik": "Asuman Birinci’nin Antalya L Tipi Cezaevi’nde tedaviye erişimi ve infaz erteleme talebi",
+   "alan": "İnfaz ve sağlık hakkı",
+   "neden": "14 Aralık sonrasındaki tedavi planı ile başvurunun resmî durumu bilinmiyor. [23af376770] [d323f601c9]",
+   "acildi": "2026-12-18",
+   "durum": "açık",
+   "son_hareket": "2026-12-18",
+   "kayitlar": [
+    "23af376770",
+    "d323f601c9"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t314",
+   "baslik": "Öznur ve Leyla Değer davasında arama ve gözaltı görüntülerinin dosyaya alınması",
+   "alan": "Basın ve kötü muamele",
+   "neden": "Ara kararın uygulanması, görüntülerin kapsamı ve tarafların incelemesine açılıp açılmadığı izleniyor. [293e0b9d4e] [cca0b94244]",
+   "acildi": "2026-12-18",
+   "durum": "açık",
+   "son_hareket": "2026-12-18",
+   "kayitlar": [
+    "293e0b9d4e",
+    "cca0b94244"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-17T07:58+00:00",
- "acik": 242
+ "guncelleme": "2026-12-18T07:51+00:00",
+ "acik": 244
 }
