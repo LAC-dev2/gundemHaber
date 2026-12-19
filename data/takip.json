@@ -4482,7 +4482,9 @@
       "849402a59e"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t97",
@@ -5143,7 +5145,9 @@
       "64c404578d"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t120",
@@ -6665,7 +6669,9 @@
    "kayitlar": [
     "64c404578d"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t176",
@@ -8005,7 +8011,7 @@
    "neden": "Resmî kaynak ile izleme kuruluşunun sayıları farklı dönem ve kapsamlara ait; engelleme hacminin doğrulanabilir bir tabana oturması için iki serinin ayrı ayrı izlenmesi gerekiyor.",
    "acildi": "2026-11-19",
    "durum": "açık",
-   "son_hareket": "2026-12-03",
+   "son_hareket": "2026-12-19",
    "kayitlar": [
     "9bf6ff538f",
     "4c95d40660"
@@ -8031,6 +8037,14 @@
      "not": "İFÖD’ün yeni Kasım dökümü en az 2.810 X hesabı ve Eylül–Kasım toplamında 4.947 hesap bildiriyor. Önceki 1.072/2.137 karşılaştırmasıyla aynı zaman aralığı ve sayım kapsamı doğrulanmadığından doğrudan fark hesabı yapılmadı.",
      "kayitlar": [
       "4eb3b9e276"
+     ]
+    },
+    {
+     "gun": "2026-12-19",
+     "not": "AA iki ayda 3.247 hesap bildirdi. Önceki 1.072 hesapla kesişim açıklanmadı. İFÖD verileri farklı kapsamda. [cfc1816967] [bd40a24391]",
+     "kayitlar": [
+      "cfc1816967",
+      "bd40a24391"
      ]
     }
    ]
@@ -8484,7 +8498,7 @@
    "neden": "Yeniden tutuklanmasının üzerinden yaklaşık iki ay geçmiş bir mahpusun ölümünde resmî açıklama ve soruşturma bilgisi yok; etkili soruşturma yükümlülüğü bakımından izlenmesi gerekir.",
    "acildi": "2026-11-26",
    "durum": "açık",
-   "son_hareket": "2026-12-01",
+   "son_hareket": "2026-12-19",
    "kayitlar": [
     "f12b3efe3c"
    ],
@@ -8494,6 +8508,14 @@
      "not": "Sincan Cezaevi'nde 23 Kasım'da ölen ihraç fizik öğretmeni Mustafa Tekinay'ın hücre arkadaşıyla görüşmek isteyen milletvekili Gergerlioğlu cezaevine alınmadı; Adalet Bakanlığı Ceza ve Tevkifevleri Genel Müdürlüğü'ne cuma günü yaptığı başvuruya yanıt verilmedi. Cezaevi idaresi ölümü intihara bağlamış, Gergerlioğlu ağır depresyon ve önceki intihar girişimi bilgisi aldığını, yeterli tıbbi bakım verilmediğini öne sürüyor; soruşturma açılıp açılmadığı belirsiz.",
      "kayitlar": [
       "335b2b544d"
+     ]
+    },
+    {
+     "gun": "2026-12-19",
+     "not": "9 Aralık tarihli önerge doğrulandı. Gergerlioğlu önceki risk bildirimi, psikolojik destek ve idareye ilişkin soruşturmayı sordu. Bakanlık yanıtı görülmedi. [76fc9c9ec6] [cf3e720844]",
+     "kayitlar": [
+      "76fc9c9ec6",
+      "cf3e720844"
      ]
     }
    ]
@@ -9340,8 +9362,48 @@
     "cca0b94244"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t315",
+   "baslik": "Tayfun Kahraman’ın ikinci AYM ihlal kararı sonrasında yeniden yargılama talebinin reddi",
+   "alan": "AYM kararlarının uygulanması",
+   "neden": "Ret gerekçesi, tebliğ ve olası itirazın sonucu açık. [02c875deb8] [7f57a55670]",
+   "acildi": "2026-12-19",
+   "durum": "açık",
+   "son_hareket": "2026-12-19",
+   "kayitlar": [
+    "02c875deb8",
+    "7f57a55670"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t316",
+   "baslik": "Keziban Çakar’ın 11 Aralık’ta Sincan Kadın Cezaevi’nde ölümü",
+   "alan": "Yaşam hakkı",
+   "neden": "Adli soruşturma ve sağlık hizmetine erişim iddialarına ilişkin resmî bulgular bilinmiyor. [76fc9c9ec6]",
+   "acildi": "2026-12-19",
+   "durum": "açık",
+   "son_hareket": "2026-12-19",
+   "kayitlar": [
+    "76fc9c9ec6"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t317",
+   "baslik": "Türkiye’de Suriyelilerin geçici koruma statüsüne ilişkin kabineye sunulan öneri",
+   "alan": "İltica ve göç",
+   "neden": "Statü değişikliğinin kabul edilip edilmediği ve kapsamı henüz belirsiz. [589a71d62c]",
+   "acildi": "2026-12-19",
+   "durum": "açık",
+   "son_hareket": "2026-12-19",
+   "kayitlar": [
+    "589a71d62c"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-18T07:51+00:00",
- "acik": 244
+ "guncelleme": "2026-12-19T07:52+00:00",
+ "acik": 247
 }

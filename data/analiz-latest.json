@@ -1,124 +1,134 @@
 {
- "baslik": "Asuman Birinci hastaneden cezaevine döndü, ailesi infazın ertelenmesini istiyor",
- "brifing": "Asuman Birinci’nin üç günlük hastane yatışı sonrası cezaevine döndüğü bildirildi. Ailenin erteleme talebinin resmî bir işleme dönüşüp dönüşmediği belirsiz [23af376770] [d323f601c9]. Gazeteci Öznur Değer ve annesinin yargılandığı davada mahkeme arama ve gözaltı görüntülerini istedi [293e0b9d4e] [cca0b94244]. Avustralya’da İnsan Hakları İzleme Örgütü, iade talepleri incelenirken diaspora üyelerinin ailelerine yönelen baskının da gözetilmesini gündeme getirdi [4ab37af053].",
+ "baslik": "Tayfun Kahraman için ikinci AYM ihlal kararından sonra yeniden yargılama reddedildi",
+ "brifing": "İstanbul 13. Ağır Ceza Mahkemesinin Tayfun Kahraman’ın yeniden yargılanması talebini reddettiği ve 18 yıllık cezanın infazının süreceği bildirildi [02c875deb8]. Sincan’da Keziban Çakar’ın ölümüne ilişkin iddialar kamuoyuna yansıdı [76fc9c9ec6]. Aynı yerleşkedeki başka bir cezaevinde ölen Mustafa Tekinay için önleyici tedbirler hakkında verilen yazılı soru önergesi doğrulandı [cf3e720844]. İki ayda 3.247 sosyal medya hesabına erişim engellendiği açıklandı. Önceki sayımla dönemler örtüşüyor [cfc1816967] [bd40a24391].",
  "one_cikanlar": [
   {
-   "baslik": "Asuman Birinci’nin taburculuğu sonrası tedavisi belirsiz",
-   "alan": "İnfaz ve sağlık hakkı",
-   "yenilik": "İlk kez bu brifingde 11–14 Aralık arasındaki hastane yatışı ve ailenin erteleme talebi yer alıyor.",
-   "neden_onemli": "TR724’e göre ilk sevkin ardından kanama sürdü ve Birinci yeniden hastaneye kaldırıldı. Bu nedenle ikinci taburculuğun ardından hangi kontrollerin planlandığı, cezaevinde tedavinin sürdürülüp sürdürülemediğini anlamak açısından önemli. Taburculuk bilgisi tek başına infaz koşullarına dair tıbbi değerlendirmeyi açıklamıyor. [23af376770] [d323f601c9]",
+   "baslik": "Kahraman dosyasında savcılığın mütalaasını mahkemenin ret kararı izledi",
+   "alan": "AYM kararlarının uygulanması",
+   "yenilik": "İlk kez bu brifingde, ikinci ihlal kararından sonra yeniden yargılama talebinin reddedildiği bilgisi yer alıyor.",
+   "neden_onemli": "Savcılığın infazın sürmesi yönündeki görüşü ile hükümlünün durumunu belirleyen mahkeme kararı aynı gün haberleştirildi. Ret kararıyla birlikte ihlal kararının öngördüğü yeni yargılamanın başlamadığı anlaşılıyor. Bu aşamada açık kalan soru, mahkemenin AYM’nin belirlediği ihlalin nasıl giderileceğini açıklayıp açıklamadığı. [02c875deb8] [d246d3a557] [7f57a55670]",
    "ayrintilar": [
-    "Antalya L Tipi Cezaevi’nde tutulan fizik öğretmeni 11 Aralık’ta Antalya Şehir Hastanesine götürüldü. Mide kanaması ve böbrek yetmezliği bildirildi.",
-    "TR724 cezayı 6 yıl 3 ay, bu haberi aktaran SCF 6 yıl olarak veriyor."
+    "17 Aralık tarihli savcılık mütalaasını SCF, Cumhuriyet’e dayanarak aktardı. Medyascope da infazın sürdürülmesi talebini bildirdi.",
+    "18 Aralık’ta Bold, İstanbul 13. Ağır Ceza Mahkemesinin ret kararını ve 18 yıllık cezanın infazının süreceğini aktardı."
    ],
-   "mekanizma": "Sağlık nedeniyle infazın ertelenmesi",
-   "karsi_okuma": "Ailenin beyanı ile hastane kayıtları karşılaştırılamadı. Resmî başvuru, sağlık kurulu raporu veya erteleme kararı görülmedi.",
+   "mekanizma": "Bireysel başvuruda ihlalin giderilmesi ve yeniden yargılama",
+   "karsi_okuma": "Ret kararının imzalı tam metni ve tebliğ bilgisi elde edilemedi. İtirazın sonucu veya kararın kesinleştiği doğrulanmadı.",
    "kayitlar": [
-    "23af376770",
-    "d323f601c9"
+    "02c875deb8",
+    "d246d3a557",
+    "7f57a55670"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Değer davasında mahkeme arama ve gözaltı görüntülerini istedi",
-   "alan": "Basın ve kötü muamele",
-   "yenilik": "İlk kez bu brifingde SCF aktarımı, MLSA’nın üçüncü duruşmaya ilişkin kaydıyla karşılaştırıldı.",
-   "neden_onemli": "Öznur ve Leyla Değer, direnme ve hakaret suçlamalarına karşı savunmalarında polis şiddeti iddiasını dile getirdi. Görüntüler, polisin müdahalesi ile sanıklara isnat edilen davranışların hangi sırayla gerçekleştiğini sınamaya imkân verebilir. [293e0b9d4e] [cca0b94244]",
+   "baslik": "Keziban Çakar’ın Sincan Kadın Cezaevi’nde öldüğü bildirildi",
+   "alan": "Yaşam hakkı ve tutukluluk",
+   "yenilik": "İlk kez gündeme gelen Çakar dosyası, Mustafa Tekinay hakkında daha önce verilen soru önergesinden ayrı incelendi.",
+   "neden_onemli": "Milletvekili Ömer Faruk Gergerlioğlu, Çakar’ın kötü muamele gördüğünü, yeterli sağlık hizmetine erişemediğini ve intihar sonucu öldüğünü bildirdi. Riskin cezaevi personelince ne zaman bilinebildiği ve hangi tedbirlerin alındığına ilişkin sağlık ve gözlem kayıtları haberde yok. Tekinay hakkında Meclise sunulan sorular aynı konuları gündeme getiriyor ancak Çakar hakkında delil oluşturmuyor. [76fc9c9ec6] [cf3e720844]",
    "ayrintilar": [
-    "Ev baskını 7 Şubat 2025’te Kızıltepe’de gerçekleşti.",
-    "MLSA 15 Aralık 2026’da Kızıltepe 6. Asliye Ceza Mahkemesinin ara kararını aktardı."
+    "41 yaşındaki Çakar’ın ekimden beri tutuklu olduğu ve 11 Aralık’ta öldüğü bildirildi.",
+    "Mustafa Tekinay’ın 23 Kasım’da Sincan 1 No.lu F Tipi Cezaevi’nde ölümü hakkındaki 9 Aralık tarihli önergenin evrak numarası 55760."
    ],
-   "mekanizma": "Ceza yargılamasında görüntü delilinin toplanması",
-   "karsi_okuma": "Görüntülerin dosyaya ulaştığı doğrulanmadı. Duruşma sanıklara yöneltilen suçlamalarla ilgili. Polisler hakkında ayrı bir soruşturmanın sonucu bilinmiyor.",
+   "mekanizma": "Tutuklulukta riskin önlenmesi ve ölümün araştırılması",
+   "karsi_okuma": "Ölüm nedeni ve ihmal iddiası adli belgelerle teyit edilmedi. Çakar hakkında soruşturma açılıp açılmadığı bilinmiyor.",
    "kayitlar": [
-    "293e0b9d4e",
-    "cca0b94244"
+    "76fc9c9ec6",
+    "cf3e720844"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "HRW Avustralya’da iade ve gözetim işbirliğinde baskı riskinin incelenmesini istedi",
-   "alan": "Sınır aşan baskı ve iade",
-   "yenilik": "İlk kez bu brifingde HRW’nin 17 Aralık açıklaması, ekimde Senato komitesine iletilen önerilerle birlikte ele alınıyor.",
-   "neden_onemli": "HRW, yurt dışında yaşayan kişilerin ülkelerinde kalan yakınlarına yönelik tehditler ile kişisel bilgilerin ifşasını aynı baskı örüntüsünün parçaları olarak belgeliyor. Bu örnekler, iade talebini yapan devletin diplomatik güvenceleri değerlendirilirken o devletin diaspora üyelerine yönelik davranışlarının neden önem taşıdığını gösteriyor. [4ab37af053] [2b45dcc82d]",
+   "baslik": "İki ayda 3.247 hesabın engellendiği açıklandı",
+   "alan": "İfade özgürlüğü",
+   "yenilik": "18 Kasım’da açıklanan üç aylık 1.072 hesap sayısının ardından bu kez iki aylık bir dönem için veri yayımlandı.",
+   "neden_onemli": "AA, Gülen hareketiyle bağlantılı olduğu ileri sürülen hesaplara yönelik işlemleri bildirdi. Dönemler kesiştiği için 3.247 hesabın kaçının önceki sayımda yer aldığını bilmiyoruz. Tekil hesap listeleri olmadan yeni engellenen hesap sayısı hesaplanamıyor. [cfc1816967] [bd40a24391] [69f952d4f5] [e634b60e40]",
    "ayrintilar": [
-    "HRW Etiyopya, Ruanda ve Çin kökenli topluluklar ile Hong Kong ve Çin’den öğrencileri anıyor.",
-    "Öneriler arasında sorumlu görevlilere yönelik yaptırımlar, seyahat yasakları ve vize reddi var."
+    "18 Aralık tarihli AA haberi çalışmayı İletişim Başkanlığı, Ankara Cumhuriyet Başsavcılığı ve Siber Güvenlik Başkanlığına dayandırıyor.",
+    "SCF’nin aktardığı İFÖD verisi eylül–kasım döneminde yalnızca X’te en az 4.947 hesabı kapsıyor. Bu veri farklı engelleme gerekçelerini içeriyor."
    ],
-   "mekanizma": "İade talebi, diplomatik güvence ve risk değerlendirmesi",
-   "karsi_okuma": "HRW’nin önerileri için kabul edilmiş bir yasa kaydı yok. İade usulünü ele alan ayrı yazı da belirli bir teslim kararı bildirmiyor.",
+   "mekanizma": "Hesap düzeyinde erişim engeli ve kararların kapsamı",
+   "karsi_okuma": "Aynı haberin üç yayını tek aktarım olarak sayıldı. Münferit kararlar görülmeden gerekçe ve itiraz imkânı her hesap için değerlendirilemiyor.",
    "kayitlar": [
-    "4ab37af053",
-    "2b45dcc82d"
+    "cfc1816967",
+    "bd40a24391",
+    "69f952d4f5",
+    "e634b60e40"
    ],
-   "guven": "yüksek"
+   "guven": "orta"
   },
   {
-   "baslik": "Nurhan Erdal Bahadır’ın ölümü sonrası iki kaynakta farklı infaz süreleri",
-   "alan": "KHK dosyaları ve çocuk hakları",
-   "yenilik": "İlk kez bu brifingde Bahadır’ın İsviçre’deki ölüm haberinde yer alan ceza ve fiilî tutma süreleri karşılaştırıldı.",
-   "neden_onemli": "SCF’nin aktardığı önceki beyana göre Bahadır, oğlu Muaz’ın kalp rahatsızlığına ilişkin belgeleri mahkemeye sundu. Haberde Ocak 2019’daki hastane randevusunun kaçırıldığı belirtiliyor. Bebeğin tedaviye erişimi incelenirken anneyle birlikte cezaevinde geçirdiği dönem ile annenin toplam tutulma süresini ayırmak gerekiyor. [6f16d5bc3a] [0f599a3830]",
+   "baslik": "Justice Square, Saadet Yüksel’in 52 karardaki ayrık görüşlerini karşılaştırdı",
+   "alan": "AİHM içtihadı",
+   "yenilik": "İlk kez bu brifingde Ufuk Yeşil’in ayrık görüşleri hükümet savunmaları ve çoğunluk gerekçeleriyle karşılaştıran incelemesi yer alıyor.",
+   "neden_onemli": "Rapor, bir ihlalin kabul edilmesi ile bu ihlalin nasıl giderileceğine ilişkin oylamanın farklı sonuçlanabildiğini gösteriyor. SCF’nin aktardığı Atalay örneğinde tutukluluğa etkili itiraz hakkı bakımından ihlal kabul edilirken tahliye yönündeki sonuca karşı çıkılmış. Bu ayrım, kararın icrası izlenirken çoğunluğun hükmüyle ayrık görüşün ayrı okunmasını gerektiriyor. [059a0f6110] [26696c5556]",
    "ayrintilar": [
-    "TR724 toplam 23 ay, SCF ise 13 ayı bebeğiyle olmak üzere 21 ay cezaevinde kaldığını bildiriyor.",
-    "Mahkûmiyet süresini TR724 7 yıl 6 ay, SCF 8 yıldan fazla olarak aktarıyor.",
-    "Ölüm 16 Aralık’ta İsviçre’de bildirildi. SCF haberi 17 Aralık’ta yayımlandı."
+    "1 Temmuz 2019 ile 8 Aralık 2026 arasında ayrık görüş yazılan 52 kararın 46’sı Türkiye, altısı başka devletler hakkında.",
+    "SCF’ye göre incelenen Türkiye kararlarının 45’inde ulusal makamların değerlendirmesine daha fazla ağırlık verilmesi savunuldu."
    ],
-   "mekanizma": "Çocuğun sağlık hizmetine erişimi ve infaz kayıtları",
-   "karsi_okuma": "Hüküm ve infaz belgeleri olmadan fark açıklanamıyor. Haberler ölüm ile geçmiş cezaevi koşulları arasında tıbbi nedensellik kurmaya yetmiyor.",
+   "mekanizma": "Ayrık görüşlerin kapsamı ve giderim tedbirleri",
+   "karsi_okuma": "Örneklem yargıcın görüş yazmadan oy kullandığı kararları kapsamıyor. Buradan tüm oylarına ilişkin oran veya kişisel saik çıkarılamaz. Atalay dosyasında yeni bir icra işlemi bildirilmedi.",
    "kayitlar": [
-    "6f16d5bc3a",
-    "0f599a3830"
+    "059a0f6110",
+    "26696c5556"
    ],
    "guven": "orta"
   }
  ],
  "alan_notlari": [
   {
-   "alan": "Toplanma özgürlüğü",
+   "alan": "Geçici koruma",
    "durum": "olağan",
-   "not": "HRW’ye göre Ben Jamal ve Chris Nineham’ın mahkûmiyetlerine itirazları, başvuruların bir High Court hâkimi tarafından görülmesi için ertelendi. BM özel raportörlerinin eleştirisi yargılamanın sonucu hakkında bilgi vermiyor. [9e4d3bdd52]",
+   "not": "TRT Haber’i aktaran SCF’ye göre İçişleri Bakanı Çiftçi, Suriyeliler için geçici korumanın sona erdirilmesini ve olağan vize rejimine geçişi kabineye sunduğunu söyledi. Yürürlüğe giren bir değişiklik veya geçiş takvimi doğrulanmadı. [589a71d62c]",
    "kayitlar": [
-    "9e4d3bdd52"
+    "589a71d62c"
    ]
   },
   {
-   "alan": "Basın özgürlüğü",
+   "alan": "Hollanda iltica yargısı",
    "durum": "olağan",
-   "not": "Evrensel’i aktaran SCF, Bahadır Özgür’e bir iş insanının polis koruması talebini haberleştirmesi nedeniyle kişisel veri suçundan 20 ay ertelenmiş hapis cezası verildiğini bildiriyor. Haber değeri ile mahremiyet arasındaki dengenin nasıl kurulduğu gerekçeli karar olmadan değerlendirilemiyor. [f33e8c4417]",
+   "not": "Lahey Mahkemesinin 15 Aralık tarihli NL26.69283 sayılı karar özetinde Yunanistan’da statü sahibi başvurucunun kendi geçimini sağlayabilmesi konu ediliyor. Dava duruşmasız ve esastan reddedilmiş. Özet, diğer başvurucuların kişisel koşullarına dair genel bir sonuç vermiyor. [85cb40e20d]",
    "kayitlar": [
-    "f33e8c4417"
+    "85cb40e20d"
    ]
   },
   {
-   "alan": "Yaşam hakkı",
+   "alan": "Siyasi haklar",
    "durum": "olağan",
-   "not": "2026’nın ilk on ayında İçişleri Bakanlığı 194, bağımsız kadın hakları örgütü 245 kadın cinayeti bildirdi. Fark 51 vaka. Sınıflandırma ölçütleri ve vaka listeleri olmadan farkın nedeni saptanamıyor. [a6284a5ba7]",
+   "not": "İmamoğlu’nun seçim görevlilerine hakaretle suçlandığı dosyada Yargıtay Cumhuriyet Başsavcılığının onama istediği bildirildi. Dairenin hükmü henüz doğrulanmadı. Bu haber, AİHM’deki tutukluluk başvurusunun sonucunu göstermiyor. [36163fe27f]",
    "kayitlar": [
-    "a6284a5ba7"
+    "36163fe27f"
    ]
   },
   {
-   "alan": "Yaptırımlar",
+   "alan": "Savunma hakkı ve BM",
    "durum": "olağan",
-   "not": "Habere göre Uluslararası Ceza Mahkemesi ABD yaptırımları nedeniyle AB’den hukuki ve mali destek istedi. Haberde kabul edilmiş bir Avrupa tedbiri belirtilmiyor. [db8f9d2251]",
+   "not": "HRW, Maria Bontsler’in 12 Kasım’da vatana ihanet suçundan 12 yıl hapse mahkûm edildiğini ve seçtiği avukatla temsil edilemediğini bildirdi. BM İnsan Hakları Komitesinin sağlık hizmetine erişim ve tutukluluk alternatiflerine ilişkin önceki çağrısı, mahkûmiyet hakkında bir karar içermiyor. [c94f49d226]",
    "kayitlar": [
-    "db8f9d2251"
+    "c94f49d226"
    ]
   },
   {
-   "alan": "İltica içtihadı",
+   "alan": "Mali suçlar",
    "durum": "olağan",
-   "not": "Lahey Mahkemesinin NL26.62625 dosyası için yalnızca başlık düzeyinde bilgi var. Kararın sonucu ve önceki takiplerle bağlantısı doğrulanmadı. [45c3ad1ffb]",
+   "not": "FinCEN’in 2025 için açıkladığı 319 milyar dolar kimlikle bağlantılı şüpheli faaliyetlerin tutarı. Veriden kesinleşmiş zarar veya suç geliri toplamı çıkarılamıyor. [f94d9feab4]",
    "kayitlar": [
-    "45c3ad1ffb"
+    "f94d9feab4"
    ]
   },
   {
-   "alan": "Kaynak kapsamı",
+   "alan": "INTERPOL",
    "durum": "olağan",
-   "not": "Yaklaşık 24 saatlik pencerede 45 kaydın 29’u yeni. Seçki dışından bir haber ve üç karşılaştırma kaydı eklendi. SCF’nin atıf yaptığı haberler bağımsız doğrulama sayılmadı. FIDH Türkiye, Turkey Tribunal, Belçika Ulusal Önleme Mekanizması ve Avocats.be dahil 12 kaynakta tarama hatası var. Takip sonuçları erişilebilen kayıtlarla sınırlı. [23af376770]",
+   "not": "Rusya kaynaklı kırmızı bültenlerin kaldırılmasına ilişkin yazı için yalnızca başlık düzeyinde bilgi var. Belirli bir başvuruda kaldırma kararı doğrulanmadı. [f66bc93cda]",
    "kayitlar": [
-    "23af376770"
+    "f66bc93cda"
+   ]
+  },
+  {
+   "alan": "Kaynak denetimi",
+   "durum": "olağan",
+   "not": "Yaklaşık 24 saatlik pencerede 45 kaydın 37’si yeni. Seçki dışından yedi kayıt ve üç kaynak belgesi eklendi. 13 kaynakta tarama hatası görüldü. AA ve Justice Square’in ilgili yayınlarına doğrudan erişildi. Diğer eksikler arasında FIDH Türkiye ve Belçika Ulusal Önleme Mekanizması var. Takip sonuçları erişilebilen kayıtlarla sınırlı. [cfc1816967]",
+   "kayitlar": [
+    "cfc1816967"
    ]
   }
  ],
@@ -653,12 +663,9 @@
   },
   {
    "id": "t159",
-   "durum": "hareket var",
-   "not": "Bahadır’ın oğlunun kaçırdığı randevuya ilişkin geçmiş anlatım yeniden yayımlandı. Bu örnek raporla aynı konuyu ilgilendiriyor. Raporda veya uygulamada yeni bir değişiklik doğrulanmadı. [6f16d5bc3a] [0f599a3830]",
-   "kayitlar": [
-    "6f16d5bc3a",
-    "0f599a3830"
-   ]
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   },
   {
    "id": "t160",
@@ -1094,9 +1101,12 @@
   },
   {
    "id": "t232",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "AA iki ayda 3.247 hesap bildirdi. Önceki 1.072 hesapla kesişim açıklanmadı. İFÖD verileri farklı kapsamda. [cfc1816967] [bd40a24391]",
+   "kayitlar": [
+    "cfc1816967",
+    "bd40a24391"
+   ]
   },
   {
    "id": "t233",
@@ -1238,9 +1248,12 @@
   },
   {
    "id": "t256",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "9 Aralık tarihli önerge doğrulandı. Gergerlioğlu önceki risk bildirimi, psikolojik destek ve idareye ilişkin soruşturmayı sordu. Bakanlık yanıtı görülmedi. [76fc9c9ec6] [cf3e720844]",
+   "kayitlar": [
+    "76fc9c9ec6",
+    "cf3e720844"
+   ]
   },
   {
    "id": "t257",
@@ -1577,25 +1590,44 @@
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
+  },
+  {
+   "id": "t313",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t314",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   }
  ],
  "yeni_takip": [
   {
-   "baslik": "Asuman Birinci’nin Antalya L Tipi Cezaevi’nde tedaviye erişimi ve infaz erteleme talebi",
-   "neden": "14 Aralık sonrasındaki tedavi planı ile başvurunun resmî durumu bilinmiyor. [23af376770] [d323f601c9]",
-   "alan": "İnfaz ve sağlık hakkı",
+   "baslik": "Tayfun Kahraman’ın ikinci AYM ihlal kararı sonrasında yeniden yargılama talebinin reddi",
+   "alan": "AYM kararlarının uygulanması",
+   "neden": "Ret gerekçesi, tebliğ ve olası itirazın sonucu açık. [02c875deb8] [7f57a55670]",
    "kayitlar": [
-    "23af376770",
-    "d323f601c9"
+    "02c875deb8",
+    "7f57a55670"
    ]
   },
   {
-   "baslik": "Öznur ve Leyla Değer davasında arama ve gözaltı görüntülerinin dosyaya alınması",
-   "neden": "Ara kararın uygulanması, görüntülerin kapsamı ve tarafların incelemesine açılıp açılmadığı izleniyor. [293e0b9d4e] [cca0b94244]",
-   "alan": "Basın ve kötü muamele",
+   "baslik": "Keziban Çakar’ın 11 Aralık’ta Sincan Kadın Cezaevi’nde ölümü",
+   "alan": "Yaşam hakkı",
+   "neden": "Adli soruşturma ve sağlık hizmetine erişim iddialarına ilişkin resmî bulgular bilinmiyor. [76fc9c9ec6]",
    "kayitlar": [
-    "293e0b9d4e",
-    "cca0b94244"
+    "76fc9c9ec6"
+   ]
+  },
+  {
+   "baslik": "Türkiye’de Suriyelilerin geçici koruma statüsüne ilişkin kabineye sunulan öneri",
+   "alan": "İltica ve göç",
+   "neden": "Statü değişikliğinin kabul edilip edilmediği ve kapsamı henüz belirsiz. [589a71d62c]",
+   "kayitlar": [
+    "589a71d62c"
    ]
   }
  ],
@@ -1609,7 +1641,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı 30 başvurucuda madde 5/1 ihlali buldu. Kalan madde 5 şikâyetleri ayrıca incelenmedi. 46580/20 hariç her başvurucuya manevi zarar ve giderler için birlikte 5.000 avro üç ay içinde, maddi zarar talepleri reddedildi.",
    "merkez_icin": "§§13–16, ByLock ve diğer dolaylı unsurları ek somut delil ve ilk tutukluluk anı üzerinden değerlendiriyor, sonraki mahkûmiyetin esası hakkında hüküm değil.",
-   "haberle_fark": "18 Aralık seçkisinde bu karara ilişkin yeni bir haber bulunmadı. Önceki HUDOC kaydı değişmedi."
+   "haberle_fark": "19 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC kaydı değişmedi."
   },
   {
    "itemid": "001-254037",
@@ -1620,7 +1652,7 @@
    ],
    "ne_dedi": "15 Aralık tarihli kesin komite kararında 17 başvuruda 8. maddenin ihlali tespit edildi. Manevi zarar için ihlal tespiti yeterli görüldü. Üç ay içinde ödenecek giderler 41424/21 ve 60974/21 için birlikte 300 avro, 40444/22 için 250 avro, 51542/21 için 4 avro.",
    "merkez_icin": "§§30–34 somut içerik, güvenlik riski ve menfaat dengesi istiyor. OHAL’den önceki olağan hukuk pratiğiyle OHAL arasında yeterli bağlantı kurulmadı.",
-   "haberle_fark": "18 Aralık seçkisinde bu karara ilişkin yeni bir haber bulunmadı. Önceki HUDOC kaydı değişmedi."
+   "haberle_fark": "19 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC kaydı değişmedi."
   },
   {
    "itemid": "001-254043",
@@ -1632,7 +1664,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı madde 6/1 ihlali buldu, madde 8 ayrıca incelenmedi. 1.500 avro manevi tazminat üç ay içinde, maddi zarar ve gider talepleri reddedildi.",
    "merkez_icin": "§§22–23, ceza dosyalarının tarihleri ve fesihle ilişkisini açıklamadan sıralanmasını yeterli bulmuyor, kapatılmış derneğe üyelik bireyselleştirilmeli.",
-   "haberle_fark": "18 Aralık seçkisinde bu karara ilişkin yeni bir haber bulunmadı. Önceki HUDOC kaydı değişmedi."
+   "haberle_fark": "19 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC kaydı değişmedi."
   },
   {
    "itemid": "001-253938",
@@ -1643,7 +1675,7 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararı, HSK kararına karşı yargı yolu yokluğu nedeniyle madde 6/1 ihlali buldu. Başvurucuya 2.000 avro manevi tazminat üç ay içinde ödenecek. Önceki ihraç ile sonraki kınama iki ayrı idari işlem olarak değerlendirildi.",
    "merkez_icin": "§§8–9, hâkimlik statüsündeki kişinin daha önce ihraç edilmiş olmasını sonraki disiplin uyuşmazlığının yargısal denetim dışı bırakılması için yeterli görmüyor.",
-   "haberle_fark": "18 Aralık seçkisinde bu karara ilişkin yeni bir haber bulunmadı. Önceki HUDOC kaydı değişmedi."
+   "haberle_fark": "19 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC kaydı değişmedi."
   },
   {
    "itemid": "001-253937",
@@ -1655,71 +1687,78 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararında beş başvurucu için madde 3 ihlali bulundu, 15602/19 ve 6305/21’in diğer dönem şikâyetleri kabul edilemez. Manevi tazminatlar sırasıyla İnam 1.000, Demirtaş 5.000, Avcı 1.000, Tekelioğlu 1.000, Tosuner 3.000 avro, Demirtaş ve Avcı için 250’şer avro gider. Ödeme süresi üç ay.",
    "merkez_icin": "§9’daki kişi başına alan ve sürenin ağırlığı testi, ülke genelindeki kapasite istatistiğinden farklıdır. Karar başvurucuların tüm tutma dönemlerini kapsamaz.",
-   "haberle_fark": "18 Aralık seçkisinde bu karara ilişkin yeni bir haber bulunmadı. Önceki HUDOC kaydı değişmedi."
+   "haberle_fark": "19 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC kaydı değişmedi."
   }
  ],
  "kronoloji": [],
  "dosya_derinlesmesi": [],
  "izlenecekler": [
-  "Birinci’nin taburculuk sonrası kontrollerine veya infazın ertelenmesine ilişkin resmî bir işlem açıklandı mı? [23af376770] [d323f601c9]",
-  "Kızıltepe’de istenen görüntüler hangi zaman aralığını kapsıyor ve tarafların incelemesine açıldı mı? [293e0b9d4e] [cca0b94244]",
-  "Avustralya Senatosu komitesi iade talepleri ve diplomatik güvencelere ilişkin önerileri raporuna aldı mı? [4ab37af053]"
+  "Kahraman dosyasında gerekçeli karar tebliğ edildi mi ve itiraz kayda geçti mi? [02c875deb8]",
+  "Çakar’ın ölümüyle ilgili savcılık veya cezaevi idaresi bir inceleme açıkladı mı? [76fc9c9ec6]",
+  "Tekinay hakkındaki 55760 evrak numaralı önergeye Adalet Bakanlığı yanıt verdi mi? [cf3e720844]",
+  "Geçici korumaya ilişkin öneri hakkında tarih ve kapsam belirleyen bir işlem yayımlandı mı? [589a71d62c]"
  ],
- "gun": "2026-12-18",
- "olusturma": "2026-12-18T07:51+00:00",
+ "gun": "2026-12-19",
+ "olusturma": "2026-12-19T07:52+00:00",
  "model": "Codex",
  "arka_uc": "codex-sohbet",
- "kayit_sayisi": 49,
+ "kayit_sayisi": 55,
  "kullanilan_kayitlar": [
-  "6f16d5bc3a",
+  "059a0f6110",
+  "76fc9c9ec6",
+  "cfc1816967",
+  "3f1638ece8",
+  "a1aab143bc",
+  "85cb40e20d",
+  "c18fa3d8fe",
+  "c94f49d226",
+  "07664aedaf",
+  "f94d9feab4",
+  "1366621866",
+  "d949dbfd0f",
+  "dd2b9faf88",
+  "f503fbeeca",
+  "0ee3958d4b",
+  "efd7384c16",
+  "d692b6c73a",
+  "6b2f100d39",
+  "f66bc93cda",
+  "251133791a",
   "fd42264cd2",
-  "e32fa5aebe",
-  "f33e8c4417",
-  "293e0b9d4e",
-  "5e863976a2",
-  "a6284a5ba7",
+  "16aed8cc45",
   "058d4a4372",
   "53c168d728",
   "db8f9d2251",
   "2219bedf9e",
   "2b45dcc82d",
-  "f18308c79d",
-  "251133791a",
-  "76f37365fd",
-  "c4fcee4ca7",
-  "a4e47ae95b",
-  "42d29e8c9f",
-  "617b53832e",
-  "0f7801425c",
-  "a6377c3eb9",
-  "6143f6f082",
-  "1a9083aa0d",
-  "1a4545bcd2",
-  "d895567b0b",
-  "310782506d",
-  "1293d1108b",
-  "a502c34913",
   "673dd445f6",
-  "c1e6925f10",
-  "fa0b4a3884",
-  "9e4d3bdd52",
-  "4ab37af053",
-  "45c3ad1ffb",
-  "9db006809a",
-  "cdaf48b44b",
-  "b0e1ee231a",
-  "00b8ad6c26",
-  "a47092a275",
-  "f07d791f90",
-  "d217d670fe",
-  "71facc4f0b",
-  "e55b0166e8",
-  "047401f52e",
-  "c026320148",
-  "23af376770",
-  "d323f601c9",
-  "0f599a3830",
-  "cca0b94244"
+  "5b77f2b271",
+  "d741e0b7c0",
+  "0275fdfe68",
+  "35fe737831",
+  "5d619227d1",
+  "73d07f30dc",
+  "bf244e87aa",
+  "27cd186c5a",
+  "09973da117",
+  "965e2c5fb9",
+  "db88aa198a",
+  "0946e8482c",
+  "f04f7e9759",
+  "385734ae1c",
+  "811fda8b4a",
+  "52750f8d58",
+  "704bcfea31",
+  "02c875deb8",
+  "589a71d62c",
+  "36163fe27f",
+  "d246d3a557",
+  "7f57a55670",
+  "69f952d4f5",
+  "e634b60e40",
+  "cf3e720844",
+  "bd40a24391",
+  "26696c5556"
  ],
  "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
  "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
@@ -3017,8 +3056,8 @@
    "baslik": "Cumhurbaşkanlığı İletişim Başkanlığı'nın 'üç ayda 1.072 hesap' sayısı ile İFÖD'ün 2.137 hesap sayımı arasındaki fark",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-11-19",
-   "son_hareket": "2026-12-03",
-   "hareket_sayisi": 3
+   "son_hareket": "2026-12-19",
+   "hareket_sayisi": 4
   },
   {
    "id": "t233",
@@ -3209,8 +3248,8 @@
    "baslik": "İhraç öğretmen Mustafa Tekinay'ın Sincan Cezaevi'ndeki ölümü ve ölüm nedeninin açıklanmaması",
    "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı (mahpus sağlığı)",
    "acildi": "2026-11-26",
-   "son_hareket": "2026-12-01",
-   "hareket_sayisi": 1
+   "son_hareket": "2026-12-19",
+   "hareket_sayisi": 2
   },
   {
    "id": "t257",
@@ -3674,6 +3713,30 @@
    "alan": "Basın ve kötü muamele",
    "acildi": "2026-12-18",
    "son_hareket": "2026-12-18",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t315",
+   "baslik": "Tayfun Kahraman’ın ikinci AYM ihlal kararı sonrasında yeniden yargılama talebinin reddi",
+   "alan": "AYM kararlarının uygulanması",
+   "acildi": "2026-12-19",
+   "son_hareket": "2026-12-19",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t316",
+   "baslik": "Keziban Çakar’ın 11 Aralık’ta Sincan Kadın Cezaevi’nde ölümü",
+   "alan": "Yaşam hakkı",
+   "acildi": "2026-12-19",
+   "son_hareket": "2026-12-19",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t317",
+   "baslik": "Türkiye’de Suriyelilerin geçici koruma statüsüne ilişkin kabineye sunulan öneri",
+   "alan": "İltica ve göç",
+   "acildi": "2026-12-19",
+   "son_hareket": "2026-12-19",
    "hareket_sayisi": 0
   }
  ]
