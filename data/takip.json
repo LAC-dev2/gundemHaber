@@ -1116,7 +1116,9 @@
       "7f930c5098"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t18",
@@ -3410,7 +3412,9 @@
       "63caff2dfd"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t63",
@@ -3767,7 +3771,9 @@
       "143451aa21"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t76",
@@ -4433,7 +4439,9 @@
       "d514c22a3e"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t96",
@@ -6253,7 +6261,9 @@
       "7f930c5098"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t166",
@@ -6748,7 +6758,9 @@
    "kayitlar": [
     "4b79ebb7cf"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t179",
@@ -6797,7 +6809,9 @@
    "kayitlar": [
     "143451aa21"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t181",
@@ -9370,12 +9384,23 @@
    "neden": "Ret gerekçesi, tebliğ ve olası itirazın sonucu açık. [02c875deb8] [7f57a55670]",
    "acildi": "2026-12-19",
    "durum": "açık",
-   "son_hareket": "2026-12-19",
+   "son_hareket": "2026-12-20",
    "kayitlar": [
     "02c875deb8",
     "7f57a55670"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-20",
+     "not": "Kahraman 19 Aralık’ta kamuoyuna seslendi. İtiraz veya sağlık nedeniyle infaz değişikliği doğrulanmadı. [b7433951fc] [6f1b420b15] [afcfa20f51] [02c875deb8]",
+     "kayitlar": [
+      "b7433951fc",
+      "6f1b420b15",
+      "afcfa20f51",
+      "02c875deb8"
+     ]
+    }
+   ]
   },
   {
    "id": "t316",
@@ -9402,8 +9427,37 @@
     "589a71d62c"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t318",
+   "baslik": "Hüseyin Taşkaya’nın kaybolması ve Siverek’teki takipsizlik kararının akıbeti",
+   "alan": "Zorla kaybetme iddiaları",
+   "neden": "Ailenin aktardığı teslim çelişkisini açıklayan kayıt veya yeni savcılık işlemi henüz görülmedi. [69931f2c02] [438b5b49ae]",
+   "acildi": "2026-12-20",
+   "durum": "açık",
+   "son_hareket": "2026-12-20",
+   "kayitlar": [
+    "69931f2c02",
+    "438b5b49ae"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t319",
+   "baslik": "Belçika Maliye İdaresindeki veri ihlalinin kapsamı ve bireysel bildirimler",
+   "alan": "Belçika ve kişisel veriler",
+   "neden": "Kişi sayılarının doğrulanması ve veri koruma makamının değerlendirmesi bekleniyor. [dd55859209] [0800eb5250] [b67d6b1971]",
+   "acildi": "2026-12-20",
+   "durum": "açık",
+   "son_hareket": "2026-12-20",
+   "kayitlar": [
+    "dd55859209",
+    "0800eb5250",
+    "b67d6b1971"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-19T07:52+00:00",
- "acik": 247
+ "guncelleme": "2026-12-20T07:48+00:00",
+ "acik": 249
 }
