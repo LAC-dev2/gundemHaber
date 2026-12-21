@@ -4202,7 +4202,7 @@
    "neden": "Seçilmiş görevlilerin görevden uzaklaştırılması ve kayyım atamaları, merkezin kayyım/el koyma dosyalarıyla aynı mekanizmayı kullanıyor; sayı tek kaynağa dayandığı için doğrulanması gerekiyor.",
    "acildi": "2026-10-10",
    "durum": "açık",
-   "son_hareket": "2026-12-13",
+   "son_hareket": "2026-12-21",
    "kayitlar": [
     "1768a5c012"
    ],
@@ -4310,6 +4310,13 @@
      "not": "12 Aralık Bakan açıklaması aktarımında iki göreve iade sonrasında 8 DEM ve 3 CHP belediyesinde kayyım yönetimi kaldığı belirtiliyor. Yeni iade yalnız olasılık; bütün tutuklu belediye başkanlarının sayısı değil [a0de2b5b2f].",
      "kayitlar": [
       "a0de2b5b2f"
+     ]
+    },
+    {
+     "gun": "2026-12-21",
+     "not": "Tüzün farklı nedenlerle yönetimi değişen kentler için nüfus tahmini açıkladı. Tutuklanan belediye başkanlarının sayısına ilişkin güncelleme yok. [d0b67f166c]",
+     "kayitlar": [
+      "d0b67f166c"
      ]
     }
    ]
@@ -5110,7 +5117,9 @@
       "12cf0008f8"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t118",
@@ -9209,12 +9218,20 @@
    "neden": "Tutukluluk ve mesleki delil iddiaları var; ilk duruşma sonucu ve özgün belgeler bekleniyor.",
    "acildi": "2026-12-14",
    "durum": "açık",
-   "son_hareket": "2026-12-14",
+   "son_hareket": "2026-12-21",
    "kayitlar": [
     "b927c06219",
     "7cfebd0388"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-21",
+     "not": "MLSA ilk duruşmayı 22 Aralık saat 13.45, İstanbul 26. Ağır Ceza Mahkemesi olarak listeledi. Henüz duruşma sonucu yok. [fcd3849a44]",
+     "kayitlar": [
+      "fcd3849a44"
+     ]
+    }
+   ]
   },
   {
    "id": "t303",
@@ -9384,7 +9401,7 @@
    "neden": "Ret gerekçesi, tebliğ ve olası itirazın sonucu açık. [02c875deb8] [7f57a55670]",
    "acildi": "2026-12-19",
    "durum": "açık",
-   "son_hareket": "2026-12-20",
+   "son_hareket": "2026-12-21",
    "kayitlar": [
     "02c875deb8",
     "7f57a55670"
@@ -9398,6 +9415,14 @@
       "6f1b420b15",
       "afcfa20f51",
       "02c875deb8"
+     ]
+    },
+    {
+     "gun": "2026-12-21",
+     "not": "Özgenç ret kararını eleştirdi. Yeni bir yargısal işlem bildirilmedi. [85cc266075] [aff4ca599c]",
+     "kayitlar": [
+      "85cc266075",
+      "aff4ca599c"
      ]
     }
    ]
@@ -9456,8 +9481,35 @@
     "b67d6b1971"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t320",
+   "baslik": "Resmî İlan ve Reklam Yönetmeliği’nin 24. maddesinde otomatik içerik üretimi ve alıntı sınırlarının uygulanması",
+   "alan": "Basın özgürlüğü",
+   "neden": "Kurumun otomatik üretimle yardımcı araç kullanımını nasıl ayıracağı ve ilk denetim kararları izleniyor. [1ce9a24e54] [8d68a07d57]",
+   "acildi": "2026-12-21",
+   "durum": "açık",
+   "son_hareket": "2026-12-21",
+   "kayitlar": [
+    "1ce9a24e54",
+    "8d68a07d57"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t321",
+   "baslik": "Sudan’ın Nuba Dağları’nda alıkonulan Otoro sivillerin akıbeti",
+   "alan": "Kişi özgürlüğü",
+   "neden": "Ailelere bildirim, hukuki yardıma erişim ve hâlen tutulanların sayısı belirsiz. [bd677216aa]",
+   "acildi": "2026-12-21",
+   "durum": "açık",
+   "son_hareket": "2026-12-21",
+   "kayitlar": [
+    "bd677216aa"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-20T07:48+00:00",
- "acik": 249
+ "guncelleme": "2026-12-21T07:49+00:00",
+ "acik": 251
 }

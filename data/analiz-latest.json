@@ -1,95 +1,84 @@
 {
- "baslik": "Kahraman, yeniden yargılama talebinin reddinden sonra sağlık riskine dikkat çekti",
- "brifing": "Tayfun Kahraman, ret kararının ardından cezaevinde kalmasının sağlığına etkileri konusunda kamuoyuna çağrı yaptı [b7433951fc] [6f1b420b15]. Yeni bir itiraz kararı veya infaz değişikliği doğrulanmadı [afcfa20f51]. Cumartesi Anneleri, 33 yıldır haber alınamayan Hüseyin Taşkaya’nın son olarak hangi birimin gözetiminde olduğunun açıklanmasını istedi [69931f2c02] [438b5b49ae]. Belçika’da Federal Maliye İdaresi kişisel veri ihlalini yetkili kurumlara bildirdi [b67d6b1971].",
+ "baslik": "Resmî ilan kuralları değişti, otomatik üretilen içerik özgün sayılmayacak",
+ "brifing": "Basın İlan Kurumunun yönetmeliği, otomatik haber üretimi ile başka bir yayından alıntı yapılmasını ayrı kurallara bağladı [1ce9a24e54] [8d68a07d57]. Düzenlemenin kaynak gösterme ve alıntıya ilişkin bölümü 19 Aralık’ta yürürlüğe girdi [1ce9a24e54]. Ezgi Önalan’ın ilk duruşması 22 Aralık saat 13.45 için İstanbul 26. Ağır Ceza Mahkemesinin takviminde görünüyor [fcd3849a44]. Sudan’da İnsan Hakları İzleme Örgütü, Nuba Dağları’nda alıkonulan bazı sivillerin yerlerinin ailelerine bildirilmediğini aktardı [bd677216aa].",
  "one_cikanlar": [
   {
-   "baslik": "Kahraman’ın çağrısı, infaz sırasında sağlık koşullarını gündeme getirdi",
-   "alan": "AYM kararlarının uygulanması",
-   "yenilik": "Dün bildirilen ret kararından sonra bugün Kahraman’ın kendi açıklaması kayda geçti.",
-   "neden_onemli": "Açıklama, MS hastası olan Kahraman’ın cezaevinde kalmasıyla ilgili kişisel risk bildirimini belgeliyor. Yeniden yargılamanın açılıp açılmayacağı ile infaz sırasında hangi sağlık önlemlerinin alındığı ayrı belgelerden izlenmeli. Birindeki gelişme diğerinin sonucunu göstermiyor. [b7433951fc] [6f1b420b15] [afcfa20f51] [02c875deb8]",
+   "baslik": "Otomatik üretim ve alıntı için farklı ölçütler getirildi",
+   "alan": "Basın özgürlüğü ve resmî ilanlar",
+   "yenilik": "İlk kez bu brifingde 20 Aralık tarihli haber, 19 Aralık tarihli düzenleme ve kurum açıklamasıyla karşılaştırıldı.",
+   "neden_onemli": "Değişiklik yönetmeliğinin 6. maddesi, Resmî İlan ve Reklam Yönetmeliği’nin 24. maddesini yeniledi. Üçüncü fıkra gazete ve internet haber sitesi içeriklerinin yazılım veya yapay zekâ yoluyla otomatik üretilmesini yasaklıyor ve mesleki ve fikrî faaliyet olmadan yapılan bu aktarımları özgün saymıyor. Kaynak gösterme, alıntının miktarı ve içeriğin nasıl üretildiği ayrı ayrı değerlendiriliyor. [1ce9a24e54] [8d68a07d57] [7301768e58]",
    "ayrintilar": [
-    "18 Aralık’ta İstanbul 13. Ağır Ceza Mahkemesinin yeniden yargılama talebini reddettiği bildirildi.",
-    "19 Aralık’ta yayımlanan çağrıyı Medyascope, Bold ve TR724 aktardı."
+    "Yayın düzeyinde internetten veya başka yayınlardan aktarım için haber sayısı veya yüzölçümü üzerinden yüzde 10 sınırı var.",
+    "Doğrudan aktarılan her bir haber veya köşe yazısının en fazla yüzde 30’u kullanılabiliyor. Bu oranlar aynı ölçü birimine uygulanmıyor.",
+    "33465 sayılı Resmî Gazete’deki değişikliğin 23. maddesine göre 6. madde yayım günü yürürlüğe girdi."
    ],
-   "mekanizma": "İhlalin giderilmesi ve infaz koşullarının değerlendirilmesi",
-   "karsi_okuma": "Üç haber aynı açıklamaya dayanıyor. Güncel sağlık kurulu raporu, yeni bir mahkeme kararı veya infazın durdurulduğu bilgisi yok.",
+   "mekanizma": "Resmî ilan ve reklam rejiminde özgün içerik denetimi",
+   "karsi_okuma": "Bu metin resmî ilan ve reklam düzeni kapsamında okunmalı. İnsan denetimindeki çeviri ve düzeltme araçlarının hangi koşullarda otomatik üretim kabul edileceğini gösteren bir uygulama kararı kayıtlarda yok.",
    "kayitlar": [
-    "b7433951fc",
-    "6f1b420b15",
-    "afcfa20f51",
-    "02c875deb8"
+    "1ce9a24e54",
+    "8d68a07d57",
+    "7301768e58"
    ],
-   "guven": "orta"
+   "guven": "yüksek"
   },
   {
-   "baslik": "Hüseyin Taşkaya’nın ailesi Siverek’teki teslim zincirinin açıklanmasını istedi",
-   "alan": "Zorla kaybetme iddiaları",
-   "yenilik": "İlk kez bu brifingde ailenin 1134. hafta açıklamasında aktardığı çelişkili kurum yanıtları karşılaştırıldı.",
-   "neden_onemli": "Serpil Taşkaya’nın anlatımına göre askerî yetkililer polise teslimden söz etti, emniyet ise Hüseyin Taşkaya’nın kendilerinde olmadığını söyledi. Bu iki anlatım arasındaki boşluk, son teslimin kime ve ne zaman yapıldığına ilişkin kayıtları önemli kılıyor. Ailenin aktardığı takipsizlik kararında bu çelişkinin nasıl değerlendirildiği bilinmiyor. [69931f2c02] [438b5b49ae]",
+   "baslik": "Sudan’da Otoro sivillerin nerede tutulduğu konusunda bilgi eksik",
+   "alan": "Kişi özgürlüğü ve zorla kaybetme",
+   "yenilik": "İlk kez bu brifingde HRW’nin Nuba Dağları’ndaki alıkoymalara ilişkin görüşmeleri incelendi.",
+   "neden_onemli": "HRW’ye göre Sudan Halk Kurtuluş Hareketi-Kuzey güçleri marttan itibaren yardım görevlilerinin de aralarında bulunduğu Otoro sivilleri etnik kimlikleri nedeniyle hedef almış olabilir. Bazı ailelerin yakınlarına ulaşamaması ve tutuldukları yerin açıklanmaması, alıkoymanın dayanağının yanı sıra kişinin akıbetinin izlenebilmesini de gündeme getiriyor. [bd677216aa]",
    "ayrintilar": [
-    "Aile, 6 Aralık 1993’te Şanlıurfa’nın Siverek ilçesinde evden alınan Taşkaya’dan haber alamadığını bildirdi.",
-    "19 Aralık 2026’da Galatasaray Meydanı’nda yapılan açıklamada ailenin savcılığa başvurusu da anlatıldı."
+    "HRW ekim ve aralık arasında daha önce alıkonulmuş iki kişi ve alıkonulanların üç yakını dahil 13 kişiyle görüştü.",
+    "Bir topluluk temsilcisinin ekimde verdiği listede 42 yardım görevlisi var. İki yerel aktivist nisandan kasıma 22 sivilin keyfî tutulduğu vakaları doğruladıklarını bildirdi."
    ],
-   "mekanizma": "Etkili soruşturma ve kayıtların karşılaştırılması",
-   "karsi_okuma": "Takipsizlik kararının metni görülmedi. Yeni soruşturma veya yargı kararı doğrulanmadı.",
+   "mekanizma": "Alıkoyma kayıtları, aileye bildirim ve hukuki yardıma erişim",
+   "karsi_okuma": "Listelerin kesişimi ve hâlen tutulan kişi sayısı belirsiz. SPLM-N sivilleri hedef aldığını reddediyor. Zorla kaybetme riski konusunda bir yargı kararı aktarılmıyor.",
    "kayitlar": [
-    "69931f2c02",
-    "438b5b49ae"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Belçika Maliye İdaresi veri ihlalini bildirdi, etkilenen veri türleri dosyaya göre değişiyor",
-   "alan": "Belçika ve kişisel veriler",
-   "yenilik": "İlk kez bu brifingde basındaki kişi sayıları ile idarenin veri türlerine ilişkin açıklaması karşılaştırıldı.",
-   "neden_onemli": "Maliye İdaresi ad ve posta kodu verilerinin çalındığını, 2020 ortasından önceki bazı dosyalarda adres ve banka hesap numarasının da bulunduğunu açıkladı. Bu ayrım, her kişinin aynı mali bilgileri açığa çıkmış gibi değerlendirilmesini önlüyor. İdare siber güvenlik merkezi, veri koruma makamı ve federal polise bildirim yaptığını belirtti. [dd55859209] [0800eb5250] [b67d6b1971]",
-   "ayrintilar": [
-    "Son Haber ve Turkinfo toplam 600 bin kişiden söz ediyor. Banka hesabı ve adres için Son Haber yaklaşık 27 bin, Turkinfo en az 27 bin kişi bildiriyor.",
-    "18 Aralık tarihli kurum açıklamasında bireysel bildirim yapılacağı belirtiliyor."
-   ],
-   "mekanizma": "Veri ihlalinin kapsamı ve ilgili kişilerin bilgilendirilmesi",
-   "karsi_okuma": "Erişilen kurum açıklaması kişi sayılarını teyit etmiyor. Tüm bildirimlerin tamamlandığı veya yaptırım uygulandığı doğrulanmadı.",
-   "kayitlar": [
-    "dd55859209",
-    "0800eb5250",
-    "b67d6b1971"
+    "bd677216aa"
    ],
    "guven": "orta"
   }
  ],
  "alan_notlari": [
   {
-   "alan": "Karar ve icra denetimi",
+   "alan": "AYM kararlarının uygulanması",
    "durum": "olağan",
-   "not": "Fener Rum Erkek Lisesi Vakfı / Türkiye kaydında yalnızca başlık var. İcra denetiminde yeni karar veya kapanış doğrulanamadı. AYM arama sayfası da tek başına yeni bir hüküm göstermiyor. [f27c91e60a] [e0f2b4efe6]",
+   "not": "İzzet Özgenç, Kahraman dosyasındaki ikinci ihlal kararının uygulanmamasını eleştirdi. İki haber aynı değerlendirmeyi aktarıyor. Yargı dışı etki iddiasını doğrulayan bağımsız belge veya itiraz sonucu görülmedi. [85cc266075] [aff4ca599c]",
    "kayitlar": [
-    "f27c91e60a",
-    "e0f2b4efe6"
+    "85cc266075",
+    "aff4ca599c"
    ]
   },
   {
-   "alan": "Belçika cezaevleri",
+   "alan": "Yerel yönetimler",
    "durum": "olağan",
-   "not": "Mons Cezaevi’nden iki kişinin kaçması üzerine Adalet Bakanı Annelies Verlinden güvenlik işlemlerinin incelenmesini istedi. Fransızca Mons ve Hollandaca Bergen aynı kurumu ifade ediyor. İncelemenin sonucu henüz yok. [8c750bc253] [fa5718204e]",
+   "not": "Yaşar Tüzün’ün 46 milyon kişiye ilişkin açıklaması görevden alma, tutuklama ve parti değiştirmeyi birlikte ele alıyor. Açıklamada ikamet eden nüfus esas alındığından bu rakam tutuklanan başkanların sayısına veya oy kullanan seçmen sayısına çevrilemez. [d0b67f166c]",
    "kayitlar": [
-    "8c750bc253",
-    "fa5718204e"
+    "d0b67f166c"
    ]
   },
   {
-   "alan": "Kayıp yakınları",
+   "alan": "Sınır aşan soruşturmalar",
    "durum": "olağan",
-   "not": "Kolombiya’da yakınlarını arayan kadınlar, kayıpları bulma sorumluluğunun ailelere kaldığını anlatıyor. Bu beyan arama faaliyetlerinin yükü açısından karşılaştırma sağlıyor. Siverek dosyasına ilişkin delil içermiyor. [887c61f206]",
+   "not": "Nordic Monitor, Hindistan’daki bir finansman soruşturmasında Türk bir iş insanının arandığını bildirdi. Haber özeti uluslararası yakalama talebi, INTERPOL bildirimi veya iade işlemini doğrulamıyor. [c680deb1ee]",
    "kayitlar": [
-    "887c61f206"
+    "c680deb1ee"
+   ]
+  },
+  {
+   "alan": "Hollanda kararlarının sınıflandırılması",
+   "durum": "olağan",
+   "not": "Lahey Mahkemesinin 20 Kasım tarihli ECLI:NL:RBDHA:2026:37998 sayılı kararında anne ve çocuklara ilişkin iletişim ve bölge yasağı talebi kısmen kabul edilmiş. İltica takibine dahil edilmedi. [8f9061b67c]",
+   "kayitlar": [
+    "8f9061b67c"
    ]
   },
   {
    "alan": "Kaynak denetimi",
    "durum": "olağan",
-   "not": "Yaklaşık 24 saatlik pencerede 45 kaydın 21’i yeni. Seçkiye beş karşılaştırma kaydı eklendi. HUDOC, HUDOC-EXEC, ABAD ve Resmî Gazete dahil 36 kaynakta tarama hatası görüldü. Paketteki beş AİHM belgesi önceki metinlerle aynı. Takipte yeni kayıt bulunmaması erişilebilen kaynaklarla sınırlı. [f27c91e60a]",
+   "not": "Son taramadaki 27 kaydın 18’i yeni. Önceki taramadan bir haber ile üç doğrudan kaynak eklendi. 38 kaynakta tarama hatası görüldü. MLSA takvimine ayrıca erişildi. İFÖD, EngelliWeb, NANSEN ve CİSST dahil diğer kaynaklarda eksikler var. Yeni kayıt görülmemesi incelenebilen belgelerle sınırlı. [7301768e58] [fcd3849a44]",
    "kayitlar": [
-    "f27c91e60a"
+    "7301768e58",
+    "fcd3849a44"
    ]
   }
  ],
@@ -312,9 +301,11 @@
   },
   {
    "id": "t92",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "Tüzün farklı nedenlerle yönetimi değişen kentler için nüfus tahmini açıkladı. Tutuklanan belediye başkanlarının sayısına ilişkin güncelleme yok. [d0b67f166c]",
+   "kayitlar": [
+    "d0b67f166c"
+   ]
   },
   {
    "id": "t94",
@@ -1482,9 +1473,11 @@
   },
   {
    "id": "t302",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "not": "MLSA ilk duruşmayı 22 Aralık saat 13.45, İstanbul 26. Ağır Ceza Mahkemesi olarak listeledi. Henüz duruşma sonucu yok. [fcd3849a44]",
+   "kayitlar": [
+    "fcd3849a44"
+   ]
   },
   {
    "id": "t303",
@@ -1561,12 +1554,10 @@
   {
    "id": "t315",
    "durum": "hareket var",
-   "not": "Kahraman 19 Aralık’ta kamuoyuna seslendi. İtiraz veya sağlık nedeniyle infaz değişikliği doğrulanmadı. [b7433951fc] [6f1b420b15] [afcfa20f51] [02c875deb8]",
+   "not": "Özgenç ret kararını eleştirdi. Yeni bir yargısal işlem bildirilmedi. [85cc266075] [aff4ca599c]",
    "kayitlar": [
-    "b7433951fc",
-    "6f1b420b15",
-    "afcfa20f51",
-    "02c875deb8"
+    "85cc266075",
+    "aff4ca599c"
    ]
   },
   {
@@ -1580,26 +1571,36 @@
    "durum": "hareket yok",
    "not": "",
    "kayitlar": []
+  },
+  {
+   "id": "t318",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
+  },
+  {
+   "id": "t319",
+   "durum": "hareket yok",
+   "not": "",
+   "kayitlar": []
   }
  ],
  "yeni_takip": [
   {
-   "baslik": "Hüseyin Taşkaya’nın kaybolması ve Siverek’teki takipsizlik kararının akıbeti",
-   "alan": "Zorla kaybetme iddiaları",
-   "neden": "Ailenin aktardığı teslim çelişkisini açıklayan kayıt veya yeni savcılık işlemi henüz görülmedi. [69931f2c02] [438b5b49ae]",
+   "baslik": "Resmî İlan ve Reklam Yönetmeliği’nin 24. maddesinde otomatik içerik üretimi ve alıntı sınırlarının uygulanması",
+   "alan": "Basın özgürlüğü",
+   "neden": "Kurumun otomatik üretimle yardımcı araç kullanımını nasıl ayıracağı ve ilk denetim kararları izleniyor. [1ce9a24e54] [8d68a07d57]",
    "kayitlar": [
-    "69931f2c02",
-    "438b5b49ae"
+    "1ce9a24e54",
+    "8d68a07d57"
    ]
   },
   {
-   "baslik": "Belçika Maliye İdaresindeki veri ihlalinin kapsamı ve bireysel bildirimler",
-   "alan": "Belçika ve kişisel veriler",
-   "neden": "Kişi sayılarının doğrulanması ve veri koruma makamının değerlendirmesi bekleniyor. [dd55859209] [0800eb5250] [b67d6b1971]",
+   "baslik": "Sudan’ın Nuba Dağları’nda alıkonulan Otoro sivillerin akıbeti",
+   "alan": "Kişi özgürlüğü",
+   "neden": "Ailelere bildirim, hukuki yardıma erişim ve hâlen tutulanların sayısı belirsiz. [bd677216aa]",
    "kayitlar": [
-    "dd55859209",
-    "0800eb5250",
-    "b67d6b1971"
+    "bd677216aa"
    ]
   }
  ],
@@ -1613,7 +1614,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı 30 başvurucuda madde 5/1 ihlali buldu. Kalan madde 5 şikâyetleri ayrıca incelenmedi. 46580/20 hariç her başvurucuya manevi zarar ve giderler için birlikte 5.000 avro üç ay içinde, maddi zarar talepleri reddedildi.",
    "merkez_icin": "§§13–16, ByLock ve diğer dolaylı unsurları ek somut delil ve ilk tutukluluk anı üzerinden değerlendiriyor, sonraki mahkûmiyetin esası hakkında hüküm değil.",
-   "haberle_fark": "20 Aralık seçkisinde bu karara ilişkin yeni haber yok. Paketteki önceki karar metni korundu."
+   "haberle_fark": "21 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-254037",
@@ -1624,7 +1625,7 @@
    ],
    "ne_dedi": "15 Aralık tarihli kesin komite kararında 17 başvuruda 8. maddenin ihlali tespit edildi. Manevi zarar için ihlal tespiti yeterli görüldü. Üç ay içinde ödenecek giderler 41424/21 ve 60974/21 için birlikte 300 avro, 40444/22 için 250 avro, 51542/21 için 4 avro.",
    "merkez_icin": "§§30–34 somut içerik, güvenlik riski ve menfaat dengesi istiyor. OHAL’den önceki olağan hukuk pratiğiyle OHAL arasında yeterli bağlantı kurulmadı.",
-   "haberle_fark": "20 Aralık seçkisinde bu karara ilişkin yeni haber yok. Paketteki önceki karar metni korundu."
+   "haberle_fark": "21 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-254043",
@@ -1636,7 +1637,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı madde 6/1 ihlali buldu, madde 8 ayrıca incelenmedi. 1.500 avro manevi tazminat üç ay içinde, maddi zarar ve gider talepleri reddedildi.",
    "merkez_icin": "§§22–23, ceza dosyalarının tarihleri ve fesihle ilişkisini açıklamadan sıralanmasını yeterli bulmuyor, kapatılmış derneğe üyelik bireyselleştirilmeli.",
-   "haberle_fark": "20 Aralık seçkisinde bu karara ilişkin yeni haber yok. Paketteki önceki karar metni korundu."
+   "haberle_fark": "21 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-253938",
@@ -1647,7 +1648,7 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararı, HSK kararına karşı yargı yolu yokluğu nedeniyle madde 6/1 ihlali buldu. Başvurucuya 2.000 avro manevi tazminat üç ay içinde ödenecek. Önceki ihraç ile sonraki kınama iki ayrı idari işlem olarak değerlendirildi.",
    "merkez_icin": "§§8–9, hâkimlik statüsündeki kişinin daha önce ihraç edilmiş olmasını sonraki disiplin uyuşmazlığının yargısal denetim dışı bırakılması için yeterli görmüyor.",
-   "haberle_fark": "20 Aralık seçkisinde bu karara ilişkin yeni haber yok. Paketteki önceki karar metni korundu."
+   "haberle_fark": "21 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-253937",
@@ -1659,72 +1660,66 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararında beş başvurucu için madde 3 ihlali bulundu, 15602/19 ve 6305/21’in diğer dönem şikâyetleri kabul edilemez. Manevi tazminatlar sırasıyla İnam 1.000, Demirtaş 5.000, Avcı 1.000, Tekelioğlu 1.000, Tosuner 3.000 avro, Demirtaş ve Avcı için 250’şer avro gider. Ödeme süresi üç ay.",
    "merkez_icin": "§9’daki kişi başına alan ve sürenin ağırlığı testi, ülke genelindeki kapasite istatistiğinden farklıdır. Karar başvurucuların tüm tutma dönemlerini kapsamaz.",
-   "haberle_fark": "20 Aralık seçkisinde bu karara ilişkin yeni haber yok. Paketteki önceki karar metni korundu."
+   "haberle_fark": "21 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   }
  ],
  "kronoloji": [],
- "dosya_derinlesmesi": [],
- "izlenecekler": [
-  "Kahraman’ın açıklaması sonrasında sağlık değerlendirmesi veya ret kararına ilişkin yeni bir işlem bildirildi mi? [b7433951fc]",
-  "Taşkaya dosyasında teslim kayıtları ve takipsizlik gerekçesi açıklandı mı? [438b5b49ae]",
-  "Belçika Maliye İdaresi veri türlerine göre etkilenen kişi sayılarını ve bildirimlerin tamamlanma durumunu açıkladı mı? [b67d6b1971]"
+ "dosya_derinlesmesi": [
+  {
+   "baslik": "Ezgi Önalan’ın ilk duruşmasında hangi bilgiler doğrulanabilecek?",
+   "alan": "Avukat hakları",
+   "elimizde": "MLSA takvimi 22 Aralık tarihine mahkeme ve saat bilgisini ekliyor [fcd3849a44]. ÇHD İstanbul Şube Başkanı Önalan tutuklu yargılanıyor. Takvimde iddianamenin mesleki çalışmalarla ilgili değerlendirmesine yer veriliyor.",
+   "eksik": "İddianamenin ve tutukluluk gerekçesinin tam metni pakette bulunmuyor. Hangi davranışın hangi delille ilişkilendirildiği özetten anlaşılamıyor.",
+   "izlenecek_adim": "İstanbul 26. Ağır Ceza Mahkemesindeki ilk oturum 22 Aralık saat 13.45 için planlandı. Oturumun gerçekleşmesi ve tutukluluk konusunda verilecek ara karar ayrı ayrı doğrulanmalı.",
+   "dayanak": "Mesleki faaliyetin isnatla bağının nasıl kurulduğu ile tutukluluğun sürdürülmesi için hangi gerekçelerin gösterildiği iki ayrı değerlendirme konusu.",
+   "kayitlar": [
+    "fcd3849a44"
+   ]
+  }
  ],
- "gun": "2026-12-20",
- "olusturma": "2026-12-20T07:48+00:00",
+ "izlenecekler": [
+  "Önalan’ın 22 Aralık duruşması gerçekleşti mi ve tutukluluk hakkında hangi gerekçe açıklandı? [fcd3849a44]",
+  "Basın İlan Kurumu otomatik üretim ölçütüne ilişkin bir uygulama kararı yayımladı mı? [8d68a07d57]",
+  "SPLM-N tutulan kişilerin yerlerini ailelere bildirdi mi? [bd677216aa]",
+  "Kahraman dosyasında ret kararına karşı itirazın sonucu açıklandı mı? [85cc266075]"
+ ],
+ "gun": "2026-12-21",
+ "olusturma": "2026-12-21T07:49+00:00",
  "model": "Codex",
  "arka_uc": "codex-sohbet",
- "kayit_sayisi": 50,
+ "kayit_sayisi": 31,
  "kullanilan_kayitlar": [
-  "b7433951fc",
-  "96ce87e5e9",
-  "d6a87ffb38",
-  "2cb2066b1f",
-  "059a0f6110",
-  "76fc9c9ec6",
-  "cfc1816967",
-  "a1aab143bc",
-  "85cb40e20d",
-  "c18fa3d8fe",
-  "c94f49d226",
-  "07664aedaf",
-  "f94d9feab4",
-  "1366621866",
-  "d949dbfd0f",
-  "dd2b9faf88",
-  "f503fbeeca",
-  "0ee3958d4b",
-  "d692b6c73a",
-  "6b2f100d39",
-  "f66bc93cda",
+  "bd677216aa",
+  "d0b67f166c",
+  "71d16c14f6",
+  "c680deb1ee",
+  "3f1638ece8",
+  "8ff9729c85",
+  "8f9061b67c",
+  "f1ae2ed9a9",
+  "0188ce6ad7",
+  "a8e640d1bd",
+  "c3a6f59402",
+  "72f37b81cb",
+  "aff4ca599c",
+  "bd126e5bcf",
+  "dda6896883",
+  "1a4b3422eb",
+  "ee0e1e1eaf",
+  "780782cc30",
+  "85cc266075",
   "e0f2b4efe6",
   "f27c91e60a",
+  "75c76bffe7",
   "887c61f206",
-  "37e2e623ac",
+  "c738111c38",
   "f71bbf9bcf",
   "3ff0540885",
-  "362075b6a4",
-  "8c750bc253",
-  "fa5718204e",
-  "f3ee4d46bf",
-  "aacff07ef0",
-  "6f1b420b15",
-  "7f1bc66a16",
-  "69931f2c02",
-  "ff9f5c09c1",
-  "48eda8a617",
   "dd55859209",
-  "5b77f2b271",
-  "671b37672a",
-  "aeb879ca9a",
-  "d741e0b7c0",
-  "0275fdfe68",
-  "35fe737831",
-  "5d619227d1",
-  "afcfa20f51",
-  "0800eb5250",
-  "438b5b49ae",
-  "b67d6b1971",
-  "02c875deb8"
+  "1ce9a24e54",
+  "8d68a07d57",
+  "fcd3849a44",
+  "7301768e58"
  ],
  "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
  "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
@@ -2022,8 +2017,8 @@
    "baslik": "Mart 2024 yerel seçimlerinden bu yana 40 CHP'li belediye başkanının tutuklanması ve bazı belediyelere kayyım atanması",
    "alan": "Yaptırım listeleri ve malvarlığı dondurma",
    "acildi": "2026-10-10",
-   "son_hareket": "2026-12-13",
-   "hareket_sayisi": 15
+   "son_hareket": "2026-12-21",
+   "hareket_sayisi": 16
   },
   {
    "id": "t94",
@@ -3582,8 +3577,8 @@
    "baslik": "Ezgi Önalan’ın 22 Aralık 2026 ilk duruşması ve mesleki faaliyetlerin delil gösterilmesi",
    "alan": "Avukat hakları",
    "acildi": "2026-12-14",
-   "son_hareket": "2026-12-14",
-   "hareket_sayisi": 0
+   "son_hareket": "2026-12-21",
+   "hareket_sayisi": 1
   },
   {
    "id": "t303",
@@ -3686,8 +3681,8 @@
    "baslik": "Tayfun Kahraman’ın ikinci AYM ihlal kararı sonrasında yeniden yargılama talebinin reddi",
    "alan": "AYM kararlarının uygulanması",
    "acildi": "2026-12-19",
-   "son_hareket": "2026-12-20",
-   "hareket_sayisi": 1
+   "son_hareket": "2026-12-21",
+   "hareket_sayisi": 2
   },
   {
    "id": "t316",
@@ -3719,6 +3714,22 @@
    "alan": "Belçika ve kişisel veriler",
    "acildi": "2026-12-20",
    "son_hareket": "2026-12-20",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t320",
+   "baslik": "Resmî İlan ve Reklam Yönetmeliği’nin 24. maddesinde otomatik içerik üretimi ve alıntı sınırlarının uygulanması",
+   "alan": "Basın özgürlüğü",
+   "acildi": "2026-12-21",
+   "son_hareket": "2026-12-21",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t321",
+   "baslik": "Sudan’ın Nuba Dağları’nda alıkonulan Otoro sivillerin akıbeti",
+   "alan": "Kişi özgürlüğü",
+   "acildi": "2026-12-21",
+   "son_hareket": "2026-12-21",
    "hareket_sayisi": 0
   }
  ]
