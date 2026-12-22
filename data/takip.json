@@ -1171,7 +1171,7 @@
    "neden": "Kayyım kararlarının bireyselleştirilmiş gerekçe taşıyıp taşımadığı, Bakanlar Komitesi'nin Uzan grubunda açık tuttuğu \"bireysel yargısal denetim olmaksızın otomatik dondurma\" başlığıyla doğrudan kesişiyor.",
    "acildi": "2026-09-20",
    "durum": "açık",
-   "son_hareket": "2026-10-24",
+   "son_hareket": "2026-12-22",
    "kayitlar": [
     "34948cbe40",
     "001-252500"
@@ -1205,10 +1205,15 @@
      "kayitlar": [
       "b293452e25"
      ]
+    },
+    {
+     "gun": "2026-12-22",
+     "not": "Ankara merkezli 14 ilde 38 kişi hakkında gözaltı kararı bildirildi. Fiilî gözaltı sayısı ve kayyım işlemleri doğrulanamadı. [06301c181c]",
+     "kayitlar": [
+      "06301c181c"
+     ]
     }
-   ],
-   "kontrol_gerekli": true,
-   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
+   ]
   },
   {
    "id": "t20",
@@ -4369,7 +4374,9 @@
       "6adfab3fd2"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t95",
@@ -7008,7 +7015,9 @@
    "kayitlar": [
     "1005584ecc"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t188",
@@ -8698,8 +8707,8 @@
    "alan": "AİHM başvuruları ve kararların icrası",
    "neden": "AYM'nin bireysel başvuru pratiği merkezin iç hukuk yolu ve icra dosyalarının doğrudan parçası; başkanlık değişiminin takvimi izlenmeli.",
    "acildi": "2026-11-30",
-   "durum": "açık",
-   "son_hareket": "2026-12-10",
+   "durum": "kapandı",
+   "son_hareket": "2026-12-22",
    "kayitlar": [
     "c9c4dfcffa"
    ],
@@ -8718,8 +8727,17 @@
      "kayitlar": [
       "d77fb6559c"
      ]
+    },
+    {
+     "gun": "2026-12-22",
+     "not": "9 Aralık seçiminden sonra beklenen devir 21 Aralık töreninde gerçekleşti. Muhterem İnce görevi devraldığı için seçim ve devir takibi tamamlandı. [f3ff8c79b2] [78adc510f9]",
+     "kayitlar": [
+      "f3ff8c79b2",
+      "78adc510f9"
+     ]
     }
-   ]
+   ],
+   "kapandi": "2026-12-22"
   },
   {
    "id": "t267",
@@ -9360,11 +9378,20 @@
    "neden": "Savcılığın raporlar hakkında vereceği karar henüz bilinmiyor. [cf672d04f0]",
    "acildi": "2026-12-17",
    "durum": "açık",
-   "son_hareket": "2026-12-17",
+   "son_hareket": "2026-12-22",
    "kayitlar": [
     "cf672d04f0"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-22",
+     "not": "Ailenin şikâyeti üzerine İstanbul Cumhuriyet Başsavcılığının yeni soruşturma başlattığı bildirildi. İnceleme kapsamı henüz bilinmiyor. [f7e316ee1e] [dd92452d9f]",
+     "kayitlar": [
+      "f7e316ee1e",
+      "dd92452d9f"
+     ]
+    }
+   ]
   },
   {
    "id": "t313",
@@ -9373,12 +9400,21 @@
    "neden": "14 Aralık sonrasındaki tedavi planı ile başvurunun resmî durumu bilinmiyor. [23af376770] [d323f601c9]",
    "acildi": "2026-12-18",
    "durum": "açık",
-   "son_hareket": "2026-12-18",
+   "son_hareket": "2026-12-22",
    "kayitlar": [
     "23af376770",
     "d323f601c9"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-22",
+     "not": "Yeni yayın önceki üç günlük hastane yatışında kelepçe kullanıldığı iddiasını aktarıyor. Erteleme talebinin sonucu yok. [425d392ca3] [be17861e4a]",
+     "kayitlar": [
+      "425d392ca3",
+      "be17861e4a"
+     ]
+    }
+   ]
   },
   {
    "id": "t314",
@@ -9401,7 +9437,7 @@
    "neden": "Ret gerekçesi, tebliğ ve olası itirazın sonucu açık. [02c875deb8] [7f57a55670]",
    "acildi": "2026-12-19",
    "durum": "açık",
-   "son_hareket": "2026-12-21",
+   "son_hareket": "2026-12-22",
    "kayitlar": [
     "02c875deb8",
     "7f57a55670"
@@ -9423,6 +9459,13 @@
      "kayitlar": [
       "85cc266075",
       "aff4ca599c"
+     ]
+    },
+    {
+     "gun": "2026-12-22",
+     "not": "Üç kuruluşun temsilcileri AYM kararlarının uygulanmasını istedi. Yeni mahkeme kararı bildirilmedi. [4cfbc38acd]",
+     "kayitlar": [
+      "4cfbc38acd"
      ]
     }
    ]
@@ -9508,8 +9551,34 @@
     "bd677216aa"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t322",
+   "baslik": "TCK 299 için Ocak 2027’de yeniden somut norm denetimi olasılığı",
+   "alan": "İfade özgürlüğü",
+   "neden": "MAZLUMDER’in bildirdiği tarihten sonra mahkemelerin başvurusu ve olası AYM işlemi izleniyor. [b7f6295585]",
+   "acildi": "2026-12-22",
+   "durum": "açık",
+   "son_hareket": "2026-12-22",
+   "kayitlar": [
+    "b7f6295585"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t323",
+   "baslik": "Derya Okatan’ın Bakırköy Kadın Cezaevi’nde tek kişilik hücreye alınması ve koğuş değişikliği",
+   "alan": "Cezaevi koşulları",
+   "neden": "İşlemin dayanağı, süresi ve eşyaların iadesi açık. [3c180fafef]",
+   "acildi": "2026-12-22",
+   "durum": "açık",
+   "son_hareket": "2026-12-22",
+   "kayitlar": [
+    "3c180fafef"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-21T07:49+00:00",
- "acik": 251
+ "guncelleme": "2026-12-22T07:52+00:00",
+ "acik": 252
 }
