@@ -1,54 +1,72 @@
 {
- "baslik": "Hrant Dink cinayetinde ailenin şikâyeti üzerine yeni soruşturma açıldı",
- "brifing": "İstanbul Cumhuriyet Başsavcılığı, Hrant Dink’in ailesinin şikâyeti üzerine yeni soruşturma başlattı [f7e316ee1e]. Ailenin sunduğu raporların hangi işlemlerle inceleneceği henüz bilinmiyor [dd92452d9f]. Avusturya’da VakifBank International AG’ye müşteri tanıma süreçlerindeki eksiklikler nedeniyle verilen 60 bin avroluk cezanın kesinleştiği açıklandı [5b9ffb61eb]. Türkiye’de MAZLUMDER, cumhurbaşkanına hakaret suçunu düzenleyen hükmün kaldırılmasını istedi [b7f6295585].",
+ "baslik": "Avukat Ezgi Önalan’ın ilk duruşmasında beraat ve tahliye kararı",
+ "brifing": "ÇHD İstanbul Şube Başkanı Ezgi Önalan hakkında beş ayı aşkın tutukluluğun ardından 22 Aralık’ta beraat ve tahliye kararı verildi [72ed978282]. Gerekçeli karar olmadan mahkemenin avukatlık faaliyetlerine ilişkin delilleri nasıl tarttığı bilinmiyor [197571b479]. İBB davasında savcılık Ekrem İmamoğlu için 377 yıl 9 aya kadar hapis istedi [18a534edaa]. Ordu Cezaevi’nden hastaneye kaldırılan Lokman Hekim Cinan’ın ölümünde sevk zamanına ilişkin bilgiler eksik [00faadc8af].",
  "one_cikanlar": [
   {
-   "baslik": "Dink ailesinin talebi üzerine savcılık soruşturma başlattı",
-   "alan": "Yaşam hakkı ve basın özgürlüğü",
-   "yenilik": "17 Aralık brifinginde ailenin iki rapora dayanan talebi izlemeye alınmıştı, savcılığın soruşturma açtığı 21 Aralık’ta bildirildi.",
-   "neden_onemli": "Ailenin başvurusu üzerine yeni bir soruşturma açılması, cinayetin işlenişine ilişkin itirazların resmî olarak incelenmesinin önünü açtı. Soruşturmanın kapsamı, özellikle raporlardaki farklı bulgular için yeni bir uzman incelemesi yapılıp yapılmayacağı henüz açıklanmadı. [f7e316ee1e] [dd92452d9f]",
+   "baslik": "Ezgi Önalan hakkında beraat ve tahliye kararı verildi",
+   "alan": "Savunma hakkı",
+   "yenilik": "Önceki brifingde beklenen 22 Aralık duruşmasında mahkeme ilk derece hükmünü açıkladı.",
+   "neden_onemli": "Önalan, müvekkillerini temsilen yürüttüğü faaliyetlerin örgüt üyeliğine delil gösterildiğini savundu. Mahkemenin hangi görüşmeyi hangi nedenle delil saymadığı gerekçeli kararla anlaşılabilir. Beraat tek başına ilk tutuklama gerekçelerinin hukuka aykırı bulunduğunu göstermiyor. [72ed978282] [197571b479]",
    "ayrintilar": [
-    "Hrant Dink 19 Ocak 2007’de Agos gazetesi önünde öldürüldü.",
-    "Anadolu Ajansı, ailenin önceki hafta İstanbul Cumhuriyet Başsavcılığına şikâyet dilekçesi verdiğini bildirdi."
+    "bianet, ÇHD’nin beraat ve tahliye kararını duyuran açıklamasına da yer verdi.",
+    "bianet mahkeme numarasını 26, Evrensel 25 olarak verdi. Duruşma tutanağı görülmedi."
    ],
-   "mekanizma": "Yeni delil iddiası ve etkili soruşturma",
-   "karsi_okuma": "SCF de AA’ya dayanıyor. Soruşturma açılması ikinci bir failin tespit edildiğini veya önceki hükmün değiştiğini göstermiyor.",
+   "mekanizma": "Mesleki faaliyetin delil değeri ve tutuklama",
+   "karsi_okuma": "Fiilî çıkış saati ve hükmün kesinleşip kesinleşmediği doğrulanamadı.",
    "kayitlar": [
-    "f7e316ee1e",
-    "dd92452d9f"
+    "72ed978282",
+    "197571b479"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Avusturya’da VakifBank International AG’ye verilen 60 bin avro ceza kesinleşti",
-   "alan": "Kara para aklamayla mücadele",
-   "yenilik": "İlk kez bu brifingde FMA’nın 21 Aralık duyurusundaki üç denetim eksikliği incelendi.",
-   "neden_onemli": "Avusturya Finansal Piyasalar Kurumu, müşteri kimliğini iş ilişkisi öncesinde doğrulamak üzere kurulmuş süreçlerin sürekli uygulanmasında eksiklik saptadı. Ayrıca fonların kaynağına ilişkin bilgileri doğrulayacak prosedürler ve çevrim içi kimlik tespiti kontrollerinin yazılı tanımı da kararın kapsamında. Bunlar, denetim sisteminin tasarımı ile günlük işleyişinin ayrı ayrı incelendiğini gösteriyor. [290fd75707] [5b9ffb61eb]",
+   "baslik": "İBB davasında savcılık hapis ve müsadere taleplerini sundu",
+   "alan": "Adil yargılanma ve mülkiyet",
+   "yenilik": "İlk kez bu brifingde 436 sanıklı davanın esas hakkındaki mütalaası ele alındı.",
+   "neden_onemli": "Savcılık, Ekrem İmamoğlu için 126 yıl 7 ay 15 gün ile 377 yıl 9 ay arasında hapis istedi. Savcılığın daha önce el konulan varlıklara ilişkin müsadere talebi, her bir varlığın iddia edilen suçla bağlantısının nasıl kurulduğu sorusunu gündeme getiriyor. Savunmanın her bir isnada ve malvarlığına ilişkin yanıtları izlenmeli. [18a534edaa] [3a48c3df8f]",
    "ayrintilar": [
-    "Yaptırımın muhatabı VakifBank International AG. FMA kesinleşen tutarı 60.000 avro olarak açıkladı.",
-    "Süreç FMABG madde 22 fıkra 2b kapsamında hızlandırılmış usulle tamamlandı."
+    "Dosya İstanbul 33. Ağır Ceza Mahkemesinde görülüyor.",
+    "ANKA, savcılığın müsadere talebinde TCK 54 ve 55’e dayandığını aktardı."
    ],
-   "mekanizma": "Müşteri tanıma ve özen yükümlülüklerinin idari denetimi",
-   "karsi_okuma": "Duyuruda belirli bir müşterinin para akladığı veya terörizmi finanse ettiği yönünde tespit yok.",
+   "mekanizma": "Esas hakkında mütalaa ve müsadere talebi",
+   "karsi_okuma": "Mahkemenin hükmü henüz görülmedi. Bu gelişme AİHM’deki tutukluluk başvurusunun sonucunu göstermiyor.",
    "kayitlar": [
-    "290fd75707",
-    "5b9ffb61eb"
+    "18a534edaa",
+    "3a48c3df8f"
    ],
-   "guven": "yüksek"
+   "guven": "orta"
   },
   {
-   "baslik": "MAZLUMDER, TCK 299’un kaldırılması çağrısında bulundu",
-   "alan": "İfade özgürlüğü",
-   "yenilik": "İlk kez bu brifingde 14 Aralık tarihli raporun anayasal denetim takvimi ve istatistikleri ele alındı.",
-   "neden_onemli": "MAZLUMDER, tutuklama ve uzun yargılamaların beraat eden kişiler üzerinde de caydırıcı etki yaratabildiğini savunuyor. Örgüt, cumhurbaşkanının siyasi parti başkanı olabilmesi ışığında özel ceza korumasını tartışmaya açıyor. Rapordaki süre değerlendirmesi mahkemelerin yeniden itiraz yoluna başvurabilmesiyle ilgili. [b7f6295585]",
+   "baslik": "Ordu Cezaevi’nden hastaneye sevk edilen Lokman Hekim Cinan öldü",
+   "alan": "Yaşam hakkı",
+   "yenilik": "İlk kez bu brifingde Cinan’ın 21 Aralık’ta hastanede öldüğü bilgisi yer aldı.",
+   "neden_onemli": "TR724’e göre Cinan kalp rahatsızlığı nedeniyle hastaneye kaldırıldı. Tıbbi müdahalenin zamanında yapılıp yapılmadığını değerlendirmek için ilk şikâyet, revir muayenesi ve hastane kabul saatlerinin karşılaştırılması gerekiyor. [00faadc8af] [cd062f6aa3]",
    "ayrintilar": [
-    "SCF’nin aktardığı raporda 2014–2021 için 194.162 soruşturma, 44.675 dava ve 16.993 mahkûmiyet yer alıyor.",
-    "Rapora göre 2025’te açılan 28.105 soruşturma TCK 299, 300 ve 301’in toplamı. Yalnızca 299’a ait sayı ayrıştırılamıyor."
+    "58 yaşındaki eski polis memuruna 6 yıl 3 ay hapis cezası verildiği bildirildi.",
+    "TR724, Cinan’ın yaklaşık bir yıldır Ordu Cezaevi’nde tutulduğunu aktardı."
    ],
-   "mekanizma": "Anayasa madde 152 kapsamında somut norm denetimi",
-   "karsi_okuma": "3 Ocak 2027 tarihi derneğin on yıllık süre hesabı. Bu tarih hükmün sona ereceği veya AYM’nin yeni bir başvuruyu kabul ettiği anlamına gelmiyor.",
+   "mekanizma": "Ölümün araştırılması ve tıbbi kayıtların korunması",
+   "karsi_okuma": "SCF aynı habere dayanıyor. Kesin ölüm nedeni ve olası ihmal hakkında tıbbi rapor görülmedi.",
    "kayitlar": [
-    "b7f6295585"
+    "00faadc8af",
+    "cd062f6aa3"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "Caner Koç, hastane sevklerinin engellendiği iddiasıyla açlık grevine başladı",
+   "alan": "Sağlık hakkı",
+   "yenilik": "İlk kez bu brifingde Adana’daki süresiz açlık grevi ve mahpusların şikâyeti incelendi.",
+   "neden_onemli": "Mahpuslar ağız içi aramayı reddettiklerinde hastane sevklerinin iptal edildiğini ileri sürdü. Sevk çizelgeleri ile arama tutanaklarının aynı tarihler için karşılaştırılması, iptallerin gerekçesini sınamaya yardımcı olabilir. Grev süresince Koç’un sağlık takibi de ayrıca önem taşıyor. [7e37fe9fea] [a4c2b66c0d]",
+   "ayrintilar": [
+    "İddia Adana F Tipi Yüksek Güvenlikli Cezaevi’ne ilişkin.",
+    "Mahpusların aktardığı yaklaşık beş yıllık süre hastaneye erişim sorununa ilişkin."
+   ],
+   "mekanizma": "Sevk öncesi arama ve tedaviye erişim",
+   "karsi_okuma": "Medyascope’un aktardığı şikâyetleri doğrulayacak idari yanıt veya sevk kayıtları görülmedi.",
+   "kayitlar": [
+    "7e37fe9fea",
+    "a4c2b66c0d"
    ],
    "guven": "orta"
   }
@@ -57,79 +75,36 @@
   {
    "alan": "Süleymanlılar soruşturması",
    "durum": "olağan",
-   "not": "Bold, Ankara merkezli 14 ilde 38 kişi hakkında gözaltı kararı bildiriyor. Ekimdeki 12 il kaydıyla kişi sayısı aynı olsa da kapsam farklı. Fiilen kaç kişinin yakalandığı ve yeni bir kayyım işlemi doğrulanmadı. [06301c181c]",
+   "not": "14 ildeki 38 gözaltı kararı önceki brifingde yer alan 22 Aralık operasyonuna ait. Fiilen gözaltına alınanların sayısı doğrulanamadı. Bu sayı eski dosyadaki 29 kişiye eklenmedi. [a370a2a088]",
    "kayitlar": [
-    "06301c181c"
-   ]
-  },
-  {
-   "alan": "Terörizmin finansmanı",
-   "durum": "olağan",
-   "not": "FATF değerlendirmesini aktaran iki haber, küçük transferlere ilişkin soruşturma sayısı ile karmaşık finansman ağlarının ortaya çıkarılması arasındaki farkı vurguluyor. Haberler aynı rapora dayanıyor. Siyasi hedefleme yorumu Nordic Monitor’a ait. Haberlerden tekil bağışların suç oluşturduğu çıkarılamaz. [8804699ace] [890ff2a8aa]",
-   "kayitlar": [
-    "8804699ace",
-    "890ff2a8aa"
-   ]
-  },
-  {
-   "alan": "Yaptırım ihlalleri",
-   "durum": "olağan",
-   "not": "FinCEN ihbar ödülleri için nihai kuralı duyurdu. Kuralın Federal Register’da yayımdan 30 gün sonra yürürlüğe girmesi, ödemelerin Haziran 2027’de başlaması bekleniyor. Bu iki tarih farklı aşamalara ait. [598d1ff2c2]",
-   "kayitlar": [
-    "598d1ff2c2"
+    "a370a2a088"
    ]
   },
   {
    "alan": "Belçika ve idari gözetim",
    "durum": "olağan",
-   "not": "Move koalisyonunun 2025 raporu altı idari gözetim merkezindeki haftalık gözlemlere dayanıyor. Özet, belirli bir kişinin tutulmasının hukuka uygunluğu hakkında değerlendirme yapmaya yetmiyor. [21be70511e]",
+   "not": "JRS Belgium beşinci izleme raporunda 2025 yılına ilişkin ülke verileriyle ziyaret ettiği merkezlerdeki gözlemlerini ayrı sunuyor. Önceki Move raporuyla merkezlerin kapsamı karşılaştırılmadan sayılar toplanamaz. [fce69e8d8c]",
    "kayitlar": [
-    "21be70511e"
+    "fce69e8d8c"
    ]
   },
   {
-   "alan": "Cezaevinde sağlık",
+   "alan": "Özel hayat",
    "durum": "olağan",
-   "not": "Solidarity with OTHERS, Asuman Birinci’nin hastanede üç gün kelepçeli tutulduğunu aktardı. Önceki yatışa ilişkin bu yayın yeni bir sevk göstermiyor. Keziban Çakar için yalnızca başlık düzeyinde bilgi var. Ölüm soruşturması hakkında yeni bir belge görülmedi. [be17861e4a] [425d392ca3] [60c18bd6ea]",
+   "not": "OCCRP’ye göre Atina’da mahkemeye sunulan sözleşme Yunanistan istihbarat teşkilatını Predator müşterisi, ek beyan ise tek kullanıcı olarak gösteriyor. Bu özet belirli bir kişiye yönelik kullanım veya Intellexa’nın tedarik zincirindeki belirli bir işlem için kanıt sağlamıyor. [ab756f4ba2]",
    "kayitlar": [
-    "be17861e4a",
-    "425d392ca3",
-    "60c18bd6ea"
-   ]
-  },
-  {
-   "alan": "AYM kararlarının uygulanması",
-   "durum": "olağan",
-   "not": "Şehir Plancıları Odası, DİSK ve İstanbul Tabip Odası temsilcileri Tayfun Kahraman hakkında AYM kararlarının uygulanmasını istedi. Ret kararına yönelik itirazın sonucu açıklanmadı. [4cfbc38acd]",
-   "kayitlar": [
-    "4cfbc38acd"
-   ]
-  },
-  {
-   "alan": "AYM başkanlığı",
-   "durum": "olağan",
-   "not": "9 Aralık seçiminden sonra açık kalan devir teslim, 21 Aralık töreninde gerçekleşti. Kadir Özkaya başkanlığı Muhterem İnce’ye devretti. Tören tarihi ile daha önce bildirilen 22 Aralık görev süresi sonu ayrı kaydedildi. [f3ff8c79b2] [78adc510f9]",
-   "kayitlar": [
-    "f3ff8c79b2",
-    "78adc510f9"
-   ]
-  },
-  {
-   "alan": "Basın özgürlüğü",
-   "durum": "olağan",
-   "not": "Sendika ve milletvekili açıklamalarına göre gazeteci Derya Okatan tek kişilik hücreden eşyaları olmadan başka koğuşa nakledildi. Ayrı bir kayıtta soL Haber, 818 bin takipçili Facebook sayfasına erişimin engellendiğini bildirdi. İşlemlerin gerekçeli kararları görülmedi. [3c180fafef] [6cdd7ec623]",
-   "kayitlar": [
-    "3c180fafef",
-    "6cdd7ec623"
+    "ab756f4ba2"
    ]
   },
   {
    "alan": "Kaynak denetimi",
    "durum": "olağan",
-   "not": "Yaklaşık 24 saatlik pencerede 45 kaydın 41’i yeni. Seçki dışından beş kayıt ve üç doğrulama kaynağı eklendi. SCF ile AA’nın aynı olayı aktarması iki bağımsız teyit olarak sayılmadı. Refworld, Justice Square ve Yargıtay Karar Arama dahil 15 kaynakta tarama hatası görüldü. Takip sonuçları erişilebilen kayıtlarla sınırlı. [dd92452d9f] [f7e316ee1e]",
+   "not": "Yaklaşık 24 saatlik pencerede seçilen 45 kaydın 23’ü yeni. Seçki dışından iki kayıt ve beş ek haber incelendi. Aynı haberi aktaran yayınlar bağımsız teyit sayılmadı. Yargıtay Karar Arama, CGRS/CGRA, European Database of Asylum Law, Justice Square ve BM Özel Usulleri dahil 17 kaynakta tarama hatası vardı. Hareket görülmeyen dosyalarda değerlendirme erişilebilen kaynaklarla sınırlı. [72ed978282] [197571b479] [00faadc8af] [cd062f6aa3]",
    "kayitlar": [
-    "dd92452d9f",
-    "f7e316ee1e"
+    "72ed978282",
+    "197571b479",
+    "00faadc8af",
+    "cd062f6aa3"
    ]
   }
  ],
@@ -137,1538 +112,1542 @@
   {
    "id": "t1",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t2",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t3",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t4",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t6",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t7",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t11",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t12",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t15",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t16",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t17",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t19",
-   "durum": "hareket var",
-   "not": "Ankara merkezli 14 ilde 38 kişi hakkında gözaltı kararı bildirildi. Fiilî gözaltı sayısı ve kayyım işlemleri doğrulanamadı. [06301c181c]",
-   "kayitlar": [
-    "06301c181c"
-   ]
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t21",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t23",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t24",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t25",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t30",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t31",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t32",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t33",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t34",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t40",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t42",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t43",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t46",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t47",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t56",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t60",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t62",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t66",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t69",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t72",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t74",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t75",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t83",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t87",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t92",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t94",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t95",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t96",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t99",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t102",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t103",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t104",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t106",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t109",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t111",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t112",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t115",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t117",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t119",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t120",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t121",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t124",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t125",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t126",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t127",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t128",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t129",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t130",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t131",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t132",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t133",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t134",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t135",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t136",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t137",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t138",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t139",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t140",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t141",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t142",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t143",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t144",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t145",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t146",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t147",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t148",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t149",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t150",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t151",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t152",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t153",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t154",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t155",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t156",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t157",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t158",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t159",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t160",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t161",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t162",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t163",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t164",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t165",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t166",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t167",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t168",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t169",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t170",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t171",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t172",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t173",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t174",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t175",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t176",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t177",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t178",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t179",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t180",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t181",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t182",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t183",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t184",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t185",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t186",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t187",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t188",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t189",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t190",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t191",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t192",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t193",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t194",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t195",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t196",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t197",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t198",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t199",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t200",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t201",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t202",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t203",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t204",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t205",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t206",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t207",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t208",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t209",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t210",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t211",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t212",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t213",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t214",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t215",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t216",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t217",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t218",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t219",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t220",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t221",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t222",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t223",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t224",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t225",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t226",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t227",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t228",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t229",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t230",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t231",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t232",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t233",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t234",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t235",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t236",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t237",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t238",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t239",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t240",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t241",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t242",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t243",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t244",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t245",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t246",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t247",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t248",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t249",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t250",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t251",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t252",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t253",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t254",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t255",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t256",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t257",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t258",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t259",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t260",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t261",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t262",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t263",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t264",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t265",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
-  },
-  {
-   "id": "t266",
-   "durum": "kapandı",
-   "not": "9 Aralık seçiminden sonra beklenen devir 21 Aralık töreninde gerçekleşti. Muhterem İnce görevi devraldığı için seçim ve devir takibi tamamlandı. [f3ff8c79b2] [78adc510f9]",
-   "kayitlar": [
-    "f3ff8c79b2",
-    "78adc510f9"
-   ]
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t267",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t268",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t269",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t270",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t271",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t272",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t273",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t274",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t275",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t276",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t277",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t278",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t279",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t280",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t281",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t282",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t283",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t284",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t285",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t286",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t287",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t288",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t289",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t290",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t291",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t292",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t293",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t294",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t295",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t296",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t297",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t298",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t299",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t300",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t301",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t302",
-   "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "durum": "hareket var",
+   "kayitlar": [
+    "72ed978282",
+    "197571b479"
+   ],
+   "not": "22 Aralık ilk duruşmasında beraat ve tahliye kararı bildirildi. Gerekçeli karar ve kanun yolu durumu izlenecek. [72ed978282] [197571b479]"
   },
   {
    "id": "t303",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t304",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t305",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t306",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t307",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t308",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t309",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t310",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t311",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t312",
-   "durum": "hareket var",
-   "not": "Ailenin şikâyeti üzerine İstanbul Cumhuriyet Başsavcılığının yeni soruşturma başlattığı bildirildi. İnceleme kapsamı henüz bilinmiyor. [f7e316ee1e] [dd92452d9f]",
-   "kayitlar": [
-    "f7e316ee1e",
-    "dd92452d9f"
-   ]
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t313",
-   "durum": "hareket var",
-   "not": "Yeni yayın önceki üç günlük hastane yatışında kelepçe kullanıldığı iddiasını aktarıyor. Erteleme talebinin sonucu yok. [425d392ca3] [be17861e4a]",
-   "kayitlar": [
-    "425d392ca3",
-    "be17861e4a"
-   ]
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t314",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t315",
-   "durum": "hareket var",
-   "not": "Üç kuruluşun temsilcileri AYM kararlarının uygulanmasını istedi. Yeni mahkeme kararı bildirilmedi. [4cfbc38acd]",
-   "kayitlar": [
-    "4cfbc38acd"
-   ]
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t316",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t317",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t318",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t319",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t320",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t321",
    "durum": "hareket yok",
-   "not": "",
-   "kayitlar": []
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t322",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t323",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   }
  ],
  "yeni_takip": [
   {
-   "baslik": "TCK 299 için Ocak 2027’de yeniden somut norm denetimi olasılığı",
-   "alan": "İfade özgürlüğü",
-   "neden": "MAZLUMDER’in bildirdiği tarihten sonra mahkemelerin başvurusu ve olası AYM işlemi izleniyor. [b7f6295585]",
+   "baslik": "Lokman Hekim Cinan’ın hastanede ölümü ve Ordu Cezaevi sevk kayıtları",
+   "alan": "Yaşam hakkı",
+   "neden": "Sevk saatleri ve ölüm hakkında bağımsız inceleme yapılıp yapılmadığı izlenecek. [00faadc8af]",
    "kayitlar": [
-    "b7f6295585"
+    "00faadc8af"
    ]
   },
   {
-   "baslik": "Derya Okatan’ın Bakırköy Kadın Cezaevi’nde tek kişilik hücreye alınması ve koğuş değişikliği",
-   "alan": "Cezaevi koşulları",
-   "neden": "İşlemin dayanağı, süresi ve eşyaların iadesi açık. [3c180fafef]",
+   "baslik": "Caner Koç’un Adana F Tipi Cezaevi’nde açlık grevi ve sevk şikâyeti",
+   "alan": "Sağlık hakkı",
+   "neden": "Tıbbi izlem ve sevk iptallerine ilişkin idari yanıt bekleniyor. [7e37fe9fea]",
    "kayitlar": [
-    "3c180fafef"
+    "7e37fe9fea"
+   ]
+  },
+  {
+   "baslik": "İBB davasında esas hakkındaki mütalaaya karşı savunmalar ve müsadere talepleri",
+   "alan": "Adil yargılanma",
+   "neden": "Savunma takvimi ve her bir malvarlığına ilişkin karar izlenecek. [18a534edaa]",
+   "kayitlar": [
+    "18a534edaa"
    ]
   }
  ],
@@ -1682,7 +1661,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı 30 başvurucuda madde 5/1 ihlali buldu. Kalan madde 5 şikâyetleri ayrıca incelenmedi. 46580/20 hariç her başvurucuya manevi zarar ve giderler için birlikte 5.000 avro üç ay içinde, maddi zarar talepleri reddedildi.",
    "merkez_icin": "§§13–16, ByLock ve diğer dolaylı unsurları ek somut delil ve ilk tutukluluk anı üzerinden değerlendiriyor, sonraki mahkûmiyetin esası hakkında hüküm değil.",
-   "haberle_fark": "22 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "23 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-254037",
@@ -1693,7 +1672,7 @@
    ],
    "ne_dedi": "15 Aralık tarihli kesin komite kararında 17 başvuruda 8. maddenin ihlali tespit edildi. Manevi zarar için ihlal tespiti yeterli görüldü. Üç ay içinde ödenecek giderler 41424/21 ve 60974/21 için birlikte 300 avro, 40444/22 için 250 avro, 51542/21 için 4 avro.",
    "merkez_icin": "§§30–34 somut içerik, güvenlik riski ve menfaat dengesi istiyor. OHAL’den önceki olağan hukuk pratiğiyle OHAL arasında yeterli bağlantı kurulmadı.",
-   "haberle_fark": "22 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "23 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-254043",
@@ -1705,7 +1684,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı madde 6/1 ihlali buldu, madde 8 ayrıca incelenmedi. 1.500 avro manevi tazminat üç ay içinde, maddi zarar ve gider talepleri reddedildi.",
    "merkez_icin": "§§22–23, ceza dosyalarının tarihleri ve fesihle ilişkisini açıklamadan sıralanmasını yeterli bulmuyor, kapatılmış derneğe üyelik bireyselleştirilmeli.",
-   "haberle_fark": "22 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "23 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-253938",
@@ -1716,7 +1695,7 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararı, HSK kararına karşı yargı yolu yokluğu nedeniyle madde 6/1 ihlali buldu. Başvurucuya 2.000 avro manevi tazminat üç ay içinde ödenecek. Önceki ihraç ile sonraki kınama iki ayrı idari işlem olarak değerlendirildi.",
    "merkez_icin": "§§8–9, hâkimlik statüsündeki kişinin daha önce ihraç edilmiş olmasını sonraki disiplin uyuşmazlığının yargısal denetim dışı bırakılması için yeterli görmüyor.",
-   "haberle_fark": "22 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "23 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-253937",
@@ -1728,37 +1707,43 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararında beş başvurucu için madde 3 ihlali bulundu, 15602/19 ve 6305/21’in diğer dönem şikâyetleri kabul edilemez. Manevi tazminatlar sırasıyla İnam 1.000, Demirtaş 5.000, Avcı 1.000, Tekelioğlu 1.000, Tosuner 3.000 avro, Demirtaş ve Avcı için 250’şer avro gider. Ödeme süresi üç ay.",
    "merkez_icin": "§9’daki kişi başına alan ve sürenin ağırlığı testi, ülke genelindeki kapasite istatistiğinden farklıdır. Karar başvurucuların tüm tutma dönemlerini kapsamaz.",
-   "haberle_fark": "22 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "23 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   }
  ],
  "kronoloji": [],
  "dosya_derinlesmesi": [],
  "izlenecekler": [
-  "Dink soruşturmasında raporlara ilişkin yeni bir bilirkişi incelemesi istendi mi? [f7e316ee1e]",
-  "14 ildeki operasyonda kaç kişi fiilen gözaltına alındı ve hangi sevk kararları verildi? [06301c181c]",
-  "Okatan’ın koğuş değişikliğine ilişkin idari karar ve eşyalarının teslim durumu açıklandı mı? [3c180fafef]",
-  "Birinci’nin hastane sonrasındaki tedavisi ve infaz ertelemesi hakkında resmî yanıt var mı? [425d392ca3]"
+  "Önalan’ın gerekçeli kararı açıklandı mı, savcılık istinafa başvurdu mu? [72ed978282]",
+  "Cinan’ın sevk ve hastane kabul saatleri ile ölüm incelemesinin sonucu açıklandı mı? [00faadc8af]",
+  "Koç’un hastane sevki gerçekleşti mi ve sağlık takibi nasıl yürütülüyor? [7e37fe9fea]",
+  "İBB davasında mütalaaya karşı savunmalar için hangi süre verildi? [18a534edaa]"
  ],
- "gun": "2026-12-22",
- "olusturma": "2026-12-22T07:52+00:00",
+ "gun": "2026-12-23",
+ "olusturma": "2026-12-23T07:51+00:00",
  "model": "Codex",
  "arka_uc": "codex-sohbet",
- "kayit_sayisi": 53,
+ "kayit_sayisi": 52,
  "kullanilan_kayitlar": [
+  "cd062f6aa3",
+  "f34072792e",
+  "887e208850",
+  "a4c2b66c0d",
+  "05c8fa2ab2",
+  "3a48c3df8f",
+  "a370a2a088",
+  "f57a75809f",
+  "422ce3bbd3",
+  "bd9d128976",
+  "77a757a741",
+  "60bb6c5d7f",
   "a208c852ec",
   "bed75c8ac5",
   "7c14be8e06",
-  "0d3aaa0e18",
-  "255dfaac8d",
-  "b7f6295585",
+  "a308a4e742",
   "e14c03ec03",
   "598d1ff2c2",
-  "3c180fafef",
-  "3102bd1caf",
-  "8804699ace",
-  "00231702c7",
-  "dd92452d9f",
   "936a4b204b",
+  "bd677216aa",
   "b9b5307575",
   "890ff2a8aa",
   "290fd75707",
@@ -1771,33 +1756,26 @@
   "425d392ca3",
   "0d6d545107",
   "8cab1f4c34",
-  "0bf4e56519",
-  "bd677216aa",
   "7ef7fed1ea",
-  "71d16c14f6",
-  "c680deb1ee",
-  "ec28733d65",
-  "e833c17118",
-  "0d3e500815",
-  "e4e52b13dd",
-  "8cf83d19d1",
-  "70fc0ed5c3",
-  "214396862c",
-  "85874229cd",
-  "83c5e2faa8",
-  "0a3062f248",
-  "a085973b25",
-  "6de053964a",
-  "0573134a22",
-  "92f7ed00eb",
-  "06301c181c",
-  "f3ff8c79b2",
-  "4cfbc38acd",
-  "21be70511e",
-  "6cdd7ec623",
-  "f7e316ee1e",
-  "78adc510f9",
-  "5b9ffb61eb"
+  "0bf4e56519",
+  "1569e6d6ef",
+  "be5a9eb594",
+  "d482918310",
+  "a5d25db58b",
+  "2bf0448858",
+  "2dcbf58e4b",
+  "b9241afc8d",
+  "1bf798c4fb",
+  "765c52cc97",
+  "497233eb9e",
+  "1cd90db805",
+  "ab756f4ba2",
+  "fce69e8d8c",
+  "72ed978282",
+  "197571b479",
+  "00faadc8af",
+  "7e37fe9fea",
+  "18a534edaa"
  ],
  "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
  "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
@@ -3647,8 +3625,8 @@
    "baslik": "Ezgi Önalan’ın 22 Aralık 2026 ilk duruşması ve mesleki faaliyetlerin delil gösterilmesi",
    "alan": "Avukat hakları",
    "acildi": "2026-12-14",
-   "son_hareket": "2026-12-21",
-   "hareket_sayisi": 1
+   "son_hareket": "2026-12-23",
+   "hareket_sayisi": 2
   },
   {
    "id": "t303",
@@ -3816,6 +3794,30 @@
    "alan": "Cezaevi koşulları",
    "acildi": "2026-12-22",
    "son_hareket": "2026-12-22",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t324",
+   "baslik": "Lokman Hekim Cinan’ın hastanede ölümü ve Ordu Cezaevi sevk kayıtları",
+   "alan": "Yaşam hakkı",
+   "acildi": "2026-12-23",
+   "son_hareket": "2026-12-23",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t325",
+   "baslik": "Caner Koç’un Adana F Tipi Cezaevi’nde açlık grevi ve sevk şikâyeti",
+   "alan": "Sağlık hakkı",
+   "acildi": "2026-12-23",
+   "son_hareket": "2026-12-23",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t326",
+   "baslik": "İBB davasında esas hakkındaki mütalaaya karşı savunmalar ve müsadere talepleri",
+   "alan": "Adil yargılanma",
+   "acildi": "2026-12-23",
+   "son_hareket": "2026-12-23",
    "hareket_sayisi": 0
   }
  ]

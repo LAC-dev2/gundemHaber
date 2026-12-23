@@ -5214,7 +5214,9 @@
       "4624187b43"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t121",
@@ -7072,7 +7074,9 @@
    "kayitlar": [
     "4624187b43"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t191",
@@ -7085,7 +7089,9 @@
    "kayitlar": [
     "4996554cd4"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t192",
@@ -9236,7 +9242,7 @@
    "neden": "Tutukluluk ve mesleki delil iddiaları var; ilk duruşma sonucu ve özgün belgeler bekleniyor.",
    "acildi": "2026-12-14",
    "durum": "açık",
-   "son_hareket": "2026-12-21",
+   "son_hareket": "2026-12-23",
    "kayitlar": [
     "b927c06219",
     "7cfebd0388"
@@ -9247,6 +9253,14 @@
      "not": "MLSA ilk duruşmayı 22 Aralık saat 13.45, İstanbul 26. Ağır Ceza Mahkemesi olarak listeledi. Henüz duruşma sonucu yok. [fcd3849a44]",
      "kayitlar": [
       "fcd3849a44"
+     ]
+    },
+    {
+     "gun": "2026-12-23",
+     "not": "22 Aralık ilk duruşmasında beraat ve tahliye kararı bildirildi. Gerekçeli karar ve kanun yolu durumu izlenecek. [72ed978282] [197571b479]",
+     "kayitlar": [
+      "72ed978282",
+      "197571b479"
      ]
     }
    ]
@@ -9577,8 +9591,47 @@
     "3c180fafef"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t324",
+   "baslik": "Lokman Hekim Cinan’ın hastanede ölümü ve Ordu Cezaevi sevk kayıtları",
+   "alan": "Yaşam hakkı",
+   "neden": "Sevk saatleri ve ölüm hakkında bağımsız inceleme yapılıp yapılmadığı izlenecek. [00faadc8af]",
+   "acildi": "2026-12-23",
+   "durum": "açık",
+   "son_hareket": "2026-12-23",
+   "kayitlar": [
+    "00faadc8af"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t325",
+   "baslik": "Caner Koç’un Adana F Tipi Cezaevi’nde açlık grevi ve sevk şikâyeti",
+   "alan": "Sağlık hakkı",
+   "neden": "Tıbbi izlem ve sevk iptallerine ilişkin idari yanıt bekleniyor. [7e37fe9fea]",
+   "acildi": "2026-12-23",
+   "durum": "açık",
+   "son_hareket": "2026-12-23",
+   "kayitlar": [
+    "7e37fe9fea"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t326",
+   "baslik": "İBB davasında esas hakkındaki mütalaaya karşı savunmalar ve müsadere talepleri",
+   "alan": "Adil yargılanma",
+   "neden": "Savunma takvimi ve her bir malvarlığına ilişkin karar izlenecek. [18a534edaa]",
+   "acildi": "2026-12-23",
+   "durum": "açık",
+   "son_hareket": "2026-12-23",
+   "kayitlar": [
+    "18a534edaa"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-22T07:52+00:00",
- "acik": 252
+ "guncelleme": "2026-12-23T07:51+00:00",
+ "acik": 255
 }
