@@ -1,110 +1,120 @@
 {
- "baslik": "Avukat Ezgi Önalan’ın ilk duruşmasında beraat ve tahliye kararı",
- "brifing": "ÇHD İstanbul Şube Başkanı Ezgi Önalan hakkında beş ayı aşkın tutukluluğun ardından 22 Aralık’ta beraat ve tahliye kararı verildi [72ed978282]. Gerekçeli karar olmadan mahkemenin avukatlık faaliyetlerine ilişkin delilleri nasıl tarttığı bilinmiyor [197571b479]. İBB davasında savcılık Ekrem İmamoğlu için 377 yıl 9 aya kadar hapis istedi [18a534edaa]. Ordu Cezaevi’nden hastaneye kaldırılan Lokman Hekim Cinan’ın ölümünde sevk zamanına ilişkin bilgiler eksik [00faadc8af].",
+ "baslik": "Türkiye ve Türkmenistan göç mutabakatı imzaladı, geri kabul sistemini görüştü",
+ "brifing": "Türkiye ve Türkmenistan göç alanında iş birliği için mutabakat zaptı imzaladı [d55b33906f]. Görüşmede ele alınan Geri Kabul Vaka Yönetim Sisteminin kullanıma açıldığına dair bilgi yok [d2e7b51d78]. Japonya’nın ABD’ye iade ettiği Su Yuanmiao hakkındaki yeni iddianame 22 Aralık’ta açıklandı [b84489c913]. İstanbul’daki casusluk davasında mahkeme Merdan Yanardağ’ın adli kontrolle tahliyesine, diğer üç sanığın tutukluluğunun sürmesine karar verdi [3f18c8134f].",
  "one_cikanlar": [
   {
-   "baslik": "Ezgi Önalan hakkında beraat ve tahliye kararı verildi",
-   "alan": "Savunma hakkı",
-   "yenilik": "Önceki brifingde beklenen 22 Aralık duruşmasında mahkeme ilk derece hükmünü açıkladı.",
-   "neden_onemli": "Önalan, müvekkillerini temsilen yürüttüğü faaliyetlerin örgüt üyeliğine delil gösterildiğini savundu. Mahkemenin hangi görüşmeyi hangi nedenle delil saymadığı gerekçeli kararla anlaşılabilir. Beraat tek başına ilk tutuklama gerekçelerinin hukuka aykırı bulunduğunu göstermiyor. [72ed978282] [197571b479]",
+   "baslik": "Türkiye ile Türkmenistan geri kabul dosyalarının elektronik takibini görüştü",
+   "alan": "Göç ve geri kabul",
+   "yenilik": "İlk kez bu brifingde iki ülkenin imzaladığı göç mutabakatı ve sistemin olası kullanımı ele alındı.",
+   "neden_onemli": "Göç İdaresinin duyurusu mutabakatın imzalandığını bildiriyor. TRT Avaz’a göre heyetler, Türkiye’nin Özbekistan ile kullandığı Geri Kabul Vaka Yönetim Sisteminin (RCMS) Türkmenistan ile paylaşılmasını da görüştü. Bireysel dosyalarda hangi bilgilerin karşı tarafa iletilebileceğini değerlendirmek için mutabakat metni ve varsa uygulama protokolü gerekiyor. [d55b33906f] [d2e7b51d78]",
    "ayrintilar": [
-    "bianet, ÇHD’nin beraat ve tahliye kararını duyuran açıklamasına da yer verdi.",
-    "bianet mahkeme numarasını 26, Evrensel 25 olarak verdi. Duruşma tutanağı görülmedi."
+    "Görüşmede Türkiye Göç İdaresi Başkanı Muhammet Selami Yazıcı ile Türkmenistan Devlet Göç Hizmetleri Başkanı Amanmuhammet Sazakov yer aldı.",
+    "Açıklanan amaç, göç alanında ortak çalışmalara hukuki çerçeve sağlamak."
    ],
-   "mekanizma": "Mesleki faaliyetin delil değeri ve tutuklama",
-   "karsi_okuma": "Fiilî çıkış saati ve hükmün kesinleşip kesinleşmediği doğrulanamadı.",
+   "mekanizma": "Göç idareleri arasında iş birliği ve kişisel veri aktarımı",
+   "karsi_okuma": "Kurum kaydında yalnızca başlık düzeyinde bilgi var. Görüşme, kişisel veri aktarımının başladığını veya belirli bir kişi hakkında geri gönderme kararı alındığını göstermiyor.",
    "kayitlar": [
-    "72ed978282",
-    "197571b479"
+    "d55b33906f",
+    "d2e7b51d78"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "İBB davasında savcılık hapis ve müsadere taleplerini sundu",
-   "alan": "Adil yargılanma ve mülkiyet",
-   "yenilik": "İlk kez bu brifingde 436 sanıklı davanın esas hakkındaki mütalaası ele alındı.",
-   "neden_onemli": "Savcılık, Ekrem İmamoğlu için 126 yıl 7 ay 15 gün ile 377 yıl 9 ay arasında hapis istedi. Savcılığın daha önce el konulan varlıklara ilişkin müsadere talebi, her bir varlığın iddia edilen suçla bağlantısının nasıl kurulduğu sorusunu gündeme getiriyor. Savunmanın her bir isnada ve malvarlığına ilişkin yanıtları izlenmeli. [18a534edaa] [3a48c3df8f]",
+   "baslik": "Japonya Su Yuanmiao’yu ABD’ye iade etti",
+   "alan": "İade ve mali suçlar",
+   "yenilik": "İlk kez bu brifingde 21 Aralık’ta tamamlanan teslim ve ertesi gün açıklanan iddianame incelendi.",
+   "neden_onemli": "ABD Adalet Bakanlığına göre Su Yuanmiao, Japonya’dan iade edilerek 21 Aralık akşamı ABD’ye ulaştı. Federal savcılık ertesi gün Su ile diğer sanıklar hakkındaki önceki iddianamenin yerini alan metni açıkladı. Japonya’nın iade kararının kapsamı görülmeden yeni metindeki hangi isnatların teslim kararına girdiği belirlenemiyor. [b84489c913] [cd3856116f]",
    "ayrintilar": [
-    "Dosya İstanbul 33. Ağır Ceza Mahkemesinde görülüyor.",
-    "ANKA, savcılığın müsadere talebinde TCK 54 ve 55’e dayandığını aktardı."
+    "Savcılık Myanmar’daki tesislerde kripto para yatırımı vaadiyle dolandırıcılık yapıldığını ileri sürüyor.",
+    "İddianamede elektronik iletişim yoluyla dolandırıcılık ve para aklama amacıyla anlaşma suçlamaları da var."
    ],
-   "mekanizma": "Esas hakkında mütalaa ve müsadere talebi",
-   "karsi_okuma": "Mahkemenin hükmü henüz görülmedi. Bu gelişme AİHM’deki tutukluluk başvurusunun sonucunu göstermiyor.",
+   "mekanizma": "İade kararının kapsamı ve kovuşturulan fiiller",
+   "karsi_okuma": "ABD duyurusunun alt başlığında 10 bine kadar, OCCRP özetinde 10 binden fazla çalışan geçiyor. Tesis kapsamları eşleşmediği için ortak sayı çıkarılamıyor. Suçlamalar hükme bağlanmış değil.",
    "kayitlar": [
-    "18a534edaa",
-    "3a48c3df8f"
+    "b84489c913",
+    "cd3856116f"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Ordu Cezaevi’nden hastaneye sevk edilen Lokman Hekim Cinan öldü",
-   "alan": "Yaşam hakkı",
-   "yenilik": "İlk kez bu brifingde Cinan’ın 21 Aralık’ta hastanede öldüğü bilgisi yer aldı.",
-   "neden_onemli": "TR724’e göre Cinan kalp rahatsızlığı nedeniyle hastaneye kaldırıldı. Tıbbi müdahalenin zamanında yapılıp yapılmadığını değerlendirmek için ilk şikâyet, revir muayenesi ve hastane kabul saatlerinin karşılaştırılması gerekiyor. [00faadc8af] [cd062f6aa3]",
+   "baslik": "Casusluk davasında Yanardağ’a adli kontrol, üç sanığa tutukluluğun devamı",
+   "alan": "Özgürlük ve güvenlik",
+   "yenilik": "Dünkü İBB mütalaasından ayrı olan casusluk dosyasında 23 Aralık’ta dördüncü duruşma yapıldı.",
+   "neden_onemli": "SCF savcının tutukluluğun devamı talebini aktardı. DHA’nın güncellenen haberine göre İstanbul 25. Ağır Ceza Mahkemesi Ekrem İmamoğlu, Necati Özkan ve Hüseyin Gün’ün tutukluluğunu sürdürdü. Merdan Yanardağ’ın ev hapsi ve yurt dışına çıkış yasağıyla tahliyesine karar verdi. Tedbirlerin neden farklılaştığını değerlendirmek için her sanığa ilişkin gerekçe gerekiyor. [2526d1a476] [3f18c8134f]",
    "ayrintilar": [
-    "58 yaşındaki eski polis memuruna 6 yıl 3 ay hapis cezası verildiği bildirildi.",
-    "TR724, Cinan’ın yaklaşık bir yıldır Ordu Cezaevi’nde tutulduğunu aktardı."
+    "Mahkeme dosyanın esas hakkında mütalaa hazırlanması için savcıya gönderilmesine karar verdi.",
+    "Sonraki duruşma 16 Mart 2027’ye bırakıldı."
    ],
-   "mekanizma": "Ölümün araştırılması ve tıbbi kayıtların korunması",
-   "karsi_okuma": "SCF aynı habere dayanıyor. Kesin ölüm nedeni ve olası ihmal hakkında tıbbi rapor görülmedi.",
+   "mekanizma": "Tutukluluğun kişiye göre değerlendirilmesi",
+   "karsi_okuma": "İstihbarat raporlarının asılları ve gerekçeli ara karar görülmedi. Suçlamanın esası hakkında hüküm yok.",
    "kayitlar": [
-    "00faadc8af",
-    "cd062f6aa3"
+    "2526d1a476",
+    "3f18c8134f"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Caner Koç, hastane sevklerinin engellendiği iddiasıyla açlık grevine başladı",
-   "alan": "Sağlık hakkı",
-   "yenilik": "İlk kez bu brifingde Adana’daki süresiz açlık grevi ve mahpusların şikâyeti incelendi.",
-   "neden_onemli": "Mahpuslar ağız içi aramayı reddettiklerinde hastane sevklerinin iptal edildiğini ileri sürdü. Sevk çizelgeleri ile arama tutanaklarının aynı tarihler için karşılaştırılması, iptallerin gerekçesini sınamaya yardımcı olabilir. Grev süresince Koç’un sağlık takibi de ayrıca önem taşıyor. [7e37fe9fea] [a4c2b66c0d]",
+   "baslik": "Mardin’de Diyar Koç’a üç suçtan toplam 13 yıl 6 ay hapis cezası verildi",
+   "alan": "Kötü muamele iddiaları ve adil yargılanma",
+   "yenilik": "İlk kez bu brifingde 22 Aralık tarihli üçüncü duruşmada verilen hüküm incelendi.",
+   "neden_onemli": "Mardin 2. Ağır Ceza Mahkemesinin verdiği cezalar İlke TV haberinde ayrı ayrı gösteriliyor. SCF başlığındaki 13 yıl ile haberin özetindeki 13 yıl 6 ay farklı. Üç cezanın toplamı özetteki süreyle örtüşüyor. [7fa26dd5bc] [f95e0afcab]",
    "ayrintilar": [
-    "İddia Adana F Tipi Yüksek Güvenlikli Cezaevi’ne ilişkin.",
-    "Mahpusların aktardığı yaklaşık beş yıllık süre hastaneye erişim sorununa ilişkin."
+    "Örgüt üyeliğinden 7 yıl 6 ay, örgüt propagandasından 2 yıl ve askerî yasak bölgeye girmekten 4 yıl ceza bildirildi.",
+    "Avukat Rıdvan Kurt, istinaf yolunun açık olduğunu belirtti."
    ],
-   "mekanizma": "Sevk öncesi arama ve tedaviye erişim",
-   "karsi_okuma": "Medyascope’un aktardığı şikâyetleri doğrulayacak idari yanıt veya sevk kayıtları görülmedi.",
+   "mekanizma": "İlk derece hükmü ve ayrı kötü muamele iddiası",
+   "karsi_okuma": "Koç’un gözaltı sırasında darbedildiği iddiası hakkında ayrı soruşturma yürütülüp yürütülmediği ve hükmün kesinleşme durumu doğrulanamadı.",
    "kayitlar": [
-    "7e37fe9fea",
-    "a4c2b66c0d"
+    "7fa26dd5bc",
+    "f95e0afcab"
    ],
    "guven": "orta"
   }
  ],
  "alan_notlari": [
   {
+   "alan": "Hollanda’da iltica yargılaması",
+   "durum": "olağan",
+   "not": "Lahey Mahkemesinin 18 Aralık tarihli ECLI:NL:RBDHA:2026:38213 sayılı karar özetine göre davacı kendi imkânlarıyla Türkiye’ye dönünce hukuki yarar kalmadığından dava kabul edilemez bulundu. NL26.48019 ve NL26.48020 numaralı dosyaların özeti Türkiye’ye dönüş riskinin esastan değerlendirildiğini göstermiyor. [499541dea2]",
+   "kayitlar": [
+    "499541dea2"
+   ]
+  },
+  {
+   "alan": "Yaş doğrulama ve özel hayat",
+   "durum": "olağan",
+   "not": "Kasım ayındaki yürürlük kaydından sonra açılmış üç dava saptandı. İFÖD 9 Aralık’ta, 4 ve 8 Aralık tarihli davalarda Danıştaydan yönetmeliğin iptali ve yürütmesinin durdurulması ile kanun hükümlerinin AYM’ye taşınmasının istendiğini duyurdu. Yeni haberde bu taleplerin sonucu yok. [1ba5bda18c] [e4053b3092]",
+   "kayitlar": [
+    "1ba5bda18c",
+    "e4053b3092"
+   ]
+  },
+  {
+   "alan": "AYM kararlarının uygulanması",
+   "durum": "olağan",
+   "not": "Adalet Bakanı Akın Gürlek 23 Aralık’ta İstanbul 13. Ağır Ceza Mahkemesinin Tayfun Kahraman hakkındaki ihlal kararının gereğini yerine getirdiğini savundu. Solidarity with OTHERS başlığında 83 barodan 60’ının tahliye istediği bildiriliyor. Açıklamalar itirazın sonucu hakkında bilgi vermiyor. [3114fdf2ba] [52929dafb7] [84dd43b0c2]",
+   "kayitlar": [
+    "3114fdf2ba",
+    "52929dafb7",
+    "84dd43b0c2"
+   ]
+  },
+  {
    "alan": "Süleymanlılar soruşturması",
    "durum": "olağan",
-   "not": "14 ildeki 38 gözaltı kararı önceki brifingde yer alan 22 Aralık operasyonuna ait. Fiilen gözaltına alınanların sayısı doğrulanamadı. Bu sayı eski dosyadaki 29 kişiye eklenmedi. [a370a2a088]",
+   "not": "Solidarity with OTHERS başlığında ağustostan bu yana 137 tutuklama bildiriliyor. Salı günkü 38 gözaltı kararı önceki brifingde yer aldı. Bu 38 kişiden kaçının fiilen yakalandığı veya tutuklandığı toplam sayıdan çıkarılamaz. [f0c25ec06b]",
    "kayitlar": [
-    "a370a2a088"
-   ]
-  },
-  {
-   "alan": "Belçika ve idari gözetim",
-   "durum": "olağan",
-   "not": "JRS Belgium beşinci izleme raporunda 2025 yılına ilişkin ülke verileriyle ziyaret ettiği merkezlerdeki gözlemlerini ayrı sunuyor. Önceki Move raporuyla merkezlerin kapsamı karşılaştırılmadan sayılar toplanamaz. [fce69e8d8c]",
-   "kayitlar": [
-    "fce69e8d8c"
-   ]
-  },
-  {
-   "alan": "Özel hayat",
-   "durum": "olağan",
-   "not": "OCCRP’ye göre Atina’da mahkemeye sunulan sözleşme Yunanistan istihbarat teşkilatını Predator müşterisi, ek beyan ise tek kullanıcı olarak gösteriyor. Bu özet belirli bir kişiye yönelik kullanım veya Intellexa’nın tedarik zincirindeki belirli bir işlem için kanıt sağlamıyor. [ab756f4ba2]",
-   "kayitlar": [
-    "ab756f4ba2"
+    "f0c25ec06b"
    ]
   },
   {
    "alan": "Kaynak denetimi",
    "durum": "olağan",
-   "not": "Yaklaşık 24 saatlik pencerede seçilen 45 kaydın 23’ü yeni. Seçki dışından iki kayıt ve beş ek haber incelendi. Aynı haberi aktaran yayınlar bağımsız teyit sayılmadı. Yargıtay Karar Arama, CGRS/CGRA, European Database of Asylum Law, Justice Square ve BM Özel Usulleri dahil 17 kaynakta tarama hatası vardı. Hareket görülmeyen dosyalarda değerlendirme erişilebilen kaynaklarla sınırlı. [72ed978282] [197571b479] [00faadc8af] [cd062f6aa3]",
+   "not": "Yaklaşık 24 saatlik pencerede 45 kaydın 36’sı yeni. Seçki dışından bir akış kaydı ve altı doğrulama kaynağı eklendi. Okuma paketinde üç haberin tam metni vardı. FIDH Türkiye, Turkey Tribunal, Justice Square, Avocats.be ve Anadolu Ajansı dahil 15 kaynakta tarama hatası kaydedildi. AA’nın Kahraman haberi ayrıca kontrol edildi. Hareket görülmeyen dosyalarda sonuç erişilebilen kaynaklarla sınırlı. [d2e7b51d78] [3114fdf2ba] [d55b33906f]",
    "kayitlar": [
-    "72ed978282",
-    "197571b479",
-    "00faadc8af",
-    "cd062f6aa3"
+    "d2e7b51d78",
+    "3114fdf2ba",
+    "d55b33906f"
    ]
   }
  ],
@@ -177,9 +187,11 @@
   },
   {
    "id": "t19",
-   "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "durum": "hareket var",
+   "kayitlar": [
+    "f0c25ec06b"
+   ],
+   "not": "Kaynak başlığında ağustostan bu yana toplam 137 tutuklama bildirildi. Son operasyondaki 38 kararın uygulama sonucu belirsiz. [f0c25ec06b]"
   },
   {
    "id": "t21",
@@ -345,9 +357,12 @@
   },
   {
    "id": "t96",
-   "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "durum": "hareket var",
+   "kayitlar": [
+    "e4053b3092",
+    "1ba5bda18c"
+   ],
+   "not": "İFÖD’ün 9 Aralık açıklamasında bildirilen üç Danıştay davası takibe eklendi. Yürütmenin durdurulmasına ilişkin karar görülmedi. [e4053b3092] [1ba5bda18c]"
   },
   {
    "id": "t99",
@@ -1491,12 +1506,9 @@
   },
   {
    "id": "t302",
-   "durum": "hareket var",
-   "kayitlar": [
-    "72ed978282",
-    "197571b479"
-   ],
-   "not": "22 Aralık ilk duruşmasında beraat ve tahliye kararı bildirildi. Gerekçeli karar ve kanun yolu durumu izlenecek. [72ed978282] [197571b479]"
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t303",
@@ -1572,9 +1584,12 @@
   },
   {
    "id": "t315",
-   "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "durum": "hareket var",
+   "kayitlar": [
+    "3114fdf2ba",
+    "84dd43b0c2"
+   ],
+   "not": "Bakan yerel mahkemenin ihlal kararını uyguladığını savundu. Baroların tahliye talebi aktarıldı. Yeni yargı kararı saptanmadı. [3114fdf2ba] [84dd43b0c2]"
   },
   {
    "id": "t316",
@@ -1623,31 +1638,50 @@
    "durum": "hareket yok",
    "kayitlar": [],
    "not": ""
+  },
+  {
+   "id": "t324",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t325",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t326",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   }
  ],
  "yeni_takip": [
   {
-   "baslik": "Lokman Hekim Cinan’ın hastanede ölümü ve Ordu Cezaevi sevk kayıtları",
-   "alan": "Yaşam hakkı",
-   "neden": "Sevk saatleri ve ölüm hakkında bağımsız inceleme yapılıp yapılmadığı izlenecek. [00faadc8af]",
+   "baslik": "Türkiye–Türkmenistan göç mutabakatı ve RCMS paylaşımı",
+   "alan": "Göç ve geri kabul",
+   "neden": "Mutabakatın tam metni ve kişisel veri aktarımına ilişkin uygulama hükümleri izlenecek. [d2e7b51d78] [d55b33906f]",
    "kayitlar": [
-    "00faadc8af"
+    "d2e7b51d78",
+    "d55b33906f"
    ]
   },
   {
-   "baslik": "Caner Koç’un Adana F Tipi Cezaevi’nde açlık grevi ve sevk şikâyeti",
-   "alan": "Sağlık hakkı",
-   "neden": "Tıbbi izlem ve sevk iptallerine ilişkin idari yanıt bekleniyor. [7e37fe9fea]",
+   "baslik": "İstanbul 25. Ağır Ceza Mahkemesindeki siyasal casusluk davası ve 16 Mart 2027 duruşması",
+   "alan": "Özgürlük ve güvenlik",
+   "neden": "Mütalaa ile her sanık için tedbir gerekçeleri izlenecek. [3f18c8134f]",
    "kayitlar": [
-    "7e37fe9fea"
+    "3f18c8134f"
    ]
   },
   {
-   "baslik": "İBB davasında esas hakkındaki mütalaaya karşı savunmalar ve müsadere talepleri",
-   "alan": "Adil yargılanma",
-   "neden": "Savunma takvimi ve her bir malvarlığına ilişkin karar izlenecek. [18a534edaa]",
+   "baslik": "Diyar Koç’un Mardin’deki mahkûmiyeti ve gözaltında darp iddiası",
+   "alan": "Kötü muamele yasağı",
+   "neden": "İstinaf başvurusu ve darp iddiası hakkında ayrı soruşturma olup olmadığı izlenecek. [7fa26dd5bc]",
    "kayitlar": [
-    "18a534edaa"
+    "7fa26dd5bc"
    ]
   }
  ],
@@ -1661,7 +1695,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı 30 başvurucuda madde 5/1 ihlali buldu. Kalan madde 5 şikâyetleri ayrıca incelenmedi. 46580/20 hariç her başvurucuya manevi zarar ve giderler için birlikte 5.000 avro üç ay içinde, maddi zarar talepleri reddedildi.",
    "merkez_icin": "§§13–16, ByLock ve diğer dolaylı unsurları ek somut delil ve ilk tutukluluk anı üzerinden değerlendiriyor, sonraki mahkûmiyetin esası hakkında hüküm değil.",
-   "haberle_fark": "23 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "24 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-254037",
@@ -1672,7 +1706,7 @@
    ],
    "ne_dedi": "15 Aralık tarihli kesin komite kararında 17 başvuruda 8. maddenin ihlali tespit edildi. Manevi zarar için ihlal tespiti yeterli görüldü. Üç ay içinde ödenecek giderler 41424/21 ve 60974/21 için birlikte 300 avro, 40444/22 için 250 avro, 51542/21 için 4 avro.",
    "merkez_icin": "§§30–34 somut içerik, güvenlik riski ve menfaat dengesi istiyor. OHAL’den önceki olağan hukuk pratiğiyle OHAL arasında yeterli bağlantı kurulmadı.",
-   "haberle_fark": "23 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "24 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-254043",
@@ -1684,7 +1718,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı madde 6/1 ihlali buldu, madde 8 ayrıca incelenmedi. 1.500 avro manevi tazminat üç ay içinde, maddi zarar ve gider talepleri reddedildi.",
    "merkez_icin": "§§22–23, ceza dosyalarının tarihleri ve fesihle ilişkisini açıklamadan sıralanmasını yeterli bulmuyor, kapatılmış derneğe üyelik bireyselleştirilmeli.",
-   "haberle_fark": "23 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "24 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-253938",
@@ -1695,7 +1729,7 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararı, HSK kararına karşı yargı yolu yokluğu nedeniyle madde 6/1 ihlali buldu. Başvurucuya 2.000 avro manevi tazminat üç ay içinde ödenecek. Önceki ihraç ile sonraki kınama iki ayrı idari işlem olarak değerlendirildi.",
    "merkez_icin": "§§8–9, hâkimlik statüsündeki kişinin daha önce ihraç edilmiş olmasını sonraki disiplin uyuşmazlığının yargısal denetim dışı bırakılması için yeterli görmüyor.",
-   "haberle_fark": "23 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "24 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-253937",
@@ -1707,75 +1741,75 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararında beş başvurucu için madde 3 ihlali bulundu, 15602/19 ve 6305/21’in diğer dönem şikâyetleri kabul edilemez. Manevi tazminatlar sırasıyla İnam 1.000, Demirtaş 5.000, Avcı 1.000, Tekelioğlu 1.000, Tosuner 3.000 avro, Demirtaş ve Avcı için 250’şer avro gider. Ödeme süresi üç ay.",
    "merkez_icin": "§9’daki kişi başına alan ve sürenin ağırlığı testi, ülke genelindeki kapasite istatistiğinden farklıdır. Karar başvurucuların tüm tutma dönemlerini kapsamaz.",
-   "haberle_fark": "23 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "24 Aralık seçkisinde bu karara ilişkin yeni haber yok. Önceki HUDOC metni değişmedi."
   }
  ],
  "kronoloji": [],
  "dosya_derinlesmesi": [],
  "izlenecekler": [
-  "Önalan’ın gerekçeli kararı açıklandı mı, savcılık istinafa başvurdu mu? [72ed978282]",
-  "Cinan’ın sevk ve hastane kabul saatleri ile ölüm incelemesinin sonucu açıklandı mı? [00faadc8af]",
-  "Koç’un hastane sevki gerçekleşti mi ve sağlık takibi nasıl yürütülüyor? [7e37fe9fea]",
-  "İBB davasında mütalaaya karşı savunmalar için hangi süre verildi? [18a534edaa]"
+  "Mutabakat metninde RCMS erişimi, veri türleri ve paylaşım sınırları düzenlendi mi? [d2e7b51d78]",
+  "Japonya’nın iade kararındaki fiiller ile yeni iddianamenin kapsamı örtüşüyor mu? [b84489c913]",
+  "Danıştay yaş doğrulama yönetmeliği için yürütmenin durdurulması talebini karara bağladı mı? [e4053b3092]",
+  "Casusluk davasında savcılık 16 Mart öncesinde mütalaasını sundu mu? [3f18c8134f]"
  ],
- "gun": "2026-12-23",
- "olusturma": "2026-12-23T07:51+00:00",
+ "gun": "2026-12-24",
+ "olusturma": "2026-12-24T07:54+00:00",
  "model": "Codex",
  "arka_uc": "codex-sohbet",
  "kayit_sayisi": 52,
  "kullanilan_kayitlar": [
-  "cd062f6aa3",
+  "d55b33906f",
+  "53413bed5a",
+  "bffde53db9",
+  "f95e0afcab",
+  "2526d1a476",
+  "e4bcd0e0d4",
+  "26c844ad7d",
+  "52929dafb7",
+  "1ba5bda18c",
+  "a583bc9861",
+  "e20b7ab4da",
+  "f0c25ec06b",
+  "84dd43b0c2",
+  "e92cfef39b",
+  "de76907afa",
   "f34072792e",
-  "887e208850",
-  "a4c2b66c0d",
-  "05c8fa2ab2",
-  "3a48c3df8f",
-  "a370a2a088",
+  "a308a4e742",
   "f57a75809f",
+  "184d6cf4ca",
   "422ce3bbd3",
+  "8cab1f4c34",
   "bd9d128976",
   "77a757a741",
   "60bb6c5d7f",
-  "a208c852ec",
-  "bed75c8ac5",
-  "7c14be8e06",
-  "a308a4e742",
-  "e14c03ec03",
-  "598d1ff2c2",
-  "936a4b204b",
-  "bd677216aa",
-  "b9b5307575",
-  "890ff2a8aa",
-  "290fd75707",
-  "79acb35319",
-  "184d6cf4ca",
-  "be2f3306aa",
-  "be17861e4a",
-  "60c18bd6ea",
-  "a5b6432033",
-  "425d392ca3",
-  "0d6d545107",
-  "8cab1f4c34",
-  "7ef7fed1ea",
-  "0bf4e56519",
-  "1569e6d6ef",
-  "be5a9eb594",
-  "d482918310",
-  "a5d25db58b",
-  "2bf0448858",
-  "2dcbf58e4b",
-  "b9241afc8d",
-  "1bf798c4fb",
-  "765c52cc97",
-  "497233eb9e",
-  "1cd90db805",
-  "ab756f4ba2",
-  "fce69e8d8c",
-  "72ed978282",
-  "197571b479",
-  "00faadc8af",
-  "7e37fe9fea",
-  "18a534edaa"
+  "499541dea2",
+  "2df6518d4d",
+  "d60b1458b7",
+  "4dcd51ac45",
+  "e3fa80ba6a",
+  "a14a09c97a",
+  "c76e915ebf",
+  "aec36b753d",
+  "792eb39c0f",
+  "afaf7f9726",
+  "cf196b0c98",
+  "07827ebb9a",
+  "51a78040ef",
+  "47e504452a",
+  "2a866aafaa",
+  "cda2697cba",
+  "8c359484d8",
+  "8b4514a13d",
+  "a0f508fbd3",
+  "4fa7c6ab91",
+  "f809bca516",
+  "cd3856116f",
+  "d2e7b51d78",
+  "b84489c913",
+  "3f18c8134f",
+  "7fa26dd5bc",
+  "e4053b3092",
+  "3114fdf2ba"
  ],
  "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
  "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
@@ -1873,8 +1907,8 @@
    "baslik": "Süleymanlılar soruşturması: 23 şirkete atanan kayyımların dayanağı ve gözaltına alınan 29 kişinin akıbeti",
    "alan": "Yaptırım listeleri ve malvarlığı dondurma",
    "acildi": "2026-09-20",
-   "son_hareket": "2026-12-22",
-   "hareket_sayisi": 5
+   "son_hareket": "2026-12-24",
+   "hareket_sayisi": 6
   },
   {
    "id": "t21",
@@ -2097,8 +2131,8 @@
    "baslik": "10 Ekim 2026 tarihli Sosyal Ağ Sağlayıcı Tarafından Çocuklara Özgü Ayrıştırılmış Hizmet Sunulmasına ve Yaş Doğrulamaya İlişkin Yönetmelik",
    "alan": "İfade ve basın özgürlüğü",
    "acildi": "2026-10-11",
-   "son_hareket": "2026-11-03",
-   "hareket_sayisi": 5
+   "son_hareket": "2026-12-24",
+   "hareket_sayisi": 6
   },
   {
    "id": "t99",
@@ -3729,8 +3763,8 @@
    "baslik": "Tayfun Kahraman’ın ikinci AYM ihlal kararı sonrasında yeniden yargılama talebinin reddi",
    "alan": "AYM kararlarının uygulanması",
    "acildi": "2026-12-19",
-   "son_hareket": "2026-12-22",
-   "hareket_sayisi": 3
+   "son_hareket": "2026-12-24",
+   "hareket_sayisi": 4
   },
   {
    "id": "t316",
@@ -3818,6 +3852,30 @@
    "alan": "Adil yargılanma",
    "acildi": "2026-12-23",
    "son_hareket": "2026-12-23",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t327",
+   "baslik": "Türkiye–Türkmenistan göç mutabakatı ve RCMS paylaşımı",
+   "alan": "Göç ve geri kabul",
+   "acildi": "2026-12-24",
+   "son_hareket": "2026-12-24",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t328",
+   "baslik": "İstanbul 25. Ağır Ceza Mahkemesindeki siyasal casusluk davası ve 16 Mart 2027 duruşması",
+   "alan": "Özgürlük ve güvenlik",
+   "acildi": "2026-12-24",
+   "son_hareket": "2026-12-24",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t329",
+   "baslik": "Diyar Koç’un Mardin’deki mahkûmiyeti ve gözaltında darp iddiası",
+   "alan": "Kötü muamele yasağı",
+   "acildi": "2026-12-24",
+   "son_hareket": "2026-12-24",
    "hareket_sayisi": 0
   }
  ]

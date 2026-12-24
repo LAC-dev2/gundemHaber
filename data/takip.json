@@ -1171,7 +1171,7 @@
    "neden": "Kayyım kararlarının bireyselleştirilmiş gerekçe taşıyıp taşımadığı, Bakanlar Komitesi'nin Uzan grubunda açık tuttuğu \"bireysel yargısal denetim olmaksızın otomatik dondurma\" başlığıyla doğrudan kesişiyor.",
    "acildi": "2026-09-20",
    "durum": "açık",
-   "son_hareket": "2026-12-22",
+   "son_hareket": "2026-12-24",
    "kayitlar": [
     "34948cbe40",
     "001-252500"
@@ -1211,6 +1211,13 @@
      "not": "Ankara merkezli 14 ilde 38 kişi hakkında gözaltı kararı bildirildi. Fiilî gözaltı sayısı ve kayyım işlemleri doğrulanamadı. [06301c181c]",
      "kayitlar": [
       "06301c181c"
+     ]
+    },
+    {
+     "gun": "2026-12-24",
+     "not": "Kaynak başlığında ağustostan bu yana toplam 137 tutuklama bildirildi. Son operasyondaki 38 kararın uygulama sonucu belirsiz. [f0c25ec06b]",
+     "kayitlar": [
+      "f0c25ec06b"
      ]
     }
    ]
@@ -4464,7 +4471,7 @@
    "neden": "Siber Güvenlik Başkanlığı'nca çıkarılan yönetmelik, sosyal ağ sağlayıcılarına yeni yükümlülükler getiriyor; merkezin 5651 sayılı Kanun kaynaklı erişim engeli dosyalarıyla aynı düzenleyici alanda duruyor.",
    "acildi": "2026-10-11",
    "durum": "açık",
-   "son_hareket": "2026-11-03",
+   "son_hareket": "2026-12-24",
    "kayitlar": [
     "9c64e0ccf0"
    ],
@@ -4503,10 +4510,16 @@
      "kayitlar": [
       "849402a59e"
      ]
+    },
+    {
+     "gun": "2026-12-24",
+     "not": "İFÖD’ün 9 Aralık açıklamasında bildirilen üç Danıştay davası takibe eklendi. Yürütmenin durdurulmasına ilişkin karar görülmedi. [e4053b3092] [1ba5bda18c]",
+     "kayitlar": [
+      "e4053b3092",
+      "1ba5bda18c"
+     ]
     }
-   ],
-   "kontrol_gerekli": true,
-   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
+   ]
   },
   {
    "id": "t97",
@@ -9451,7 +9464,7 @@
    "neden": "Ret gerekçesi, tebliğ ve olası itirazın sonucu açık. [02c875deb8] [7f57a55670]",
    "acildi": "2026-12-19",
    "durum": "açık",
-   "son_hareket": "2026-12-22",
+   "son_hareket": "2026-12-24",
    "kayitlar": [
     "02c875deb8",
     "7f57a55670"
@@ -9480,6 +9493,14 @@
      "not": "Üç kuruluşun temsilcileri AYM kararlarının uygulanmasını istedi. Yeni mahkeme kararı bildirilmedi. [4cfbc38acd]",
      "kayitlar": [
       "4cfbc38acd"
+     ]
+    },
+    {
+     "gun": "2026-12-24",
+     "not": "Bakan yerel mahkemenin ihlal kararını uyguladığını savundu. Baroların tahliye talebi aktarıldı. Yeni yargı kararı saptanmadı. [3114fdf2ba] [84dd43b0c2]",
+     "kayitlar": [
+      "3114fdf2ba",
+      "84dd43b0c2"
      ]
     }
    ]
@@ -9630,8 +9651,48 @@
     "18a534edaa"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t327",
+   "baslik": "Türkiye–Türkmenistan göç mutabakatı ve RCMS paylaşımı",
+   "alan": "Göç ve geri kabul",
+   "neden": "Mutabakatın tam metni ve kişisel veri aktarımına ilişkin uygulama hükümleri izlenecek. [d2e7b51d78] [d55b33906f]",
+   "acildi": "2026-12-24",
+   "durum": "açık",
+   "son_hareket": "2026-12-24",
+   "kayitlar": [
+    "d2e7b51d78",
+    "d55b33906f"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t328",
+   "baslik": "İstanbul 25. Ağır Ceza Mahkemesindeki siyasal casusluk davası ve 16 Mart 2027 duruşması",
+   "alan": "Özgürlük ve güvenlik",
+   "neden": "Mütalaa ile her sanık için tedbir gerekçeleri izlenecek. [3f18c8134f]",
+   "acildi": "2026-12-24",
+   "durum": "açık",
+   "son_hareket": "2026-12-24",
+   "kayitlar": [
+    "3f18c8134f"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t329",
+   "baslik": "Diyar Koç’un Mardin’deki mahkûmiyeti ve gözaltında darp iddiası",
+   "alan": "Kötü muamele yasağı",
+   "neden": "İstinaf başvurusu ve darp iddiası hakkında ayrı soruşturma olup olmadığı izlenecek. [7fa26dd5bc]",
+   "acildi": "2026-12-24",
+   "durum": "açık",
+   "son_hareket": "2026-12-24",
+   "kayitlar": [
+    "7fa26dd5bc"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-23T07:51+00:00",
- "acik": 255
+ "guncelleme": "2026-12-24T07:54+00:00",
+ "acik": 258
 }
