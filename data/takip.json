@@ -225,7 +225,7 @@
    "neden": "Derdest Türkiye dosyaları 2026'nın ilk sekiz ayında 18.464'ten 23.850'ye çıktı; artış Mahkeme'nin toplam net birikim artışından büyük. Grup dosyalarının işlem hızı icra dosyaları için belirleyici olacak.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-12-16",
+   "son_hareket": "2026-12-25",
    "kayitlar": [
     "d5c63e300b"
    ],
@@ -416,6 +416,13 @@
      "not": "Küçük ve diğerleri, 30 başvurucunun ilk tutukluluğunda md.5/1 ihlalini saptayan yeni kesin karar olarak eklendi; güncel toplam derdest sayısı verilmedi ve Yalçınkaya mahkûmiyetleriyle karıştırılmadı [d65c10f485].",
      "kayitlar": [
       "d65c10f485"
+     ]
+    },
+    {
+     "gun": "2026-12-25",
+     "not": "20 Aralık’a kadarki derleme darbe sonrası dosyalarda 153 ihlal kararı bildiriyor. Bu veri Yalçınkaya grubunun veya Türkiye aleyhine derdest başvuruların güncel toplamını vermiyor. [41ae32433c]",
+     "kayitlar": [
+      "41ae32433c"
      ]
     }
    ]
@@ -5839,7 +5846,9 @@
       "7ebbcefc7a"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t147",
@@ -5867,7 +5876,9 @@
       "35aecaee26"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t148",
@@ -6603,7 +6614,9 @@
       "1216c6acb9"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t174",
@@ -7244,7 +7257,9 @@
    "kayitlar": [
     "451341622e"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t196",
@@ -8688,11 +8703,21 @@
    "neden": "Karar, iç mahkeme kararlarının uygulanmamasını md. 6/1 ve md. 34 sorunu olarak sürdürürken yalnız erkek sığınmacıların uzun süreli yoksunluğunu md. 3 kapsamına alıyor; Belçika'daki dosyalar için doğrudan ilgili. Kararın tam metni ve Camara içtihadıyla ilişkisi netleşmeli.",
    "acildi": "2026-11-28",
    "durum": "açık",
-   "son_hareket": "2026-11-28",
+   "son_hareket": "2026-12-25",
    "kayitlar": [
     "e5009cb017"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-25",
+     "not": "M.V. kararının 79–84. paragraflarında Camara’dan fark, başvuru sırasında barınma yoksunluğunun sürmesi. Fedasil yeni kayıtlar için aynı gün yerleştirme açıkladı. Kararın icrasının tamamlandığı doğrulanmadı. [dc2bb131cd] [0f34dbebcc] [4d9937bf83]",
+     "kayitlar": [
+      "dc2bb131cd",
+      "0f34dbebcc",
+      "4d9937bf83"
+     ]
+    }
+   ]
   },
   {
    "id": "t264",
@@ -9464,7 +9489,7 @@
    "neden": "Ret gerekçesi, tebliğ ve olası itirazın sonucu açık. [02c875deb8] [7f57a55670]",
    "acildi": "2026-12-19",
    "durum": "açık",
-   "son_hareket": "2026-12-24",
+   "son_hareket": "2026-12-25",
    "kayitlar": [
     "02c875deb8",
     "7f57a55670"
@@ -9501,6 +9526,13 @@
      "kayitlar": [
       "3114fdf2ba",
       "84dd43b0c2"
+     ]
+    },
+    {
+     "gun": "2026-12-25",
+     "not": "Uluslararası Af Örgütü tahliye çağrısında bulundu. Yeni mahkeme kararı görülmedi. [53bfe1004c]",
+     "kayitlar": [
+      "53bfe1004c"
      ]
     }
    ]
@@ -9691,8 +9723,47 @@
     "7fa26dd5bc"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t330",
+   "baslik": "Ahmet Gümüş’ün ev hapsi ve ertelenen ilk duruşması",
+   "alan": "Adli kontrol",
+   "neden": "Yeni duruşma tarihi ile tedbirin devamı veya kaldırılması hakkındaki gerekçe izlenecek. [7e601805f6]",
+   "acildi": "2026-12-25",
+   "durum": "açık",
+   "son_hareket": "2026-12-25",
+   "kayitlar": [
+    "7e601805f6"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t331",
+   "baslik": "Fatoş Erdoğan ve diğer sanıkların 31 Aralık 2026 duruşması",
+   "alan": "Basın özgürlüğü",
+   "neden": "Mütalaaya karşı savunmalar ve haber aktarma ile suç işlemeye çağrı arasındaki ayrım izlenecek. [12971eae4a]",
+   "acildi": "2026-12-25",
+   "durum": "açık",
+   "son_hareket": "2026-12-25",
+   "kayitlar": [
+    "12971eae4a"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t332",
+   "baslik": "6 Şubat depremlerinde kamu görevlileri için soruşturma izni bekleyen dosyalar",
+   "alan": "Etkili soruşturma",
+   "neden": "İzin taleplerinin süresi, kararlar ve itirazların sonucu ayrı izlenecek. [4f7c6ee61f]",
+   "acildi": "2026-12-25",
+   "durum": "açık",
+   "son_hareket": "2026-12-25",
+   "kayitlar": [
+    "4f7c6ee61f"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-24T07:54+00:00",
- "acik": 258
+ "guncelleme": "2026-12-25T07:49+00:00",
+ "acik": 261
 }
