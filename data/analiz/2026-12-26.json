@@ -1,0 +1,3941 @@
+{
+ "baslik": "Türkiye’de 11 kuruluş ve 9 kişinin malvarlığı donduruldu, 11 kişi için tedbir kalktı",
+ "brifing": "26 Aralık Resmî Gazete’sinde iki ayrı malvarlığı kararı yayımlandı [e85984dfa8] [818ec3b184]. Yeni dondurma kararı 11 kuruluş ve 9 kişiyi kapsıyor [381b73287a]. Kaldırma kararı ise 2021–2024 arasında alınmış altı kararda adı geçen 11 kişiye ilişkin [818ec3b184]. Ankara’daki Süleymanlılar soruşturmasında başsavcılık 106 şirkete kayyım atandığını ve dosyada 144 tutuklu bulunduğunu açıkladı [ae1aa7c2a9].",
+ "one_cikanlar": [
+  {
+   "baslik": "2026/5 yeni tedbir getiriyor, 2026/7 altı eski kararı kişi bazında değiştiriyor",
+   "alan": "Malvarlığı dondurma ve sınır aşan etkiler",
+   "yenilik": "İlk kez bu brifingde 25 Aralık imzalı ve 26 Aralık’ta yayımlanan iki karar birlikte incelendi.",
+   "neden_onemli": "2026/5 sayılı kararın kapsamı Türkiye’de bulunan malvarlığıyla sınırlı. Karar ekleri, idarenin Gülen hareketiyle ilişkilendirdiği 11 yabancı kuruluş ile DHKP/C ve DEAŞ bağlantısı ileri sürülen sırasıyla beş ve dört kişiyi bildiriyor. 2026/7 ise 6415 sayılı Kanun’un 7. maddesinin üçüncü fıkrası uyarınca makul sebeplerin ortadan kalktığını belirterek önceki kararların yalnızca ekteki 11 kişiye ilişkin hükümlerini kaldırıyor. [e85984dfa8] [818ec3b184] [381b73287a] [65e075d6fd]",
+   "ayrintilar": [
+    "İlk listenin 7, 8 ve 11. sıralarında Belçika BCE/KBO sicil numaralarıyla Ecole des Etoiles, Inrichtende Macht Lucerna VZW ve Het Hart voor Lucerna VZW yer alıyor.",
+    "2026/5 sayılı kararın 2. maddesi, kararın 48 saat içinde ilgili Ankara ağır ceza mahkemesinin onayına sunulmasını öngörüyor. Bu süre mahkemeye sunma süresi. Onay sonucu henüz doğrulanmadı.",
+    "Kaldırma kararı 2021/1, 2021/2, 2021/5, 2022/2, 2023/3 ve 2024/6 sayılı kararları kapsıyor. Yürürlük tarihi 26 Aralık 2026."
+   ],
+   "mekanizma": "6415 sayılı Kanun kapsamında dondurma ve tedbirin kaldırılması",
+   "karsi_okuma": "İki listedeki 11 sayısı farklı grupları ifade ediyor. Türkiye’deki işlemden yabancı ülkelerde de aynı tedbirin uygulandığı veya bir mahkûmiyet bulunduğu sonucu çıkmıyor.",
+   "kayitlar": [
+    "e85984dfa8",
+    "818ec3b184",
+    "381b73287a",
+    "65e075d6fd"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "Süleymanlılar soruşturmasında 14 kişi tutuklandı, kayyım atanan şirket sayısı 106",
+   "alan": "Mali suçlar ve şirket yönetimi",
+   "yenilik": "22 Aralık’ta bildirilen 38 kişilik operasyonun gözaltı ve sevk sonuçları ile kayyım atamasının kanuni dayanağı açıklandı.",
+   "neden_onemli": "Ankara Cumhuriyet Başsavcılığının 2026/153745 sayılı dosyaya ilişkin açıklamasına göre 14 ilde 26 kişi gözaltına alındı. Bu kişilerden 14’ü tutuklandı, 12’si hakkında adli kontrol kararı verildi. Savcılık 106 şirket için suç gelirlerinin aklanmasında kullanıldıkları şüphesine ve CMK 133’e dayanıldığını bildirdi. [ae1aa7c2a9] [c8e51ff23a] [f0c25ec06b]",
+   "ayrintilar": [
+    "25 Aralık açıklamasında dosyanın tamamı için 284 şüpheli, 144 tutuklu ve 64 adli kontrol bildirildi.",
+    "Solidarity with OTHERS daha önce ağustostan bu yana 137 tutuklama aktarmıştı. Bu sayı ile güncel tutuklu sayısının aynı kişileri hangi tarihte kapsadığı bilinmediğinden 137’ye 14 eklenmedi."
+   ],
+   "mekanizma": "CMK 133 uyarınca şirket yönetimine kayyım atanması",
+   "karsi_okuma": "106 şirket dosya toplamı. İlk takipteki 23 şirketin bu listedeki karşılığı ve her şirket için kayyımın yetkileri açıklamadan anlaşılamıyor.",
+   "kayitlar": [
+    "ae1aa7c2a9",
+    "c8e51ff23a",
+    "f0c25ec06b"
+   ],
+   "guven": "orta"
+  },
+  {
+   "baslik": "İBB bağlantılı kripto varlık soruşturmasında 19 tutuklama talebinden 14’ü kabul edildi",
+   "alan": "Mali suçlar ve koruma tedbirleri",
+   "yenilik": "İlk kez bu brifingde İstanbul’daki soruşturmada savcının sevk talebi ile hâkimliğin kararı karşılaştırıldı.",
+   "neden_onemli": "Medyascope savcının 19 kişi için tutuklama istediğini bildirdi. Evrensel’e göre hâkimlik bu kişilerin 14’ünü tutukladı, beşine adli kontrol uyguladı. Soruşturma, İBB faaliyetlerinden elde edildiği ileri sürülen gelirlerin kripto varlıklar üzerinden yurt dışına aktarıldığı iddiasına ilişkin. [f9fc0b3505] [38104aa5f0]",
+   "ayrintilar": [
+    "Evrensel, 22 Aralık operasyonunda hakkında gözaltı kararı bulunan 34 kişiden 26’sının gözaltına alındığını, yedisinin zaten cezaevinde bulunduğunu ve birinin adresinde bulunamadığını aktardı."
+   ],
+   "mekanizma": "Tutuklama talebinin hâkimlikçe incelenmesi",
+   "karsi_okuma": "Bu kararlar İBB ana davasındaki müsadere taleplerinin sonucu hakkında bilgi vermiyor. Ankara’daki 14 tutuklama ayrı bir dosyaya ait.",
+   "kayitlar": [
+    "f9fc0b3505",
+    "38104aa5f0"
+   ],
+   "guven": "orta"
+  }
+ ],
+ "alan_notlari": [
+  {
+   "alan": "İade ve adli iş birliği",
+   "durum": "olağan",
+   "not": "Bold Medya, Le Point’a dayanarak Serdar Öktem cinayeti soruşturmasında aranan M.K.’nin Fransa’da yakalandığını bildirdi. Fransız makamlarının kararı, iade talebi veya INTERPOL bildirimi doğrulanamadı. [b5835f5a73]",
+   "kayitlar": [
+    "b5835f5a73"
+   ]
+  },
+  {
+   "alan": "Basın özgürlüğü",
+   "durum": "olağan",
+   "not": "Bianet kaydında yalnızca başlık düzeyinde bilgi var. Ayrıntılı habere göre Danıştay 13. Dairesi 5 Ekim’de RTÜK’ün temyiz taleplerini reddetti. Böylece Halk TV ve TELE1’in 10 Şubat 2025 tarihli Sinan Ateş dosyası yayınları için verilen toplam 625.738 TL idari para cezasının iptali kesinleşti. Haber 25 Aralık’ta yayımlandı. [5cbc1d803c] [40c712e0e2]",
+   "kayitlar": [
+    "5cbc1d803c",
+    "40c712e0e2"
+   ]
+  },
+  {
+   "alan": "Adli kontrol",
+   "durum": "olağan",
+   "not": "ANKA Merdan Yanardağ’ın tahliye sonrasındaki açıklamasını yayımladı. Ev hapsi ve yurt dışına çıkış yasağının kaldırıldığına ilişkin bilgi görülmedi. [da3a3e6a4a]",
+   "kayitlar": [
+    "da3a3e6a4a"
+   ]
+  },
+  {
+   "alan": "Kaynak denetimi",
+   "durum": "olağan",
+   "not": "Yaklaşık 24 saatlik pencerede seçilen 45 kaydın 18’i yeni olarak işaretlendi. Seçki dışındaki Resmî Gazete özetinin tam metni, önceki sayı kaydı ve yedi ek kaynak kontrol edildi. EUAA İçtihat Veri Tabanı, ByLock/Yalçınkaya kararlarının uygulama takibi, Justice Square ve Belçika Federal Adalet Servisi dahil 20 kaynakta tarama hatası vardı. Takip sonuçları erişilebilen belgelerle sınırlı. [e85984dfa8] [818ec3b184] [381b73287a] [ae1aa7c2a9]",
+   "kayitlar": [
+    "e85984dfa8",
+    "818ec3b184",
+    "381b73287a",
+    "ae1aa7c2a9"
+   ]
+  }
+ ],
+ "sureklilik": [
+  {
+   "id": "t1",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t2",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t3",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t4",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t6",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t7",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t11",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t12",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t15",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t16",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t17",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t19",
+   "durum": "hareket var",
+   "kayitlar": [
+    "ae1aa7c2a9",
+    "c8e51ff23a"
+   ],
+   "not": "Savcılık CMK 133 kapsamında 106 şirkete kayyım atandığını bildirdi. Son operasyonda 26 gözaltı, 14 tutuklama ve 12 adli kontrol açıklandı. İlk gruptaki 29 kişinin bireysel durumu netleşmedi. [ae1aa7c2a9] [c8e51ff23a]"
+  },
+  {
+   "id": "t21",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t23",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t24",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t25",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t30",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t31",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t32",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t33",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t34",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t40",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t42",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t43",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t46",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t47",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t56",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t60",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t62",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t66",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t69",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t72",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t74",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t75",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t83",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t87",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t92",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t94",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t95",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t96",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t99",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t102",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t103",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t104",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t106",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t109",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t111",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t112",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t115",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t117",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t119",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t120",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t121",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t124",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t125",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t126",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t127",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t128",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t129",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t130",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t131",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t132",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t133",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t134",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t135",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t136",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t137",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t138",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t139",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t140",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t141",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t142",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t143",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t144",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t145",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t146",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t147",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t148",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t149",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t150",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t151",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t152",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t153",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t154",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t155",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t156",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t157",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t158",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t159",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t160",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t161",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t162",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t163",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t164",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t165",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t166",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t167",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t168",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t169",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t170",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t171",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t172",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t173",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t174",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t175",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t176",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t177",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t178",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t179",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t180",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t181",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t182",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t183",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t184",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t185",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t186",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t187",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t188",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t189",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t190",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t191",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t192",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t193",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t194",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t195",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t196",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t197",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t198",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t199",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t200",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t201",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t202",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t203",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t204",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t205",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t206",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t207",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t208",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t209",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t210",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t211",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t212",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t213",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t214",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t215",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t216",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t217",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t218",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t219",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t220",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t221",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t222",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t223",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t224",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t225",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t226",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t227",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t228",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t229",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t230",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t231",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t232",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t233",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t234",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t235",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t236",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t237",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t238",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t239",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t240",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t241",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t242",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t243",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t244",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t245",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t246",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t247",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t248",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t249",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t250",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t251",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t252",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t253",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t254",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t255",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t256",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t257",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t258",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t259",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t260",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t261",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t262",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t263",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t264",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t265",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t267",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t268",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t269",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t270",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t271",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t272",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t273",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t274",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t275",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t276",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t277",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t278",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t279",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t280",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t281",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t282",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t283",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t284",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t285",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t286",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t287",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t288",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t289",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t290",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t291",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t292",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t293",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t294",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t295",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t296",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t297",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t298",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t299",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t300",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t301",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t302",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t303",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t304",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t305",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t306",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t307",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t308",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t309",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t310",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t311",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t312",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t313",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t314",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t315",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t316",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t317",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t318",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t319",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t320",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t321",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t322",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t323",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t324",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t325",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t326",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t327",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t328",
+   "durum": "hareket var",
+   "kayitlar": [
+    "da3a3e6a4a"
+   ],
+   "not": "ANKA’nın 25 Aralık haberi Yanardağ’ın tahliye sonrası açıklamalarını aktardı. Adli kontrolün değiştiğine dair bilgi yok. [da3a3e6a4a]"
+  },
+  {
+   "id": "t329",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t330",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t331",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t332",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  }
+ ],
+ "yeni_takip": [
+  {
+   "baslik": "2026/5 ve 2026/7 sayılı malvarlığı kararlarının uygulanması",
+   "alan": "Yaptırım listeleri",
+   "neden": "Kuruluşlar hakkında yargısal inceleme ve kaldırma kararının önceki altı listeye yansıtılması izlenecek. [e85984dfa8] [818ec3b184]",
+   "kayitlar": [
+    "e85984dfa8",
+    "818ec3b184"
+   ]
+  },
+  {
+   "baslik": "Fransa’da yakalandığı bildirilen M.K. hakkında olası iade süreci",
+   "alan": "İade ve adli yardım",
+   "neden": "Yakalamanın hukuki dayanağı ve Türkiye’den iade talebi olup olmadığı belirsiz. [b5835f5a73]",
+   "kayitlar": [
+    "b5835f5a73"
+   ]
+  },
+  {
+   "baslik": "İBB bağlantılı kripto varlık soruşturmasında tutuklama ve adli kontrol kararları",
+   "alan": "Mali suçlar",
+   "neden": "İtirazlar ve isnat edilen transferler hakkındaki yargısal değerlendirme izlenecek. [38104aa5f0]",
+   "kayitlar": [
+    "38104aa5f0"
+   ]
+  }
+ ],
+ "birincil_notlar": [
+  {
+   "itemid": "001-254035",
+   "baslik": "Küçük — ilk tutuklulukta makul şüphe",
+   "maddeler": [
+    "5/1(c)",
+    "41"
+   ],
+   "ne_dedi": "15 Aralık kesin komite kararı 30 başvurucuda madde 5/1 ihlali buldu. Kalan madde 5 şikâyetleri ayrıca incelenmedi. 46580/20 hariç her başvurucuya manevi zarar ve giderler için birlikte 5.000 avro üç ay içinde, maddi zarar talepleri reddedildi.",
+   "merkez_icin": "§§13–16, ByLock ve diğer dolaylı unsurları ek somut delil ve ilk tutukluluk anı üzerinden değerlendiriyor, sonraki mahkûmiyetin esası hakkında hüküm değil.",
+   "haberle_fark": "26 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
+  },
+  {
+   "itemid": "001-254037",
+   "baslik": "Tezel — yazışma sansüründe yetersiz gerekçe",
+   "maddeler": [
+    "8",
+    "41"
+   ],
+   "ne_dedi": "15 Aralık tarihli kesin komite kararında 17 başvuruda 8. maddenin ihlali tespit edildi. Manevi zarar için ihlal tespiti yeterli görüldü. Üç ay içinde ödenecek giderler 41424/21 ve 60974/21 için birlikte 300 avro, 40444/22 için 250 avro, 51542/21 için 4 avro.",
+   "merkez_icin": "§§30–34 somut içerik, güvenlik riski ve menfaat dengesi istiyor. OHAL’den önceki olağan hukuk pratiğiyle OHAL arasında yeterli bağlantı kurulmadı.",
+   "haberle_fark": "26 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
+  },
+  {
+   "itemid": "001-254043",
+   "baslik": "Filitoğlu — fesih gerekçelerinin iş ilişkisiyle bağlantısı",
+   "maddeler": [
+    "6/1",
+    "8",
+    "41"
+   ],
+   "ne_dedi": "15 Aralık kesin komite kararı madde 6/1 ihlali buldu, madde 8 ayrıca incelenmedi. 1.500 avro manevi tazminat üç ay içinde, maddi zarar ve gider talepleri reddedildi.",
+   "merkez_icin": "§§22–23, ceza dosyalarının tarihleri ve fesihle ilişkisini açıklamadan sıralanmasını yeterli bulmuyor, kapatılmış derneğe üyelik bireyselleştirilmeli.",
+   "haberle_fark": "26 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
+  },
+  {
+   "itemid": "001-253938",
+   "baslik": "Giden — kınama işlemi bakımından mahkemeye erişim",
+   "maddeler": [
+    "6/1",
+    "41"
+   ],
+   "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararı, HSK kararına karşı yargı yolu yokluğu nedeniyle madde 6/1 ihlali buldu. Başvurucuya 2.000 avro manevi tazminat üç ay içinde ödenecek. Önceki ihraç ile sonraki kınama iki ayrı idari işlem olarak değerlendirildi.",
+   "merkez_icin": "§§8–9, hâkimlik statüsündeki kişinin daha önce ihraç edilmiş olmasını sonraki disiplin uyuşmazlığının yargısal denetim dışı bırakılması için yeterli görmüyor.",
+   "haberle_fark": "26 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
+  },
+  {
+   "itemid": "001-253937",
+   "baslik": "İnam ve diğerleri — belirli tutma dönemlerinde maddi koşullar",
+   "maddeler": [
+    "3",
+    "35",
+    "41"
+   ],
+   "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararında beş başvurucu için madde 3 ihlali bulundu, 15602/19 ve 6305/21’in diğer dönem şikâyetleri kabul edilemez. Manevi tazminatlar sırasıyla İnam 1.000, Demirtaş 5.000, Avcı 1.000, Tekelioğlu 1.000, Tosuner 3.000 avro, Demirtaş ve Avcı için 250’şer avro gider. Ödeme süresi üç ay.",
+   "merkez_icin": "§9’daki kişi başına alan ve sürenin ağırlığı testi, ülke genelindeki kapasite istatistiğinden farklıdır. Karar başvurucuların tüm tutma dönemlerini kapsamaz.",
+   "haberle_fark": "26 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
+  }
+ ],
+ "kronoloji": [],
+ "dosya_derinlesmesi": [],
+ "izlenecekler": [
+  "2026/5 sayılı karar 48 saat içinde mahkemeye sunuldu mu, onay sonucu açıklandı mı? [e85984dfa8]",
+  "106 şirketin listesi ve şirket bazında kayyım yetkileri açıklandı mı? [ae1aa7c2a9]",
+  "Fransız makamları M.K. hakkında bir iade talebi aldıklarını doğruladı mı? [b5835f5a73]"
+ ],
+ "gun": "2026-12-26",
+ "olusturma": "2026-12-26T07:51+00:00",
+ "model": "Codex",
+ "arka_uc": "codex-sohbet",
+ "kayit_sayisi": 54,
+ "kullanilan_kayitlar": [
+  "245efdc1aa",
+  "c8e51ff23a",
+  "e7d3bb972e",
+  "f9fc0b3505",
+  "b6a349895a",
+  "52b3af30af",
+  "8d60d875b6",
+  "53bfe1004c",
+  "ba18338451",
+  "927ddd495e",
+  "5f0c3e771d",
+  "41ae32433c",
+  "30e41f303d",
+  "3bb908c078",
+  "32cc703755",
+  "673dd445f6",
+  "4b99f4b603",
+  "a30bb95a0d",
+  "5cbc1d803c",
+  "9578c5d2e9",
+  "b5835f5a73",
+  "a6e369eb4d",
+  "214db17e16",
+  "37753ca0e0",
+  "df519b57b3",
+  "3dc8dd7ebd",
+  "63edac1947",
+  "f50a5a1cc5",
+  "576f4a65a9",
+  "2df6518d4d",
+  "61810a1835",
+  "903c7af149",
+  "bbe8f1cca5",
+  "49e6ababc3",
+  "346098e60e",
+  "42b1e80f69",
+  "fa2f574843",
+  "f7f3c1196b",
+  "1a20fa2b60",
+  "b9a93e1ffa",
+  "8b12b89cf2",
+  "71ffd44c8b",
+  "83f51a0be3",
+  "69bc1575d1",
+  "ed14c20b85",
+  "381b73287a",
+  "f0c25ec06b",
+  "e85984dfa8",
+  "818ec3b184",
+  "65e075d6fd",
+  "ae1aa7c2a9",
+  "38104aa5f0",
+  "40c712e0e2",
+  "da3a3e6a4a"
+ ],
+ "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
+ "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
+ "takip_acik": [
+  {
+   "id": "t1",
+   "baslik": "\"Ailem Güvende\" operasyonunda tutuklu sayısı, iki derneğe yönelik kapatma davası ve erişim engelleri",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-09-17",
+   "son_hareket": "2026-12-10",
+   "hareket_sayisi": 20
+  },
+  {
+   "id": "t2",
+   "baslik": "Ankara Başsavcılığı'nın \"evlilik ayarlama\" iddiasına dayanan Gülen soruşturmasında kalan yakalama kararları",
+   "alan": "Gülen hareketi/KHK dosyaları",
+   "acildi": "2026-09-17",
+   "son_hareket": "2026-11-21",
+   "hareket_sayisi": 4
+  },
+  {
+   "id": "t3",
+   "baslik": "AİHM'deki Türkiye kaynaklı derdest başvuru birikiminin seyri ve Yalçınkaya grubu dosyaları",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-09-17",
+   "son_hareket": "2026-12-25",
+   "hareket_sayisi": 23
+  },
+  {
+   "id": "t4",
+   "baslik": "KHK ile ihraç edilenlerin istihdam ve mali durumuna ilişkin yeni rapor verileri",
+   "alan": "Gülen hareketi/KHK dosyaları",
+   "acildi": "2026-09-17",
+   "son_hareket": "2026-12-07",
+   "hareket_sayisi": 12
+  },
+  {
+   "id": "t6",
+   "baslik": "Anayasa Mahkemesi'nin darbe/ihraç bağlantılı dosyalarda ihlal kararları (Serdar Uzel; yayın el koyma kararları)",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-09-17",
+   "son_hareket": "2026-12-17",
+   "hareket_sayisi": 14
+  },
+  {
+   "id": "t7",
+   "baslik": "Anti-LGBTİ+ operasyonunda gazetecilerin yargılanması (Tuğba Tekerek) ve Adalet Bakanlığı genelgesinin savcılara talimat niteliği",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-09-17",
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 10
+  },
+  {
+   "id": "t11",
+   "baslik": "Siyasetçi ve gazetecilere yönelik hakaret/eleştiri davaları: Kaftancıoğlu dosyası ve dört kez reddedilen iddianameyle açılan MHP davası",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-09-18",
+   "son_hareket": "2026-12-11",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t12",
+   "baslik": "Avrupa Konseyi'nin AİHM sınır dışı/giriş içtihadına ilişkin tematik belgesi ve EUAA 2026 yarı yıl iltica verileri",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-09-18",
+   "son_hareket": "2026-11-25",
+   "hareket_sayisi": 8
+  },
+  {
+   "id": "t15",
+   "baslik": "Rechtbank Zeeland-West-Brabant'ın 10 Eylül 2026 tarihli birleşik iltica kararları (BRE 22/4792 ve diğer yedi dosya)",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-09-18",
+   "son_hareket": "2026-11-21",
+   "hareket_sayisi": 4
+  },
+  {
+   "id": "t16",
+   "baslik": "Bakanlar Komitesi'nin Demirtaş ve Yüksekdağ dosyasındaki icra denetimi ve yeni yasanın başvuruculara uygulanabilirliği",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-09-19",
+   "son_hareket": "2026-12-10",
+   "hareket_sayisi": 4
+  },
+  {
+   "id": "t17",
+   "baslik": "İzmir'de insani yardım isnadıyla yürütülen Gülen soruşturmasında gözaltındakilerin akıbeti",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-09-19",
+   "son_hareket": "2026-11-04",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t19",
+   "baslik": "Süleymanlılar soruşturması: 23 şirkete atanan kayyımların dayanağı ve gözaltına alınan 29 kişinin akıbeti",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-09-20",
+   "son_hareket": "2026-12-26",
+   "hareket_sayisi": 7
+  },
+  {
+   "id": "t21",
+   "baslik": "PKK/KCK'ya ilişkin özel yasa iddiası ve Bakanlar Komitesi'nin Demirtaş dosyasında sorduğu düzenlemeyle ilişkisi",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-09-20",
+   "son_hareket": "2026-11-20",
+   "hareket_sayisi": 4
+  },
+  {
+   "id": "t23",
+   "baslik": "Katılımevim Tasarruf Finansman AŞ üzerinden yürütülen fon soruşturmasında gözaltı ve yakalama kararlarının seyri",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-09-21",
+   "son_hareket": "2026-12-02",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t24",
+   "baslik": "Kavala dosyasında Avrupa Konseyi'nin Türkiye'den 'somut adım' talebi",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-09-21",
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 9
+  },
+  {
+   "id": "t25",
+   "baslik": "BM Genel Kurulu 81. dönem yüksek düzeyli haftası (22-28 Eylül 2026) ve insan hakları mekanizmalarına yönelik tartışmalar",
+   "alan": "BM insan hakları mekanizmaları",
+   "acildi": "2026-09-21",
+   "son_hareket": "2026-11-21",
+   "hareket_sayisi": 8
+  },
+  {
+   "id": "t30",
+   "baslik": "Stichting Justice Square raporundaki el koyma verileri ve Şubat 2025 tarihli TMSF kayyım yasasının uygulanması",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-09-22",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t31",
+   "baslik": "Avukatların mesleki faaliyet ve beyanları nedeniyle hapis cezasına çarptırılması: Belarus'ta Dmitri Laevski, Hong Kong'da Chow Hang-tung",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-09-22",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 21
+  },
+  {
+   "id": "t32",
+   "baslik": "EDPB'nin idari para cezası yetkisine ilişkin kılavuzu ve DSA-GDPR etkileşimi kılavuzunun nihai hali",
+   "alan": "Belçika ve AB mevzuatı",
+   "acildi": "2026-09-22",
+   "son_hareket": "2026-11-14",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t33",
+   "baslik": "5651 sayılı Kanun'un 8/A maddesiyle ekonomi ve finans içerikli X hesaplarına toplu erişim engeli",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-09-23",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 30
+  },
+  {
+   "id": "t34",
+   "baslik": "'Müstehcenlik' soruşturmalarının LGBTİ+ dosyası dışına taşması: Türkiye Psikiyatri Derneği hesabının engellenmesi",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-09-23",
+   "son_hareket": "2026-10-23",
+   "hareket_sayisi": 6
+  },
+  {
+   "id": "t40",
+   "baslik": "ABD'de 14203 sayılı Başkanlık Kararnamesi uyarınca ICC'ye uygulanan yaptırımlara karşı açılan davada 38 STK'nın amicus dilekçesi",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-09-24",
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 11
+  },
+  {
+   "id": "t42",
+   "baslik": "'Fon krizi' haberlerine millî güvenlik ve kamu düzeni gerekçesiyle uygulanan erişim engelleri",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-09-25",
+   "son_hareket": "2026-12-14",
+   "hareket_sayisi": 21
+  },
+  {
+   "id": "t43",
+   "baslik": "Rechtbank Den Haag'ın 23 Eylül 2026 tarihli NL26.19608 sayılı kararı ('kruisjesformulier' gerekçeli kabul)",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-09-25",
+   "son_hareket": "2026-10-31",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t46",
+   "baslik": "TCK 217/A 'halkı yanıltıcı bilgiyi alenen yayma' soruşturmasının erişim engeli gerekçesi olarak kullanılması (Ali Tarakçı dosyası)",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-09-27",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 9
+  },
+  {
+   "id": "t47",
+   "baslik": "Engellenen X hesaplarının X tarafından Türkiye'den 'görünmez kılınma' pratiğinin zamanlaması",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-09-27",
+   "son_hareket": "2026-12-14",
+   "hareket_sayisi": 25
+  },
+  {
+   "id": "t56",
+   "baslik": "29 Eylül 2026 tarihli üç ByLock kararının icrası: 947 başvurucunun CMK 311/1(f) uyarınca yeniden yargılama talepleri ve Bakanlar Komitesi denetimi",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-09-30",
+   "son_hareket": "2026-10-31",
+   "hareket_sayisi": 9
+  },
+  {
+   "id": "t60",
+   "baslik": "T24 sitesinin ve X hesabının İstanbul 1. Sulh Ceza Hâkimliği'nin 2026/8894 sayılı kararıyla erişime engellenmesi",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-01",
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 7
+  },
+  {
+   "id": "t62",
+   "baslik": "Geçerli ikamet izni bulunan Uygur Akide İsmail'in geri gönderme merkezine konulması ve Çin'e sınır dışı riski",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-10-01",
+   "son_hareket": "2026-11-04",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t66",
+   "baslik": "Tommy Olsen ve Panayote Dimitras'ın 6 Ekim 2026'da Rodos'ta görülecek göçmen kaçakçılığı yargılaması",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-10-02",
+   "son_hareket": "2026-10-20",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t69",
+   "baslik": "Norveç temyiz mahkemesinin EAW reddine rağmen Yunanistan'ın Tommy Olsen hakkındaki yakalama kararlarını sürdürmesi",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-10-03",
+   "son_hareket": "2026-10-20",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t72",
+   "baslik": "16 ilde DEAŞ isnadıyla yürütülen operasyonda yakalanan 51 şüphelinin akıbeti",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-04",
+   "son_hareket": "2026-11-28",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t74",
+   "baslik": "Engelleme kararlarını belgeleyen kuruluşların hesaplarının engellenmesi: İFÖD hesabına beş günde dördüncü karar",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-05",
+   "son_hareket": "2026-11-02",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t75",
+   "baslik": "AİHM'in kurumsal kapasitesi: görev süresi dolan dört yargıç, bütçe bağımlılığı ve Lebedeva sonrası md. 37/2 yeniden kayıt formu",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-10-05",
+   "son_hareket": "2026-11-04",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t83",
+   "baslik": "CİSST'in Ekim 2026 verisi: 304.184 kapasiteli 402 hapishanede 434.337 mahpus",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-07",
+   "son_hareket": "2026-12-11",
+   "hareket_sayisi": 7
+  },
+  {
+   "id": "t87",
+   "baslik": "CPT'nin Türkiye'ye ilişkin iki raporu: dayak ve elektrik şoku iddiaları, uzun süreli tecrit ve sağlık erişimi",
+   "alan": "BM ve Avrupa insan hakları mekanizmaları",
+   "acildi": "2026-10-09",
+   "son_hareket": "2026-12-12",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t92",
+   "baslik": "Mart 2024 yerel seçimlerinden bu yana 40 CHP'li belediye başkanının tutuklanması ve bazı belediyelere kayyım atanması",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-10-10",
+   "son_hareket": "2026-12-21",
+   "hareket_sayisi": 16
+  },
+  {
+   "id": "t94",
+   "baslik": "AB Komisyonu'nun Türkiye'ye ilişkin genişleme değerlendirmesi ve Komiser Kos'un 'demokratik standartlar' açıklaması",
+   "alan": "Belçika ve AB mevzuatı",
+   "acildi": "2026-10-10",
+   "son_hareket": "2026-11-06",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t95",
+   "baslik": "Resmî Gazete'nin 6 Ekim 2026 sayısına ait sekiz belgenin (20261006-6 ila -14) içeriğinin belirlenmesi",
+   "alan": "Mevzuat izleme (çok alanlı)",
+   "acildi": "2026-10-11",
+   "son_hareket": "2026-11-04",
+   "hareket_sayisi": 6
+  },
+  {
+   "id": "t96",
+   "baslik": "10 Ekim 2026 tarihli Sosyal Ağ Sağlayıcı Tarafından Çocuklara Özgü Ayrıştırılmış Hizmet Sunulmasına ve Yaş Doğrulamaya İlişkin Yönetmelik",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-11",
+   "son_hareket": "2026-12-24",
+   "hareket_sayisi": 6
+  },
+  {
+   "id": "t99",
+   "baslik": "BM İnsan Hakları Konseyi'nin 12 Ekim 2026 seçimi: rekabetsiz bölgesel listeler ve Burundi'nin yeniden seçimi",
+   "alan": "BM insan hakları mekanizmaları",
+   "acildi": "2026-10-12",
+   "son_hareket": "2026-11-11",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t102",
+   "baslik": "Beraat kararına savcılık itirazı üzerine yeniden tutuklama: Taner Nakıboğlu (Gaziantep) dosyası",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-13",
+   "son_hareket": "2026-10-21",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t103",
+   "baslik": "Ocak ve diğerleri (54358/19 ve 25 başvuru) ile Kaya (17010/21) kararlarının icrası: üç aylık ödeme süreleri ve md. 5 gruplarındaki yeri",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-10-13",
+   "son_hareket": "2026-10-24",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t104",
+   "baslik": "BM Çocuk Hakları Komitesi'nin Jas.K.B. ve diğerleri v. Çekya (193/2022) kararı: çocukların göç kaynaklı idari gözetimi",
+   "alan": "BM insan hakları mekanizmaları",
+   "acildi": "2026-10-13",
+   "son_hareket": "2026-11-19",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t106",
+   "baslik": "HRW'nin COP31 öncesi raporu: Akbelen ve Perşembe Yaylası protestolarında soruşturma, gözaltı ve kötü muamele iddiaları",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-14",
+   "son_hareket": "2026-11-17",
+   "hareket_sayisi": 7
+  },
+  {
+   "id": "t109",
+   "baslik": "Halk TV'ye kayyum atanması, yayının durdurulması, sahibi ve 16 kişi hakkındaki yakalama kararı ve altı platformdaki hesaplara uygulanan 8/A engeli",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-15",
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 13
+  },
+  {
+   "id": "t111",
+   "baslik": "Eskişehir ve İzmir savcılıklarının üç soruşturmasında gözaltına alınanların akıbeti ve ABD merkezli şirket üzerinden ödeme isnadı",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-15",
+   "son_hareket": "2026-11-14",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t112",
+   "baslik": "BM uzmanlarının Türkiye'de LGBTİ+ örgütlerine yönelik baskıya ilişkin 13 Ekim açıklaması ve izleyen mekanizma adımları",
+   "alan": "BM insan hakları mekanizmaları",
+   "acildi": "2026-10-15",
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t115",
+   "baslik": "FRA'nın zorla geri gönderme izleme raporu: izleme bulgularını yayımlamayan üye devletler ve kısıtlama tedbirlerinin sistematik kullanımı",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-10-16",
+   "son_hareket": "2026-11-10",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t117",
+   "baslik": "Belçika parlamentosunda belirli yabancı uyrukluların konutlarına polis 'ev ziyareti' yetkisi veren yasa taslağının ilerlemesi",
+   "alan": "Belçika ve AB mevzuatı",
+   "acildi": "2026-10-17",
+   "son_hareket": "2026-11-05",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t119",
+   "baslik": "RTÜK'ün fon skandalı yayınları nedeniyle Sözcü TV ve Koza TV'ye verdiği para cezaları",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-17",
+   "son_hareket": "2026-11-03",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t120",
+   "baslik": "Murat Ağırel'in ev hapsinin ardından ikinci soruşturmada yeniden gözaltına alınması ve Sarıgül yakınlarının aklama soruşturması",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-10-17",
+   "son_hareket": "2026-11-07",
+   "hareket_sayisi": 4
+  },
+  {
+   "id": "t121",
+   "baslik": "İçişleri Bakanlığı'nın 'Terörsüz Türkiye' çerçevesini bölge valileri düzeyinde idari bir programa dönüştürmesi",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı / terörle mücadele politikası",
+   "acildi": "2026-10-18",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t124",
+   "baslik": "Murat Arslan'ın on yıllık cezasının tamamını çektikten sonra tahliyesi ve dosyasının AİHM/Avrupa Konseyi düzeyindeki akıbeti",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-10-20",
+   "son_hareket": "2026-10-20",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t125",
+   "baslik": "BM özel raportörlerinin Morteza Amiri dosyasındaki 20 Ağustos 2026 tarihli ortak mektubu ve Türkiye'nin yanıtı",
+   "alan": "BM insan hakları mekanizmaları / İade, adli yardım ve iltica",
+   "acildi": "2026-10-20",
+   "son_hareket": "2026-10-20",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t126",
+   "baslik": "Erdoğan'ın yurt dışındaki Gülen bağlantılı okullara yönelik kampanya beyanı ve TMV devralmalarının ülke/okul dökümü",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-20",
+   "son_hareket": "2026-10-26",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t127",
+   "baslik": "Bakırköy'ün Adalet Bakanı Akın Gürlek'in mal varlığına ilişkin 10 habere erişim engeli kararı ve itiraz süreci",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-20",
+   "son_hareket": "2026-11-19",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t128",
+   "baslik": "Bakırköy 7. Ağır Ceza Mahkemesi'nde 22 eski hâkim ve savcı hakkında 50 yıla kadar hapis istemiyle açılan dava",
+   "alan": "Gülen hareketi/KHK dosyaları",
+   "acildi": "2026-10-21",
+   "son_hareket": "2026-10-21",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t129",
+   "baslik": "Mehmet Daylak dosyası: ileri evre kanser tedavisi görmüş hükümlünün tahliyeden 13 gün sonra yeniden tutuklanması ve PET taramasına erişememesi",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-21",
+   "son_hareket": "2026-10-21",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t130",
+   "baslik": "Güray Gür v. Türkiye (33372/19) kararının icrası: adil tazmin talebi sunulmamış bir md. 6/1 ihlalinde giderimin CMK 311 yeniden yargılamasına bağlanması",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-10-21",
+   "son_hareket": "2026-10-24",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t131",
+   "baslik": "İçişleri Bakanı Çiftçi'nin Belçika'dan 'terörle mücadelede somut adımlar' beklediği açıklaması",
+   "alan": "Belçika ve AB mevzuatı",
+   "acildi": "2026-10-21",
+   "son_hareket": "2026-10-22",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t132",
+   "baslik": "Türkiye–Belçika bakanlar görüşmesi: iade talepleri, 'iltica koruması iadeyi engellememeli' argümanı ve 2027-2028 polis işbirliği planı",
+   "alan": "İade, adli yardım ve iltica / Belçika ve AB mevzuatı",
+   "acildi": "2026-10-22",
+   "son_hareket": "2026-10-22",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t133",
+   "baslik": "Freedom on the Net 2026 raporunun Türkiye bölümü ve puanı",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-22",
+   "son_hareket": "2026-10-23",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t134",
+   "baslik": "İsmail Arı dosyası: eski RTÜK başkanının şikâyeti üzerine gazetecinin dezenformasyon isnadıyla tutuklanması",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-22",
+   "son_hareket": "2026-11-27",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t135",
+   "baslik": "Beraat eden öğrencinin tutuklu geçen 55 gününün devamsızlık sayılarak üniversite kaydının reddedilmesi (Nuda Kartal)",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-22",
+   "son_hareket": "2026-10-22",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t136",
+   "baslik": "Köse v. Türkiye (54253/22) kararının icrası: ek tablodaki tazminat tutarı, üç aylık ödeme süresi ve HSK kararlarına karşı yargı yolu genel tedbiri",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-10-23",
+   "son_hareket": "2026-10-24",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t137",
+   "baslik": "Üretken yapay zekâ ile ölçeklenen dijital sınıraşan baskı: Citizen Lab–ICIJ bulguları ve diaspora aktivistlerinin hedeflenmesi",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-23",
+   "son_hareket": "2026-12-10",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t138",
+   "baslik": "Almanya'dan Tacikistan'a sınır dışı edilenlerin dönüşte mahkûm edilmesi ve non-refoulement itirazlarının akıbeti",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-10-23",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t139",
+   "baslik": "7 Ekim 2026 tarihli iki kapatma kararı: Ayvaz ve Deryan gruplarında genel tedbir denetiminin sürmesi",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-10-23",
+   "son_hareket": "2026-10-24",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t140",
+   "baslik": "Hacettepe Üniversitesi öğrencisi Hasan Basri Usta'nın polis olduğunu söylediği kişilerce kaçırılma, işkence ve muhbirliğe zorlanma beyanı",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-24",
+   "son_hareket": "2026-10-24",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t141",
+   "baslik": "Siber Güvenlik Başkanlığı'nın 23 Ekim 2026 tarihli kararıyla WordPress/Jetpack CDN alt alan adı i0.wp.com'un engellenmesi",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-24",
+   "son_hareket": "2026-10-24",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t142",
+   "baslik": "FRA'nın Avrupa Tutuklama Müzekkeresi ve temel haklar konulu AİHM–ABAD içtihat ortak bilgi notu",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-10-24",
+   "son_hareket": "2026-10-24",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t143",
+   "baslik": "Çukurova Belediyesi soruşturmasında tutuklanan 34 kişinin ve serbest bırakılan 15 kişinin dosya seyri",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-10-24",
+   "son_hareket": "2026-10-24",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t144",
+   "baslik": "AB sınır dışı sisteminin dijitalleştirilmesine ilişkin yaklaşan Komisyon önerisi ve buna dayanak yapılan 'bütüncül, dijitalleştirilmiş göç yönetimi' çalışması",
+   "alan": "İade, adli yardım ve iltica / Belçika ve AB mevzuatı",
+   "acildi": "2026-10-25",
+   "son_hareket": "2026-10-29",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t145",
+   "baslik": "24 Ekim 2026'da İstanbul ve Ankara'da yapılan basın özgürlüğü yürüyüşleri ve TGS'nin 'son iki ayda 11 gazeteci tutuklandı' sayımı",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-26",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t146",
+   "baslik": "Fon soruşturmasında ev hapsi kararlarına savcılık itirazı üzerine yeniden tutuklama pratiği (Ertan Aydın, Gürol Sami Özer)",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-10-26",
+   "son_hareket": "2026-11-09",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t147",
+   "baslik": "Cross Border Jurists'in haftalık Türkiye hak ve adalet bülteni (Issue 5, 19-25 Ekim 2026) içeriğinin dökümü",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-26",
+   "son_hareket": "2026-11-09",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t148",
+   "baslik": "7596 sayılı Tasfiyesine Karar Verilen Bazı Yatırım Fonları Hakkında Kanun'un kapsamı ve uygulaması",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-10-27",
+   "son_hareket": "2026-12-02",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t149",
+   "baslik": "1 Kasım 2026'da yürürlüğe girecek 5651 sayılı Kanun'un oyun platformlarına ilişkin hükümleri ve Google'ın Türkiye temsilciliği kaydı",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-27",
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t150",
+   "baslik": "Milli Eğitim Bakanı'nın istifasını isteyen pankart nedeniyle iki üniversite öğrencisinin tutuklanması (Nehir Dizdar, Nevin Tekin)",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-27",
+   "son_hareket": "2026-11-02",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t151",
+   "baslik": "Memorial İnsan Hakları Merkezi'nden Anna Karetnikova hakkında sürgünde 'aşırıcılık' ve 'yabancı ajan yükümlülüğünden kaçınma' soruşturması",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-27",
+   "son_hareket": "2026-10-27",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t152",
+   "baslik": "Özgür Özel'in CHP genel başkanlığından uzaklaştırılmasına karşı New Party'nin hazırladığı AİHM başvurusu ve iç hukuk yollarının tüketilmesi sorunu",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-10-28",
+   "son_hareket": "2026-10-28",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t153",
+   "baslik": "Türk polisinin Norveç, Finlandiya ve Danimarka'daki gösterilere katılanları profilleyip bilgileri yurt içi ceza dosyalarına aktarması",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-28",
+   "son_hareket": "2026-10-28",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t154",
+   "baslik": "İstanbul Barosu seçiminde yargıçlara yönelik eleştiri nedeniyle avukat ve anayasa hukuku profesörü hakkında başlatılan ceza soruşturması",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-28",
+   "son_hareket": "2026-11-17",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t155",
+   "baslik": "Adana Bölge Adliye Mahkemesi'nin 22 Ekim 2026 kararıyla 2015 barış mitingi çağrısı yürüyüşü nedeniyle 10 sendikacı ve aktivistin hapis cezasının onanması",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-28",
+   "son_hareket": "2026-10-28",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t156",
+   "baslik": "Frontex mandasının genişletilmesi önerisi: 30.000 personel, üçüncü ülkeler arasında zorla geri gönderme yetkisi ve 'return hub' tartışması",
+   "alan": "Belçika ve AB mevzuatı / İade, adli yardım ve iltica",
+   "acildi": "2026-10-29",
+   "son_hareket": "2026-11-25",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t157",
+   "baslik": "Hollanda idari yargısında AB İltica ve Göç Paktı'nın 12 Haziran 2026'da yürürlüğe girmesinin dava açma süresinin kaçırılmasını mazur kılmayacağı yönündeki yaklaşım",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-10-29",
+   "son_hareket": "2026-10-29",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t158",
+   "baslik": "Alparslan Kuytul dosyası: cezaevi ziyaret gününe ilişkin kararın altı gün içinde önce bozulup sonra onanması",
+   "alan": "AİHM başvuruları ve kararların icrası / Gülen hareketi–KHK dosyaları",
+   "acildi": "2026-10-29",
+   "son_hareket": "2026-11-13",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t159",
+   "baslik": "'Vulnerable Behind Bars' raporu: bebekleriyle cezaevinde tutulan annelerin sağlık randevularına refakat edememesi",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-29",
+   "son_hareket": "2026-12-18",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t160",
+   "baslik": "Almanya'da yaşayan Kürt ziyaretçilere Türkiye'de yurt dışına çıkış yasağı konulduğu iddiası ve Almanya'dan istenen diplomatik müdahale",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-30",
+   "son_hareket": "2026-10-30",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t161",
+   "baslik": "Kalp krizi geçiren 56 yaşındaki Kürt mahpusun infazının ertelenmesi talebinin akıbeti",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı (mahpus sağlığı)",
+   "acildi": "2026-10-30",
+   "son_hareket": "2026-11-18",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t162",
+   "baslik": "Hakkari Ağır Ceza Mahkemesi'nin 2025 Newroz kutlaması nedeniyle 11 kişiye verdiği 10'ar aylık propaganda cezasının kesinleşme seyri",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-10-30",
+   "son_hareket": "2026-10-30",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t163",
+   "baslik": "İspanya'nın AB İltica ve Göç Paktı uyum mevzuatı: İçişleri Bakanlığı'nın 11 Haziran 2026 talimatları ile iltica kanunu ve 4/2000 sayılı Organik Kanun ön taslakları",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-10-30",
+   "son_hareket": "2026-10-30",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t164",
+   "baslik": "Tekin Ağacık dosyası: Estonya'nın iltica reddi ve geri gönderme sonrası Türkiye'de 18 ayrı dosya üzerinden sorgulama",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-10-31",
+   "son_hareket": "2026-10-31",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t165",
+   "baslik": "30 Ekim 2026 Gülen operasyonu: İstanbul, Aydın ve İzmir'de 10 gözaltı ve 12,85 milyon TL değerinde el koyma",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-10-31",
+   "son_hareket": "2026-11-04",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t166",
+   "baslik": "Belçika CCE'nin 9bis uyarınca ikamet izni verilmiş kişinin 9ter reddine karşı başvurusunda menfaat yokluğu kararı",
+   "alan": "Belçika ve AB mevzuatı",
+   "acildi": "2026-10-31",
+   "son_hareket": "2026-11-23",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t167",
+   "baslik": "Resmî Gazete'de yayımlanan HSK terfi listesinin içeriği",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-10-31",
+   "son_hareket": "2026-11-10",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t168",
+   "baslik": "Yeni Yaşam Gazetesi'nin ardışık alan adlarına uygulanan erişim engelleri ve 2026/11556 sayılı karara itiraz",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-01",
+   "son_hareket": "2026-11-02",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t169",
+   "baslik": "1 Kasım 2026 tarihli Resmî Gazete'de yayımlanan yargı harçları düzenlemesinin içeriği",
+   "alan": "Mevzuat izleme (çok alanlı)",
+   "acildi": "2026-11-01",
+   "son_hareket": "2026-12-02",
+   "hareket_sayisi": 20
+  },
+  {
+   "id": "t170",
+   "baslik": "Yargıtay'ın Fransa'nın uyuşturucu ve aklama isnadıyla iadesini istediği Cezayir asıllı kişi hakkındaki iade kararını bozması",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-02",
+   "son_hareket": "2026-11-02",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t171",
+   "baslik": "İçerik üreticisi Özlem Altınok Öz'ün YouTube ve Instagram hesaplarına Aile ve Sosyal Hizmetler Bakanlığı başvurusu üzerine getirilen 5651 engeli",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-02",
+   "son_hareket": "2026-11-02",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t172",
+   "baslik": "İmamoğlu'nun kitabından alıntı paylaşan @milletsahidim X hesabına uygulanan erişim engeli",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-02",
+   "son_hareket": "2026-11-02",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t173",
+   "baslik": "Kuzey Kıbrıs'ta yayımlanan Havadis gazetesinin sitesine Türkiye'deki iki sulh ceza hâkimliği kararıyla erişim engeli getirilmesi",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-03",
+   "son_hareket": "2026-11-09",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t174",
+   "baslik": "Adalet Bakanlığı'nın Gülen soruşturmalarına ilişkin kümülatif istatistikleri (720.338 kişi hakkında işlem, 127.000'den fazla mahkûmiyet, 10.485 tutuklu/hükümlü, 83.404 derdest dosya)",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-03",
+   "son_hareket": "2026-12-12",
+   "hareket_sayisi": 11
+  },
+  {
+   "id": "t175",
+   "baslik": "RTÜK'ün, tutuklu bir gazetecinin gazetecilik nedeniyle tutuklandığını ima eden yayına 'yeterli delil yok' gerekçesiyle ceza vermesi",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-03",
+   "son_hareket": "2026-11-03",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t176",
+   "baslik": "AB ve Birleşik Krallık kolluğunun İsrail menşeli telefon kırma teknolojisine yaptığı harcamalar ve temel hak güvenceleri",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-03",
+   "son_hareket": "2026-11-10",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t177",
+   "baslik": "Ankara Başsavcılığı'nın mahpus ailelerine mali yardım isnadıyla yürüttüğü iki soruşturmada kalan dört yakalama kararı ve gözaltındakilerin sevk sonucu",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-04",
+   "son_hareket": "2026-11-18",
+   "hareket_sayisi": 4
+  },
+  {
+   "id": "t178",
+   "baslik": "COP31 öncesi Antalya'da iki sendika yöneticisi ve bir avukatın gözaltısı",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-04",
+   "son_hareket": "2026-11-04",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t179",
+   "baslik": "Tutuklu akademisyen Nuriye Gülmen'in babasının cenazesine izin talebinin Adalet Bakanlığı'nca yanıtsız bırakılması",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-04",
+   "son_hareket": "2026-11-26",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t180",
+   "baslik": "Rule 39 geçici tedbir rejiminin daralması tartışması: 'dokuzlar mektubu' ve Chişinău Bildirisi sonrası kurumsal yanıtlar",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-04",
+   "son_hareket": "2026-11-04",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t181",
+   "baslik": "Süleyman Kul ve İlhan Akıllı kararı: uzun süreli tecritte md. 3 ihlalinin icrası ve cezaevi idaresi kararıyla tek kişilik hücre uygulamasının genel tedbir boyutu",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-05",
+   "son_hareket": "2026-11-21",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t182",
+   "baslik": "İmamoğlu başvurusunda HRW–TLSP–ICJ üçüncü taraf müdahalesi ve AİHM'in hükümete yönelttiği makul şüphe soruları",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-05",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t183",
+   "baslik": "Fon skandalı haberciliği nedeniyle dört gazeteci hakkında 19 yıla kadar hapis istemli iddianameler",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-05",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t184",
+   "baslik": "Rechtbank Den Haag NL26.50232: iltica başvurusunda karar süresinin 21 ay aşılması nedeniyle kabul edilen süresinde karar vermeme davası",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-05",
+   "son_hareket": "2026-11-20",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t185",
+   "baslik": "Lahey Rechtbank'ın 2 Kasım 2026 kararı: Hollanda'nın Aralık 2023 tarihli Gülen iltica politikası ile Mart 2026 Danıştay onamasının seyri",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-06",
+   "son_hareket": "2026-11-25",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t186",
+   "baslik": "İsviçre'den Türkiye'ye geri gönderme dosyaları: gazeteci Mehmet Kılıç ailesi ve dönüşte tutuklanan önceki başvurucular",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-06",
+   "son_hareket": "2026-11-28",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t187",
+   "baslik": "Birleşik Krallık Küresel İnsan Hakları Yaptırım Rejimi'nin savaş suçları ve UİH ihlallerini kapsayacak biçimde genişletilmesi",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-11-06",
+   "son_hareket": "2026-11-06",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t188",
+   "baslik": "Ekim 2026'da kabul edilen AB Geri Dönüş Tüzüğü ve ECRE'nin yorum belgesi",
+   "alan": "Belçika ve AB mevzuatı",
+   "acildi": "2026-11-06",
+   "son_hareket": "2026-11-17",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t189",
+   "baslik": "AYM'nin 30 Nisan 2026 tarihli kararı sonrası Mersin 4. Ağır Ceza Mahkemesi'nde yeniden yargılamanın açılıp açılmayacağı (Buluş, Parlak, Karaaslan)",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-07",
+   "son_hareket": "2026-11-24",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t190",
+   "baslik": "Mezopotamya Ajansı muhabiri Haşim Abak'ın Nusaybin'de gözaltına alınması ve akıbeti",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-07",
+   "son_hareket": "2026-11-07",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t191",
+   "baslik": "Birleşik Krallık'ın 4 Kasım'da duyurduğu, şirketlerin küresel tedarik zincirindeki insan hakları etkilerini düzenleyen yasa önerisi",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-11-07",
+   "son_hareket": "2026-11-07",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t192",
+   "baslik": "COP31'in Antalya'da açılışı sırasında konferansa ilişkin insan hakları açıklamalarının seyri ve ev sahibi ülke uygulamaları",
+   "alan": "BM insan hakları mekanizmaları",
+   "acildi": "2026-11-08",
+   "son_hareket": "2026-11-25",
+   "hareket_sayisi": 7
+  },
+  {
+   "id": "t193",
+   "baslik": "Fon soruşturmasının BDDK üst yönetimine uzanması: Erişen, Soysal, Taş ve Yönaç dosyalarının seyri",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-11-09",
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t194",
+   "baslik": "KHK TV editörü Ahmet Erkan ve KHK Platformları sözcüsü Münir Korkmaz hakkındaki gözaltı işlemi",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-09",
+   "son_hareket": "2026-11-23",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t195",
+   "baslik": "Rechtbank Den Haag NL26.51724: Gülen atfının inandırıcılığı reddedilen dosyanın 'kennelijk ongegrond' olarak sonuçlandırılması",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-09",
+   "son_hareket": "2026-11-09",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t196",
+   "baslik": "Eskişehir ve Erzincan sulh ceza hâkimliklerinin yerel habere ve gazetecilere yönelik erişim engelleri",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-09",
+   "son_hareket": "2026-11-16",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t197",
+   "baslik": "İzmir'de iki terör soruşturması kapsamında 23 sol örgüt üyesinin gözaltına alınması ve İstanbul'daki eşzamanlı baskınlar",
+   "alan": "İfade ve örgütlenme özgürlüğü",
+   "acildi": "2026-11-10",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t198",
+   "baslik": "Gazeteci İdris Yılmaz'ın Van'daki sosyal yardım vakfı yolsuzluğu haberi nedeniyle Erciş'te polisçe sorgulanması",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-10",
+   "son_hareket": "2026-11-10",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t199",
+   "baslik": "Statewatch'ın Frontex geri gönderme bulguları: belgesiz çıkarmalar, bütçe aşımı ve gazetecilerle veri paylaşımının durdurulması talebi",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-10",
+   "son_hareket": "2026-11-25",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t200",
+   "baslik": "Kızılay çadır satışı protestosu nedeniyle muhalefet partisi yöneticisi Kemal Koç'un bir aylık hapis cezasının istinafta onanması",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-10",
+   "son_hareket": "2026-11-10",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t201",
+   "baslik": "İnfaz kurullarının 2026'nın ilk on ayında en az 116 mahpusun koşullu tahliyesini ertelemesi ve kararlarda siyasi görüş etkisi iddiası",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-11",
+   "son_hareket": "2026-11-25",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t202",
+   "baslik": "UPR mekanizmasıyla işbirliğini sürdürmeme: ABD'nin ikinci kez katılmaması ve İnsan Hakları Konseyi'ndeki taslak karar",
+   "alan": "BM insan hakları mekanizmaları",
+   "acildi": "2026-11-11",
+   "son_hareket": "2026-11-21",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t203",
+   "baslik": "Rojin Kabaiş dosyasında ailenin davadan vazgeçmesi için maskeli kişilerce tehdit ve saldırı",
+   "alan": "İfade ve basın özgürlüğü / etkili soruşturma",
+   "acildi": "2026-11-11",
+   "son_hareket": "2026-12-17",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t204",
+   "baslik": "Muhalefet milletvekili Ahmet Şık'ın eşinin casusluk soruşturması kapsamında gözaltına alınması ve aynı gün serbest bırakılması",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-11",
+   "son_hareket": "2026-11-23",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t205",
+   "baslik": "Osmaniye Başsavcılığı'nın mahpus ailelerine mali yardım isnadıyla yürüttüğü soruşturmada beş gözaltının akıbeti ve 'yurt dışından dijital ödeme platformu' delil anlatımı",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-12",
+   "son_hareket": "2026-11-14",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t206",
+   "baslik": "Rûdaw TV muhabirlerinin İstanbul'da maç sonrası 40 dakikaya kadar alıkonulması ve röportajın engellenmesi",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-12",
+   "son_hareket": "2026-11-12",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t207",
+   "baslik": "EDPB'nin Güney Kore yeterlilik kararı incelemesine ilişkin beyanı, BCR-P tavsiyelerinin nihai hali ve 2027 koordineli uygulama eylemi konusu",
+   "alan": "Belçika ve AB mevzuatı",
+   "acildi": "2026-11-12",
+   "son_hareket": "2026-11-20",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t208",
+   "baslik": "ÇHD-3 davasında altı avukat hakkındaki suçlamaların esastan karara bağlanmadan zamanaşımıyla düşürülmesi ve dört avukatın tutukluluğunun sürmesi",
+   "alan": "İfade ve basın özgürlüğü / avukat hakları",
+   "acildi": "2026-11-13",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 4
+  },
+  {
+   "id": "t209",
+   "baslik": "Kırklareli Babaeski'de yurt dışına çıkmaya hazırlandıkları iddiasıyla gözaltına alınan dört ihraç emniyet/asker mensubunun akıbeti",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-13",
+   "son_hareket": "2026-11-13",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t210",
+   "baslik": "AYM'nin 21 Temmuz tarihli kararı: Kırklareli'nde 2020 HDP kampanyası sırasındaki genel gösteri yasağının toplantı hakkı ihlali sayılması",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-13",
+   "son_hareket": "2026-11-13",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t211",
+   "baslik": "FRA'nın dış sınırlarda tarama (screening) işleminin temel haklara uygunluğuna ilişkin belgesi",
+   "alan": "Belçika ve AB mevzuatı",
+   "acildi": "2026-11-13",
+   "son_hareket": "2026-11-14",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t212",
+   "baslik": "İzmir Başsavcılığı koordinasyonunda 14 ilde 'kadınlara yönelik eğitim ağı' isnadıyla gözaltına alınan 29 kişinin akıbeti",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-14",
+   "son_hareket": "2026-11-18",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t213",
+   "baslik": "MAZLUMDER üyeleri dahil üç kişinin Aliyev'e hakaret isnadıyla gözaltısı ve yabancı devlet başkanına hakaret soruşturmalarının seyri",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-14",
+   "son_hareket": "2026-11-14",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t214",
+   "baslik": "Jesus Pinhal v. Portekiz Büyük Daire kararı: 7 No'lu Protokol md. 4 ne bis in idem testinin yeniden kurgulanması",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-14",
+   "son_hareket": "2026-11-14",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t215",
+   "baslik": "7597 sayılı Mekke Ortak Savunma Anlaşması'nın onaylanmasının uygun bulunmasına dair kanun ve 14 Kasım 2026 tarihli Resmî Gazete'deki 17 maddenin içeriği",
+   "alan": "Mevzuat izleme (çok alanlı)",
+   "acildi": "2026-11-14",
+   "son_hareket": "2026-11-14",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t216",
+   "baslik": "Hollanda'nın 2026 üçüncü çeyrek iltica başvuru verileri ve Türkiye kaynaklı dosyaların bu veri içindeki yeri",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-15",
+   "son_hareket": "2026-11-15",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t217",
+   "baslik": "Kavala dosyasında iç hukuk yolunun tükenmesi sonrası izlenecek usul adımı (itirazın reddi sonrası başvuru seçenekleri)",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-15",
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t218",
+   "baslik": "Ankara Başsavcılığı'nın 12 Kasım tarihli iki kararıyla engellenen X hesapları: sayı farkı (21 ve 32) ve hesapların kimliği",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-16",
+   "son_hareket": "2026-11-19",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t219",
+   "baslik": "Manşet Haber TV'nin X ve Instagram hesaplarına 14 Kasım'da uygulanan engelin dayanağının açıklanmaması ve kuruluşun duyurduğu başvuru yolları",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-16",
+   "son_hareket": "2026-11-16",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t220",
+   "baslik": "ABD terör izleme listesi davasında CAIR müvekkillerinin Türkiye seyahatleri ve oradaki temasları üzerinden sorgulanması",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-16",
+   "son_hareket": "2026-11-16",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t221",
+   "baslik": "İsviçre'de banka gizliliği yasası uyarınca bir gazetecinin ilk kez yargılanması ve AB Komisyonu'nun yorum yapmaması",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-16",
+   "son_hareket": "2026-11-16",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t222",
+   "baslik": "Beş AB üyesinin Ruanda'da 'return hub' kurulmasına ilişkin ortaklık çerçevesi ve 2027'de öngörülen ilk aktarım",
+   "alan": "İade, adli yardım ve iltica / Belçika ve AB mevzuatı",
+   "acildi": "2026-11-17",
+   "son_hareket": "2026-12-11",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t223",
+   "baslik": "Milletvekili Ömer Faruk Gergerlioğlu'nun parlamentodaki 2016 darbe anlatısına ilişkin sözleri nedeniyle Savunma Bakanı'na 150.000 lira tazminata mahkûm edilmesi",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-17",
+   "son_hareket": "2026-11-17",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t224",
+   "baslik": "Gazeteci Rabia Önver'e Hakkari 2. Ağır Ceza Mahkemesi'nce sosyal medya paylaşımları nedeniyle verilen 18 aylık ertelenmiş hapis cezası",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-17",
+   "son_hareket": "2026-11-17",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t225",
+   "baslik": "AYM'nin 2019'daki askerî operasyonda öldürülen kişiye ilişkin yeni soruşturma kararı ve kararın yerel savcılıkta uygulanması",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-17",
+   "son_hareket": "2026-11-17",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t226",
+   "baslik": "Şerafettin Can Atalay v. Türkiye (11503/24) kararının icrası: tahliye, md. 46 tedbirleri ve AYM kararlarının uygulanmasına ilişkin genel tedbir",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-18",
+   "son_hareket": "2026-11-23",
+   "hareket_sayisi": 4
+  },
+  {
+   "id": "t227",
+   "baslik": "17 Kasım 2026 tarihli dört Türkiye kararının icrası: Bulut, Akgül, Bakırcı ve diğerleri (md. 5) ile Peksak (md. 8) ve üç aylık ödeme süreleri",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-18",
+   "son_hareket": "2026-11-27",
+   "hareket_sayisi": 6
+  },
+  {
+   "id": "t228",
+   "baslik": "Ağır hasta mahpuslar için Adalet Bakanlığı önünde başlatılan günlük protesto ve Tuncer Sağlam'ın 7 Kasım'daki ölümü",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı (mahpus sağlığı)",
+   "acildi": "2026-11-18",
+   "son_hareket": "2026-11-26",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t229",
+   "baslik": "Raad van State'in 10 Kasım 2026 tarihli BRS.26.005847 sayılı kararı: iltica başvurusunun incelenmeye alınmaması kararına karşı başvuru",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-18",
+   "son_hareket": "2026-11-18",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t230",
+   "baslik": "17 Kasım 2026 sabahı İzmir merkezli operasyonlarda gözaltına alınan avukatların (Veysi Çetin ve diğerleri) akıbeti",
+   "alan": "İfade ve basın özgürlüğü / avukat hakları",
+   "acildi": "2026-11-19",
+   "son_hareket": "2026-12-13",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t231",
+   "baslik": "TMSF'nin Boydak ailesinden el konulan Form Sünger'i üçüncü kez ihaleye çıkarması ve 5 Ocak 2027 ihalesi",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-11-19",
+   "son_hareket": "2026-11-19",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t232",
+   "baslik": "Cumhurbaşkanlığı İletişim Başkanlığı'nın 'üç ayda 1.072 hesap' sayısı ile İFÖD'ün 2.137 hesap sayımı arasındaki fark",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-19",
+   "son_hareket": "2026-12-19",
+   "hareket_sayisi": 4
+  },
+  {
+   "id": "t233",
+   "baslik": "19 Kasım 2026 tarihli Resmî Gazete'de yayımlanan 7531 sayılı Kanun'un kapsamı",
+   "alan": "Mevzuat izleme (çok alanlı)",
+   "acildi": "2026-11-19",
+   "son_hareket": "2026-11-29",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t234",
+   "baslik": "BM özel raportörlerinin PKK 'barış yasası'na ilişkin altı sayfalık yazısı ve Türkiye'nin yanıtı",
+   "alan": "BM insan hakları mekanizmaları",
+   "acildi": "2026-11-20",
+   "son_hareket": "2026-11-20",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t235",
+   "baslik": "Adalet Bakanı hakkındaki video nedeniyle gazeteci ve medya çalışanlarının sorgulanması",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-20",
+   "son_hareket": "2026-11-20",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t236",
+   "baslik": "Rechtbank Den Haag NL25.57048 (19 Kasım 2026): sonraki iltica başvurusu ve usul masrafları kararının gerekçesi",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-20",
+   "son_hareket": "2026-11-25",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t237",
+   "baslik": "ICJ'nin Al-Haq direktörü Shawan Jabarin'e konulan seyahat yasağı ve ABD yaptırımının Schengen vizesine etkisi",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-11-20",
+   "son_hareket": "2026-11-20",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t238",
+   "baslik": "Sözcü medya grubunun televizyon ve haber sitesine devlet el koyması sonrası mali direktöre ev hapsi, üç kişiye adli kontrol",
+   "alan": "İfade ve basın özgürlüğü / Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-11-21",
+   "son_hareket": "2026-11-27",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t239",
+   "baslik": "İçişleri Bakanlığı'na dayandırılan 10 günlük operasyon bilançosu: 28 ilde 83 gözaltı, 47 tutuklama, 22 adli kontrol, 14 derdest işlem",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-21",
+   "son_hareket": "2026-11-21",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t240",
+   "baslik": "Mustafa Özönder dosyası: 73 yaşındaki hükümlünün Marmara Cezaevi'nde 34 aydır tutulması ve CMK 109 uyarınca ev hapsi talebi",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı (mahpus sağlığı)",
+   "acildi": "2026-11-21",
+   "son_hareket": "2026-11-22",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t241",
+   "baslik": "AYM'nin ihlal kararları nedeniyle ödenen tazminatlarda 2026'nın ilk on ayındaki %465 artış ve rakamların kaynağı",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-21",
+   "son_hareket": "2026-11-21",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t242",
+   "baslik": "INTERPOL kırmızı bültenle aranan M.O.'nun Büyükçekmece'de yakalanması ve bunu izleyecek iade usulü",
+   "alan": "INTERPOL bildirimleri ve kırmızı bülten",
+   "acildi": "2026-11-22",
+   "son_hareket": "2026-11-22",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t243",
+   "baslik": "Solidarity with OTHERS'ın ağır hasta mahpus serisinde Evin Zapsu dosyasının açılması",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı (mahpus sağlığı)",
+   "acildi": "2026-11-23",
+   "son_hareket": "2026-11-23",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t244",
+   "baslik": "COP31'in Antalya'da kapanış kararı kabul edilmeden sona ermesi ve konferans boyunca iklim hesaplarına uygulanan engeller",
+   "alan": "BM insan hakları mekanizmaları / İfade ve basın özgürlüğü",
+   "acildi": "2026-11-23",
+   "son_hareket": "2026-11-26",
+   "hareket_sayisi": 3
+  },
+  {
+   "id": "t245",
+   "baslik": "Birleşik Krallık İçişleri Bakanlığı'nın Manş geçişlerine yönelik kıyı sensörü ve İHA gözetim alımları",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-23",
+   "son_hareket": "2026-11-23",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t246",
+   "baslik": "Özakça ve Gülmen v. Türkiye (45940/17, 46171/17) kararının icrası: 12.500 ve 16.300 avro tazminatın üç aylık ödeme süresi ve hastane/yoğun bakım koşullarına ilişkin md. 3 bulgusu",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-24",
+   "son_hareket": "2026-11-26",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t247",
+   "baslik": "AYM'nin gerekçeli karar hakkı ihlali tespitleri üzerine infazın durdurulup yeniden yargılama açılması pratiği (Gülten Sayın, Mehmet Parlak)",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-24",
+   "son_hareket": "2026-11-24",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t248",
+   "baslik": "İçişleri Bakanlığı'nın 71 ilde 455 şüpheliye yönelik eşzamanlı 'mali suç örgütleri' operasyonu ve el koyma/kayyım sonuçları",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-11-24",
+   "son_hareket": "2026-11-24",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t249",
+   "baslik": "Silvan'daki mağarada bulunan kalıntılara ilişkin İHD, Diyarbakır Barosu ve ÖHD'nin savcılığa başvurusu",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-24",
+   "son_hareket": "2026-11-24",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t250",
+   "baslik": "BM Keyfî Tutuklama Çalışma Grubu'nun 3 Eylül 2026 tarihli Selçuk Kozağaçlı görüşü: serbest bırakma, tazminat ve bağımsız soruşturma çağrılarına Türkiye'nin yanıtı",
+   "alan": "BM insan hakları mekanizmaları",
+   "acildi": "2026-11-25",
+   "son_hareket": "2026-11-25",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t251",
+   "baslik": "'Albatros' kod adlı gizli tanık beyanının Adalet Bakanlığı alımları soruşturmasında ve OHAL Komisyonu kararlarında kullanımı",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-25",
+   "son_hareket": "2026-11-25",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t252",
+   "baslik": "AİHM'in Letonya, Litvanya ve Polonya–Belarus sınırındaki 'göçün araçsallaştırılması' kararları ve md. 3 eşiği",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-25",
+   "son_hareket": "2026-12-07",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t253",
+   "baslik": "Brüksel Hukuk Merkezi–Solidarity with Others ortak raporu (2013–2026, 87 sayfa, 20 bölüm) ve iltica/iade dosyalarında kullanımı",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-25",
+   "son_hareket": "2026-11-25",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t254",
+   "baslik": "Candar ve diğerleri v. Türkiye: 23 KHK ihracı başvurucusu, hükümete iletilen sorular ve beş hukukçunun 105 sayfalık görüşü",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-26",
+   "son_hareket": "2026-12-17",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t255",
+   "baslik": "Nuriye Gülmen ve Yasemin Karadağ'ın yeniden yargılamada 10'ar yıl hapse mahkûm edilmesi ve tutukluluğun sürmesi",
+   "alan": "AİHM başvuruları ve kararların icrası",
+   "acildi": "2026-11-26",
+   "son_hareket": "2026-11-26",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t256",
+   "baslik": "İhraç öğretmen Mustafa Tekinay'ın Sincan Cezaevi'ndeki ölümü ve ölüm nedeninin açıklanmaması",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı (mahpus sağlığı)",
+   "acildi": "2026-11-26",
+   "son_hareket": "2026-12-19",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t257",
+   "baslik": "Duruşma salonu kapasitesi gerekçesiyle gazeteci ve gözlemcilerin duruşmalara alınmaması pratiği",
+   "alan": "İfade ve basın özgürlüğü / adil yargılanma",
+   "acildi": "2026-11-27",
+   "son_hareket": "2026-12-10",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t258",
+   "baslik": "Tutuklu gazetecilerin 25 saatlik nakille Artvin'e sevk edilmesi",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-11-27",
+   "son_hareket": "2026-11-27",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t259",
+   "baslik": "Kenya'da Tanzanyalı insan hakları savunucusunun gündüz vakti kaçırılması",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-27",
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t260",
+   "baslik": "26 Kasım 2026 tarihli Resmî Gazete'de yayımlanan AYM'nin 16/7/2026 tarihli kararının içeriği",
+   "alan": "Mevzuat izleme (çok alanlı)",
+   "acildi": "2026-11-27",
+   "son_hareket": "2026-11-28",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t261",
+   "baslik": "Alman hükümetinin 2023-2025 dönemini kapsayan din özgürlüğü raporunda Gülen hareketi mensuplarına ilişkin kaçırma, kötü muamele ve işkence bulguları",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-11-28",
+   "son_hareket": "2026-11-28",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t262",
+   "baslik": "Avukat İlker Atamer'in yargıya yönelik eleştirileri nedeniyle 20 Kasım 2026'da İstanbul 4. Sulh Ceza Hâkimliği kararıyla tutuklanması",
+   "alan": "İfade ve basın özgürlüğü / avukat hakları",
+   "acildi": "2026-11-28",
+   "son_hareket": "2026-11-28",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t263",
+   "baslik": "M.V. ve diğerleri v. Belçika: karşılama krizinde md. 3 ihlali ve Camara'dan farklı kabul edilebilirlik yaklaşımı",
+   "alan": "Belçika ve AB mevzuatı / İade, adli yardım ve iltica",
+   "acildi": "2026-11-28",
+   "son_hareket": "2026-12-25",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t264",
+   "baslik": "28 Kasım 2026 tarihli Resmî Gazete (sayı 33444) ve 7598 sayılı Türk Kızılay Kanunu'nun kapsamı",
+   "alan": "Mevzuat izleme (çok alanlı)",
+   "acildi": "2026-11-28",
+   "son_hareket": "2026-11-28",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t265",
+   "baslik": "Tahir Elçi'nin 28 Kasım 2015'te öldürülmesine ilişkin dosyanın 11. yılında etkili soruşturma durumu",
+   "alan": "AİHM başvuruları ve kararların icrası / etkili soruşturma",
+   "acildi": "2026-11-29",
+   "son_hareket": "2026-11-29",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t267",
+   "baslik": "İmamoğlu'nun Brüksel Özgür Üniversitesi'nden lisans diploması aldığı iddiası üzerine başlatılan savcılık soruşturması",
+   "alan": "Belçika ve AB mevzuatı",
+   "acildi": "2026-11-30",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t268",
+   "baslik": "Bank Sepah International Plc'nin BK'de administration başvurusu ve 2025'te yeniden uygulanan yaptırımların tasfiye sürecine etkisi",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-11-30",
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t269",
+   "baslik": "Denizde müdahale pratiğinde İspanya ve Türkiye karşılaştırması: kurtarma, önleme ve geri gönderme kategorilerinin iç içe geçmesi",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-11-30",
+   "son_hareket": "2026-11-30",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t270",
+   "baslik": "Erdoğan Akdoğdu dosyası: kesin tahliye kararının CMK 271/4'e rağmen itirazla kaldırılması ve tahliyeyi veren hâkimin görevden alınması",
+   "alan": "İfade ve basın özgürlüğü / avukat hakları",
+   "acildi": "2026-12-01",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t271",
+   "baslik": "MLSA'nın yargı yılı verisinde ifade özgürlüğü davalarında mahkûmiyet oranının %20'den %37'ye çıkması ve toplam 291 yıllık ceza",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-12-01",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t272",
+   "baslik": "Ahmet Özer dosyası: Esenyurt belediye başkanının altı yılı aşkın örgüt üyeliği cezasının istinafta onanması ve kesinleşme/Yargıtay seyri",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma / seçilmişlerin görevden uzaklaştırılması",
+   "acildi": "2026-12-01",
+   "son_hareket": "2026-12-12",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t273",
+   "baslik": "Hollanda Yargıtay başsavcılığının (PG) Türkiye'ye infaz amaçlı iade dosyasındaki 24 Kasım 2026 tarihli mütalaası (ECLI:NL:PHR:2026:1132, 26/02756)",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-12-01",
+   "son_hareket": "2026-12-01",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t274",
+   "baslik": "AYM'nin tasfiye edilen tasarruf finansman şirketlerinde 'şirket sahiplerinden tahsil' hükmünü iptal kararının (E/K numarası ve kanun maddesi dahil) kapsamı ve derdest dosyalara etkisi",
+   "alan": "Yaptırım listeleri ve malvarlığı dondurma",
+   "acildi": "2026-12-02",
+   "son_hareket": "2026-12-02",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t275",
+   "baslik": "AYM'nin kamulaştırmasız el atma tazminatlarında haciz yasağını iptal eden kararının dokuz ay sonra yürürlüğe girmesi",
+   "alan": "Mevzuat izleme (çok alanlı)",
+   "acildi": "2026-12-02",
+   "son_hareket": "2026-12-02",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t276",
+   "baslik": "İFÖD’ün beş X hesabı için AYM’ye yaptığı başvurular ve pilot karar talebinin akıbeti",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-12-03",
+   "son_hareket": "2026-12-03",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t277",
+   "baslik": "Ankara’da 1 Aralık yardım isnadı operasyonu: beş gözaltının sevk sonucu ve aranan iki kişinin durumu",
+   "alan": "Gülen hareketi/KHK dosyaları ve sınıraşan baskı",
+   "acildi": "2026-12-03",
+   "son_hareket": "2026-12-03",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t278",
+   "baslik": "Malezya’nın Myanmar’a 6–7 Aralık deniz sevki ve ay içindeki hava sevkleri",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-12-03",
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t279",
+   "baslik": "Japonya’da Myanmar elçiliğinin şikâyetiyle üç protestocu hakkındaki hakaret soruşturması",
+   "alan": "Sınıraşan baskı ve ifade özgürlüğü",
+   "acildi": "2026-12-04",
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t280",
+   "baslik": "Guadeloupe ve Martinique su/klordekon toplu şikâyetinin kabul edilebilirlik ve acil tedbir seyri",
+   "alan": "Avrupa insan hakları mekanizmaları",
+   "acildi": "2026-12-04",
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t281",
+   "baslik": "Lahey NL26.57358 iltica kararının tam gerekçesi ve idarenin sonraki işlemi",
+   "alan": "İade, adli yardım ve iltica",
+   "acildi": "2026-12-04",
+   "son_hareket": "2026-12-04",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t282",
+   "baslik": "Genç LGBTİ+ Derneği fesih kararının kaldırılması sonrası ayrı ceza davasının 21 Nisan 2027 duruşması",
+   "alan": "Örgütlenme özgürlüğü",
+   "acildi": "2026-12-07",
+   "son_hareket": "2026-12-07",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t283",
+   "baslik": "A.A. v. Türkiye (HUDOC 001-254070): geçici tedbirin kaldırılması sonrası sınır dışı işleminin akıbeti",
+   "alan": "İltica ve geri göndermeme",
+   "acildi": "2026-12-07",
+   "son_hareket": "2026-12-07",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t284",
+   "baslik": "İlayda Sorku’nun kamu ihalesi haberi nedeniyle polisçe sorgulanması sonrası ceza süreci",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-12-07",
+   "son_hareket": "2026-12-07",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t285",
+   "baslik": "Korkmaz ve diğerleri (57385/22 ve diğerleri): kesinleşme ve eksik soruşturma yönlerinin giderilmesi",
+   "alan": "AİHM ve yaşam hakkı",
+   "acildi": "2026-12-09",
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t286",
+   "baslik": "Bekmezci ve diğerleri (6603/22, 34796/22): 8 Aralık kararının kesinleşme ve olası sevk seyri",
+   "alan": "Tutma koşulları ve sağlık",
+   "acildi": "2026-12-09",
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t287",
+   "baslik": "Belçika 9ter sağlık raporu modeli: 3 Mart 2027 öncesi başvuruların geçiş uygulaması",
+   "alan": "Belçika ve sağlık gerekçeli ikamet",
+   "acildi": "2026-12-09",
+   "son_hareket": "2026-12-09",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t288",
+   "baslik": "Balat Balino ve Belgratkapı Panayia vakıfları: 8 Aralık mülkiyet kararının kesinleşme ve yeniden yargılama seyri",
+   "alan": "AİHM ve mülkiyet hakkı",
+   "acildi": "2026-12-10",
+   "son_hareket": "2026-12-10",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t289",
+   "baslik": "Nurgül Yıldız Karaca’nın 23 Kasım düşüğü: sağlık kayıtları, sevk zamanlaması ve idari/adli inceleme",
+   "alan": "Mahpus sağlığı",
+   "acildi": "2026-12-10",
+   "son_hareket": "2026-12-10",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t290",
+   "baslik": "9 Aralıkta açıklanan 39 il operasyonu: işlemi süren 27 kişi ve tedbirlerin kişi bazında dağılımı",
+   "alan": "Gülen hareketi/KHK dosyaları",
+   "acildi": "2026-12-10",
+   "son_hareket": "2026-12-10",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t291",
+   "baslik": "Giden v. Türkiye (12935/20): HSK kınama kararına karşı yargı denetimi ihlalinin giderimi",
+   "alan": "AİHM ve yargı bağımsızlığı",
+   "acildi": "2026-12-11",
+   "son_hareket": "2026-12-11",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t292",
+   "baslik": "İnam ve diğerleri (15602/19 ve dört başvuru): md. 3 kararının ödeme ve koşullar yönünden icrası",
+   "alan": "AİHM ve tutma koşulları",
+   "acildi": "2026-12-11",
+   "son_hareket": "2026-12-11",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t293",
+   "baslik": "Levent Gültekin’in 10 Aralık yeniden yargılama hükmü: gerekçeli karar ve istinaf",
+   "alan": "AYM kararlarının uygulanması",
+   "acildi": "2026-12-11",
+   "son_hareket": "2026-12-11",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t294",
+   "baslik": "Başaran Aksu’nun 6 Aralık konuşması nedeniyle 10 Aralık tutuklanması: gerekçe ve itiraz",
+   "alan": "İfade ve örgütlenme özgürlüğü",
+   "acildi": "2026-12-11",
+   "son_hareket": "2026-12-11",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t295",
+   "baslik": "Cevheri Güven’e bilgi aktarma iddiasıyla 11 Aralıkta gözaltına alınan dokuz kişinin sevk ve isnat durumu",
+   "alan": "Gülen/KHK ve ifade özgürlüğü",
+   "acildi": "2026-12-12",
+   "son_hareket": "2026-12-12",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t296",
+   "baslik": "Hasan Demir’in 11 Aralık yakalaması: infaz evrakı ve ters kelepçe uygulaması",
+   "alan": "Gülen/KHK dosyaları",
+   "acildi": "2026-12-12",
+   "son_hareket": "2026-12-12",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t297",
+   "baslik": "Vadim Saburov’un Alanya’da yakalanması sonrası Türkiye’deki tutma ve iade süreci",
+   "alan": "INTERPOL ve iade",
+   "acildi": "2026-12-12",
+   "son_hareket": "2026-12-12",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t298",
+   "baslik": "Hasan Turgay Taş’ın 8 Aralık sonrası onkoloji ve biyopsiye erişimi",
+   "alan": "Mahpus sağlığı",
+   "acildi": "2026-12-12",
+   "son_hareket": "2026-12-13",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t299",
+   "baslik": "Müslüm Koyun’un 12–13 Aralık gözaltı ve salıverilmesi: yakalama, tebligat ve eski davanın seyri",
+   "alan": "İfade ve basın özgürlüğü",
+   "acildi": "2026-12-13",
+   "son_hareket": "2026-12-13",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t300",
+   "baslik": "12128 sayılı malvarlığı dondurma listesi değişikliğinin özgün eki ve kimlik güncellemeleri",
+   "alan": "Yaptırım listeleri",
+   "acildi": "2026-12-13",
+   "son_hareket": "2026-12-13",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t301",
+   "baslik": "Intellexa’nın açık istismar aracı tedarik zinciri: Hidden Exploits bulguları ve resmî denetim adımları",
+   "alan": "Dijital sınıraşan baskı ve yaptırımlar",
+   "acildi": "2026-12-14",
+   "son_hareket": "2026-12-14",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t302",
+   "baslik": "Ezgi Önalan’ın 22 Aralık 2026 ilk duruşması ve mesleki faaliyetlerin delil gösterilmesi",
+   "alan": "Avukat hakları",
+   "acildi": "2026-12-14",
+   "son_hareket": "2026-12-23",
+   "hareket_sayisi": 2
+  },
+  {
+   "id": "t303",
+   "baslik": "Nayır v. Türkiye (10746/26): hükümet yanıtı ve Silopi ölümüne ilişkin ceza soruşturması",
+   "alan": "AİHM başvuruları",
+   "acildi": "2026-12-15",
+   "son_hareket": "2026-12-15",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t304",
+   "baslik": "Avcı, Babat ve Arslan: 17 Kasım takipsizliği sonrası dinleme kayıtlarının imhası",
+   "alan": "Basın özgürlüğü",
+   "acildi": "2026-12-15",
+   "son_hareket": "2026-12-15",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t305",
+   "baslik": "15 Aralık ameliyat soruşturması: 39 gözaltının sevki ve aranan beş kişinin durumu",
+   "alan": "Gözaltı ve kişi özgürlüğü",
+   "acildi": "2026-12-15",
+   "son_hareket": "2026-12-15",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t306",
+   "baslik": "15 Aralık arama yönetmeliği: özgün metin, dijital delil ve onay süreleri",
+   "alan": "Ceza usulü",
+   "acildi": "2026-12-15",
+   "son_hareket": "2026-12-15",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t307",
+   "baslik": "Küçük ve diğerleri (41571/18 ve 29 başvuru): md.5/1 ihlalinin giderimi ve ödeme",
+   "alan": "AİHM kararlarının icrası",
+   "acildi": "2026-12-16",
+   "son_hareket": "2026-12-16",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t308",
+   "baslik": "Filitoğlu (6127/24): yeniden yargılamada gerekçe ihlalinin giderimi",
+   "alan": "KHK ve adil yargılanma",
+   "acildi": "2026-12-16",
+   "son_hareket": "2026-12-16",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t309",
+   "baslik": "Tezel ve diğerleri (11228/20 ve 16 başvuru): yazışma sansürü ihlalinin giderimi",
+   "alan": "Mahpus hakları",
+   "acildi": "2026-12-16",
+   "son_hareket": "2026-12-16",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t310",
+   "baslik": "Rümeysa Şanal’ın tutukluluğu ve Said Emin’in akciğer ameliyatına erişimi",
+   "alan": "Gülen/KHK ve çocuk hakları",
+   "acildi": "2026-12-16",
+   "son_hareket": "2026-12-16",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t311",
+   "baslik": "Jaafar Ahmed Abdullah Salman’ın Lübnan’da tutulmasının dayanağı ve Bahreyn’e iade süreci",
+   "alan": "INTERPOL ve iade",
+   "acildi": "2026-12-17",
+   "son_hareket": "2026-12-17",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t312",
+   "baslik": "Hrant Dink cinayetinde iki rapora dayanan yeni soruşturma talebi",
+   "alan": "Yaşam hakkı ve basın",
+   "acildi": "2026-12-17",
+   "son_hareket": "2026-12-22",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t313",
+   "baslik": "Asuman Birinci’nin Antalya L Tipi Cezaevi’nde tedaviye erişimi ve infaz erteleme talebi",
+   "alan": "İnfaz ve sağlık hakkı",
+   "acildi": "2026-12-18",
+   "son_hareket": "2026-12-22",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t314",
+   "baslik": "Öznur ve Leyla Değer davasında arama ve gözaltı görüntülerinin dosyaya alınması",
+   "alan": "Basın ve kötü muamele",
+   "acildi": "2026-12-18",
+   "son_hareket": "2026-12-18",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t315",
+   "baslik": "Tayfun Kahraman’ın ikinci AYM ihlal kararı sonrasında yeniden yargılama talebinin reddi",
+   "alan": "AYM kararlarının uygulanması",
+   "acildi": "2026-12-19",
+   "son_hareket": "2026-12-25",
+   "hareket_sayisi": 5
+  },
+  {
+   "id": "t316",
+   "baslik": "Keziban Çakar’ın 11 Aralık’ta Sincan Kadın Cezaevi’nde ölümü",
+   "alan": "Yaşam hakkı",
+   "acildi": "2026-12-19",
+   "son_hareket": "2026-12-19",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t317",
+   "baslik": "Türkiye’de Suriyelilerin geçici koruma statüsüne ilişkin kabineye sunulan öneri",
+   "alan": "İltica ve göç",
+   "acildi": "2026-12-19",
+   "son_hareket": "2026-12-19",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t318",
+   "baslik": "Hüseyin Taşkaya’nın kaybolması ve Siverek’teki takipsizlik kararının akıbeti",
+   "alan": "Zorla kaybetme iddiaları",
+   "acildi": "2026-12-20",
+   "son_hareket": "2026-12-20",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t319",
+   "baslik": "Belçika Maliye İdaresindeki veri ihlalinin kapsamı ve bireysel bildirimler",
+   "alan": "Belçika ve kişisel veriler",
+   "acildi": "2026-12-20",
+   "son_hareket": "2026-12-20",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t320",
+   "baslik": "Resmî İlan ve Reklam Yönetmeliği’nin 24. maddesinde otomatik içerik üretimi ve alıntı sınırlarının uygulanması",
+   "alan": "Basın özgürlüğü",
+   "acildi": "2026-12-21",
+   "son_hareket": "2026-12-21",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t321",
+   "baslik": "Sudan’ın Nuba Dağları’nda alıkonulan Otoro sivillerin akıbeti",
+   "alan": "Kişi özgürlüğü",
+   "acildi": "2026-12-21",
+   "son_hareket": "2026-12-21",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t322",
+   "baslik": "TCK 299 için Ocak 2027’de yeniden somut norm denetimi olasılığı",
+   "alan": "İfade özgürlüğü",
+   "acildi": "2026-12-22",
+   "son_hareket": "2026-12-22",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t323",
+   "baslik": "Derya Okatan’ın Bakırköy Kadın Cezaevi’nde tek kişilik hücreye alınması ve koğuş değişikliği",
+   "alan": "Cezaevi koşulları",
+   "acildi": "2026-12-22",
+   "son_hareket": "2026-12-22",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t324",
+   "baslik": "Lokman Hekim Cinan’ın hastanede ölümü ve Ordu Cezaevi sevk kayıtları",
+   "alan": "Yaşam hakkı",
+   "acildi": "2026-12-23",
+   "son_hareket": "2026-12-23",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t325",
+   "baslik": "Caner Koç’un Adana F Tipi Cezaevi’nde açlık grevi ve sevk şikâyeti",
+   "alan": "Sağlık hakkı",
+   "acildi": "2026-12-23",
+   "son_hareket": "2026-12-23",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t326",
+   "baslik": "İBB davasında esas hakkındaki mütalaaya karşı savunmalar ve müsadere talepleri",
+   "alan": "Adil yargılanma",
+   "acildi": "2026-12-23",
+   "son_hareket": "2026-12-23",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t327",
+   "baslik": "Türkiye–Türkmenistan göç mutabakatı ve RCMS paylaşımı",
+   "alan": "Göç ve geri kabul",
+   "acildi": "2026-12-24",
+   "son_hareket": "2026-12-24",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t328",
+   "baslik": "İstanbul 25. Ağır Ceza Mahkemesindeki siyasal casusluk davası ve 16 Mart 2027 duruşması",
+   "alan": "Özgürlük ve güvenlik",
+   "acildi": "2026-12-24",
+   "son_hareket": "2026-12-26",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t329",
+   "baslik": "Diyar Koç’un Mardin’deki mahkûmiyeti ve gözaltında darp iddiası",
+   "alan": "Kötü muamele yasağı",
+   "acildi": "2026-12-24",
+   "son_hareket": "2026-12-24",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t330",
+   "baslik": "Ahmet Gümüş’ün ev hapsi ve ertelenen ilk duruşması",
+   "alan": "Adli kontrol",
+   "acildi": "2026-12-25",
+   "son_hareket": "2026-12-25",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t331",
+   "baslik": "Fatoş Erdoğan ve diğer sanıkların 31 Aralık 2026 duruşması",
+   "alan": "Basın özgürlüğü",
+   "acildi": "2026-12-25",
+   "son_hareket": "2026-12-25",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t332",
+   "baslik": "6 Şubat depremlerinde kamu görevlileri için soruşturma izni bekleyen dosyalar",
+   "alan": "Etkili soruşturma",
+   "acildi": "2026-12-25",
+   "son_hareket": "2026-12-25",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t333",
+   "baslik": "2026/5 ve 2026/7 sayılı malvarlığı kararlarının uygulanması",
+   "alan": "Yaptırım listeleri",
+   "acildi": "2026-12-26",
+   "son_hareket": "2026-12-26",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t334",
+   "baslik": "Fransa’da yakalandığı bildirilen M.K. hakkında olası iade süreci",
+   "alan": "İade ve adli yardım",
+   "acildi": "2026-12-26",
+   "son_hareket": "2026-12-26",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t335",
+   "baslik": "İBB bağlantılı kripto varlık soruşturmasında tutuklama ve adli kontrol kararları",
+   "alan": "Mali suçlar",
+   "acildi": "2026-12-26",
+   "son_hareket": "2026-12-26",
+   "hareket_sayisi": 0
+  }
+ ]
+}

@@ -1178,7 +1178,7 @@
    "neden": "Kayyım kararlarının bireyselleştirilmiş gerekçe taşıyıp taşımadığı, Bakanlar Komitesi'nin Uzan grubunda açık tuttuğu \"bireysel yargısal denetim olmaksızın otomatik dondurma\" başlığıyla doğrudan kesişiyor.",
    "acildi": "2026-09-20",
    "durum": "açık",
-   "son_hareket": "2026-12-24",
+   "son_hareket": "2026-12-26",
    "kayitlar": [
     "34948cbe40",
     "001-252500"
@@ -1225,6 +1225,14 @@
      "not": "Kaynak başlığında ağustostan bu yana toplam 137 tutuklama bildirildi. Son operasyondaki 38 kararın uygulama sonucu belirsiz. [f0c25ec06b]",
      "kayitlar": [
       "f0c25ec06b"
+     ]
+    },
+    {
+     "gun": "2026-12-26",
+     "not": "Savcılık CMK 133 kapsamında 106 şirkete kayyım atandığını bildirdi. Son operasyonda 26 gözaltı, 14 tutuklama ve 12 adli kontrol açıklandı. İlk gruptaki 29 kişinin bireysel durumu netleşmedi. [ae1aa7c2a9] [c8e51ff23a]",
+     "kayitlar": [
+      "ae1aa7c2a9",
+      "c8e51ff23a"
      ]
     }
    ]
@@ -5108,7 +5116,9 @@
       "2d7b76393f"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t116",
@@ -6362,7 +6372,9 @@
       "bda2938e87"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t168",
@@ -6746,7 +6758,9 @@
       "d9a974d826"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t177",
@@ -7315,7 +7329,9 @@
    "kayitlar": [
     "c21e52ddf8"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t199",
@@ -7361,7 +7377,9 @@
    "kayitlar": [
     "320cf7295a"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t201",
@@ -9705,11 +9723,19 @@
    "neden": "Mütalaa ile her sanık için tedbir gerekçeleri izlenecek. [3f18c8134f]",
    "acildi": "2026-12-24",
    "durum": "açık",
-   "son_hareket": "2026-12-24",
+   "son_hareket": "2026-12-26",
    "kayitlar": [
     "3f18c8134f"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-26",
+     "not": "ANKA’nın 25 Aralık haberi Yanardağ’ın tahliye sonrası açıklamalarını aktardı. Adli kontrolün değiştiğine dair bilgi yok. [da3a3e6a4a]",
+     "kayitlar": [
+      "da3a3e6a4a"
+     ]
+    }
+   ]
   },
   {
    "id": "t329",
@@ -9762,8 +9788,48 @@
     "4f7c6ee61f"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t333",
+   "baslik": "2026/5 ve 2026/7 sayılı malvarlığı kararlarının uygulanması",
+   "alan": "Yaptırım listeleri",
+   "neden": "Kuruluşlar hakkında yargısal inceleme ve kaldırma kararının önceki altı listeye yansıtılması izlenecek. [e85984dfa8] [818ec3b184]",
+   "acildi": "2026-12-26",
+   "durum": "açık",
+   "son_hareket": "2026-12-26",
+   "kayitlar": [
+    "e85984dfa8",
+    "818ec3b184"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t334",
+   "baslik": "Fransa’da yakalandığı bildirilen M.K. hakkında olası iade süreci",
+   "alan": "İade ve adli yardım",
+   "neden": "Yakalamanın hukuki dayanağı ve Türkiye’den iade talebi olup olmadığı belirsiz. [b5835f5a73]",
+   "acildi": "2026-12-26",
+   "durum": "açık",
+   "son_hareket": "2026-12-26",
+   "kayitlar": [
+    "b5835f5a73"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t335",
+   "baslik": "İBB bağlantılı kripto varlık soruşturmasında tutuklama ve adli kontrol kararları",
+   "alan": "Mali suçlar",
+   "neden": "İtirazlar ve isnat edilen transferler hakkındaki yargısal değerlendirme izlenecek. [38104aa5f0]",
+   "acildi": "2026-12-26",
+   "durum": "açık",
+   "son_hareket": "2026-12-26",
+   "kayitlar": [
+    "38104aa5f0"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-25T07:49+00:00",
- "acik": 261
+ "guncelleme": "2026-12-26T07:51+00:00",
+ "acik": 264
 }

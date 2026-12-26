@@ -1,110 +1,97 @@
 {
- "baslik": "Belçika’da Fedasil, barınma için sıra bekleyen yalnız erkek kalmadığını açıkladı",
- "brifing": "Fedasil, barınma hakkı bulunan ve tek başına başvuran erkeklerin artık kayıt günü yerleştirildiğini açıkladı [0f34dbebcc]. Vluchtelingenwerk Vlaanderen ise Brüksel’de başvurusu hâlâ incelenen bazı kişilerin sokakta kaldığını bildiriyor [4d9937bf83]. AİHM’in M.V. kararında belirleyici olan, başvuru tarihinde kişilerin fiilen barınma imkânına kavuşup kavuşmadığıydı [dc2bb131cd]. Türkiye’de 6 Şubat depremlerine ilişkin açık soruşturmaların 2.957’sinde kamu görevlileri için izin sürecinin devam ettiği bildirildi [4f7c6ee61f].",
+ "baslik": "Türkiye’de 11 kuruluş ve 9 kişinin malvarlığı donduruldu, 11 kişi için tedbir kalktı",
+ "brifing": "26 Aralık Resmî Gazete’sinde iki ayrı malvarlığı kararı yayımlandı [e85984dfa8] [818ec3b184]. Yeni dondurma kararı 11 kuruluş ve 9 kişiyi kapsıyor [381b73287a]. Kaldırma kararı ise 2021–2024 arasında alınmış altı kararda adı geçen 11 kişiye ilişkin [818ec3b184]. Ankara’daki Süleymanlılar soruşturmasında başsavcılık 106 şirkete kayyım atandığını ve dosyada 144 tutuklu bulunduğunu açıkladı [ae1aa7c2a9].",
  "one_cikanlar": [
   {
-   "baslik": "Fedasil kabul hakkı olan yalnız erkeklerin kayıt günü yerleştirildiğini duyurdu",
-   "alan": "Belçika ve iltica",
-   "yenilik": "İlk kez bu brifingde Fedasil’in 23 Aralık açıklaması M.V. ve diğerleri kararındaki fiilî barınma ölçütüyle karşılaştırıldı.",
-   "neden_onemli": "Fedasil’e göre yıl başında 1.700 erkeğin bulunduğu bekleme listesi aralıkta boşaldı. Avrupa Göç Ağı Belçika biriminin aktardığı saha gözlemlerine göre ise Brüksel’de başvurusu sürerken sokakta kalan kişiler var. İki grubun örtüşüp örtüşmediğini belirlemek için kabul hakkı, kayıt tarihi ve ilk gece nerede kalındığı birlikte incelenmeli. [0f34dbebcc] [4d9937bf83] [dc2bb131cd]",
+   "baslik": "2026/5 yeni tedbir getiriyor, 2026/7 altı eski kararı kişi bazında değiştiriyor",
+   "alan": "Malvarlığı dondurma ve sınır aşan etkiler",
+   "yenilik": "İlk kez bu brifingde 25 Aralık imzalı ve 26 Aralık’ta yayımlanan iki karar birlikte incelendi.",
+   "neden_onemli": "2026/5 sayılı kararın kapsamı Türkiye’de bulunan malvarlığıyla sınırlı. Karar ekleri, idarenin Gülen hareketiyle ilişkilendirdiği 11 yabancı kuruluş ile DHKP/C ve DEAŞ bağlantısı ileri sürülen sırasıyla beş ve dört kişiyi bildiriyor. 2026/7 ise 6415 sayılı Kanun’un 7. maddesinin üçüncü fıkrası uyarınca makul sebeplerin ortadan kalktığını belirterek önceki kararların yalnızca ekteki 11 kişiye ilişkin hükümlerini kaldırıyor. [e85984dfa8] [818ec3b184] [381b73287a] [65e075d6fd]",
    "ayrintilar": [
-    "Fedasil yıl sonunda 99 merkez ve bireysel konutlarda toplam 32.500 kişilik kapasite bildirdi.",
-    "AİHM’in 9 Nisan 2026 tarihli M.V. ve diğerleri / Belçika kararında, Camara’dan farklı olarak, başvurucular 3. madde şikâyetini formda sunduklarında hâlâ barınma imkânı bulamamıştı. Mahkeme bu koşullarda iş mahkemesine yapılan tek taraflı başvuruyu yeterli gördü (§§ 79–84).",
-    "AİHM 3. ve 6 § 1 maddelerinin ihlal edildiğine ve Belçika’nın 34. madde yükümlülüğünü yerine getirmediğine karar verdi."
+    "İlk listenin 7, 8 ve 11. sıralarında Belçika BCE/KBO sicil numaralarıyla Ecole des Etoiles, Inrichtende Macht Lucerna VZW ve Het Hart voor Lucerna VZW yer alıyor.",
+    "2026/5 sayılı kararın 2. maddesi, kararın 48 saat içinde ilgili Ankara ağır ceza mahkemesinin onayına sunulmasını öngörüyor. Bu süre mahkemeye sunma süresi. Onay sonucu henüz doğrulanmadı.",
+    "Kaldırma kararı 2021/1, 2021/2, 2021/5, 2022/2, 2023/3 ve 2024/6 sayılı kararları kapsıyor. Yürürlük tarihi 26 Aralık 2026."
    ],
-   "mekanizma": "Maddi kabul koşulları ve iç hukuk yollarının tüketilmesi",
-   "karsi_okuma": "Bekleme listesinin boşalması, önceki ihlallerin giderildiğini veya her başvurucunun aynı gün fiilen barındığını tek başına kanıtlamıyor.",
+   "mekanizma": "6415 sayılı Kanun kapsamında dondurma ve tedbirin kaldırılması",
+   "karsi_okuma": "İki listedeki 11 sayısı farklı grupları ifade ediyor. Türkiye’deki işlemden yabancı ülkelerde de aynı tedbirin uygulandığı veya bir mahkûmiyet bulunduğu sonucu çıkmıyor.",
    "kayitlar": [
-    "0f34dbebcc",
-    "4d9937bf83",
-    "dc2bb131cd"
+    "e85984dfa8",
+    "818ec3b184",
+    "381b73287a",
+    "65e075d6fd"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Darbe sonrası davalarda 153 AİHM ihlal kararı 9.296 kişiyi kapsıyor",
-   "alan": "AİHM ve KHK dosyaları",
-   "yenilik": "İlk kez bu brifingde Ufuk Yeşil’in 20 Aralık 2026’ya kadar uzanan derlemesindeki kişi başına tutarlar kontrol edildi.",
-   "neden_onemli": "Solidarity with OTHERS’ın aktardığı derleme, 2018’den itibaren ihlal bulunan kararlarda tazminat ve giderleri birlikte sayıyor. Haberdeki yıllık toplamlar kişi sayılarına bölündüğünde 2024’te yaklaşık 4.130, 2025’te 869, 2026’nın incelenen bölümünde 422 avro çıkıyor. Dosya türleri ve giderim biçimleri değiştiği için ortalama, tek bir başvurucunun alacağı tutarı göstermiyor. [41ae32433c]",
+   "baslik": "Süleymanlılar soruşturmasında 14 kişi tutuklandı, kayyım atanan şirket sayısı 106",
+   "alan": "Mali suçlar ve şirket yönetimi",
+   "yenilik": "22 Aralık’ta bildirilen 38 kişilik operasyonun gözaltı ve sevk sonuçları ile kayyım atamasının kanuni dayanağı açıklandı.",
+   "neden_onemli": "Ankara Cumhuriyet Başsavcılığının 2026/153745 sayılı dosyaya ilişkin açıklamasına göre 14 ilde 26 kişi gözaltına alındı. Bu kişilerden 14’ü tutuklandı, 12’si hakkında adli kontrol kararı verildi. Savcılık 106 şirket için suç gelirlerinin aklanmasında kullanıldıkları şüphesine ve CMK 133’e dayanıldığını bildirdi. [ae1aa7c2a9] [c8e51ff23a] [f0c25ec06b]",
    "ayrintilar": [
-    "2024’te 2.037 kişi için 8.412.385 avro, 2025’te 3.397 kişi için 2.950.298 avro, 2026’da 20 Aralık’a kadar 2.140 kişi için 903.960 avro bildirildi.",
-    "Beş karar Azerbaycan, Bulgaristan, Moldova ve Yunanistan’a karşı toplam 12 kişiyi kapsıyor. Bu nedenle 9.296 kişinin tamamı Türkiye aleyhine karar alan kişiler olarak sayılamaz."
+    "25 Aralık açıklamasında dosyanın tamamı için 284 şüpheli, 144 tutuklu ve 64 adli kontrol bildirildi.",
+    "Solidarity with OTHERS daha önce ağustostan bu yana 137 tutuklama aktarmıştı. Bu sayı ile güncel tutuklu sayısının aynı kişileri hangi tarihte kapsadığı bilinmediğinden 137’ye 14 eklenmedi."
    ],
-   "mekanizma": "Toplu kararlar ve adil tazminin kapsamı",
-   "karsi_okuma": "Hesaplar haberin yıllık verileriyle tutarlı. Bütün kararlar tek tek doğrulanmadı ve veriler AİHM’in genel bir tazminat politikası değişikliğine gittiğini kanıtlamıyor.",
+   "mekanizma": "CMK 133 uyarınca şirket yönetimine kayyım atanması",
+   "karsi_okuma": "106 şirket dosya toplamı. İlk takipteki 23 şirketin bu listedeki karşılığı ve her şirket için kayyımın yetkileri açıklamadan anlaşılamıyor.",
    "kayitlar": [
-    "41ae32433c"
+    "ae1aa7c2a9",
+    "c8e51ff23a",
+    "f0c25ec06b"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Deprem soruşturmalarında 2.957 dosyada kamu görevlileri için izin süreci sürüyor",
-   "alan": "Yaşam hakkı ve etkili soruşturma",
-   "yenilik": "İlk kez bu brifingde 24 Aralık haberinde aktarılan 25 Kasım tarihli soruşturma verileri incelendi.",
-   "neden_onemli": "ANKA’nın aktardığı Adalet Bakanlığı verilerine göre 6 Şubat 2023 depremlerine ilişkin açık 3.391 soruşturmanın yaklaşık yüzde 87’sinde kamu görevlilerine ilişkin izin süreci tamamlanmamıştı. Sürenin hangi aşamada uzadığını anlamak için izin talebinin gönderildiği ve yanıtlandığı tarihlerin dosya bazında ayrılması gerekiyor. [927ddd495e] [4f7c6ee61f]",
+   "baslik": "İBB bağlantılı kripto varlık soruşturmasında 19 tutuklama talebinden 14’ü kabul edildi",
+   "alan": "Mali suçlar ve koruma tedbirleri",
+   "yenilik": "İlk kez bu brifingde İstanbul’daki soruşturmada savcının sevk talebi ile hâkimliğin kararı karşılaştırıldı.",
+   "neden_onemli": "Medyascope savcının 19 kişi için tutuklama istediğini bildirdi. Evrensel’e göre hâkimlik bu kişilerin 14’ünü tutukladı, beşine adli kontrol uyguladı. Soruşturma, İBB faaliyetlerinden elde edildiği ileri sürülen gelirlerin kripto varlıklar üzerinden yurt dışına aktarıldığı iddiasına ilişkin. [f9fc0b3505] [38104aa5f0]",
    "ayrintilar": [
-    "Sayılar Adalet Peşinde Aileleri Platformu ile paylaşılan verilere dayanıyor.",
-    "Sayım birimi soruşturma dosyası. Bir dosyada birden fazla kamu görevlisi bulunabilir."
+    "Evrensel, 22 Aralık operasyonunda hakkında gözaltı kararı bulunan 34 kişiden 26’sının gözaltına alındığını, yedisinin zaten cezaevinde bulunduğunu ve birinin adresinde bulunamadığını aktardı."
    ],
-   "mekanizma": "Kamu görevlileri için soruşturma izni",
-   "karsi_okuma": "SCF de ANKA’ya dayanıyor. İzin bekleyen dosya sayısı, reddedilen taleplerin sayısını veya dosyadaki bütün işlemlerin durduğunu göstermiyor.",
+   "mekanizma": "Tutuklama talebinin hâkimlikçe incelenmesi",
+   "karsi_okuma": "Bu kararlar İBB ana davasındaki müsadere taleplerinin sonucu hakkında bilgi vermiyor. Ankara’daki 14 tutuklama ayrı bir dosyaya ait.",
    "kayitlar": [
-    "927ddd495e",
-    "4f7c6ee61f"
-   ],
-   "guven": "orta"
-  },
-  {
-   "baslik": "Ahmet Gümüş’ün ev hapsi 200 günü geçti, ilk duruşma yapılamadı",
-   "alan": "İfade özgürlüğü ve adli kontrol",
-   "yenilik": "İlk kez bu brifingde 15 Aralık duruşmasının yapılamadığı ve tedbirin sürdüğü bilgisi incelendi.",
-   "neden_onemli": "ANKA’ya göre Ekrem İmamoğlu’nun adliyeye sevkiyle ilgili paylaşımının ardından Gümüş hakkında 6 Haziran’da konutu terk etmeme kararı verildi. Hâkimin izinli olması nedeniyle ilk duruşma yapılamadı. Tedbirin devamında hangi kişisel gerekçelerin tartışıldığı ancak inceleme kararlarından anlaşılabilir. [7e601805f6] [8d60d875b6]",
-   "ayrintilar": [
-    "İddianamede halkı yanıltıcı bilgiyi alenen yayma ve kamu görevlisine görevinden dolayı hakaret suçlamaları yer alıyor."
-   ],
-   "mekanizma": "Konutu terk etmeme tedbirinin süresi ve denetimi",
-   "karsi_okuma": "Duruşmanın yapılamamış olması, adli kontrolün dosya üzerinden hiç incelenmediğini göstermiyor.",
-   "kayitlar": [
-    "7e601805f6",
-    "8d60d875b6"
+    "f9fc0b3505",
+    "38104aa5f0"
    ],
    "guven": "orta"
   }
  ],
  "alan_notlari": [
   {
+   "alan": "İade ve adli iş birliği",
+   "durum": "olağan",
+   "not": "Bold Medya, Le Point’a dayanarak Serdar Öktem cinayeti soruşturmasında aranan M.K.’nin Fransa’da yakalandığını bildirdi. Fransız makamlarının kararı, iade talebi veya INTERPOL bildirimi doğrulanamadı. [b5835f5a73]",
+   "kayitlar": [
+    "b5835f5a73"
+   ]
+  },
+  {
    "alan": "Basın özgürlüğü",
    "durum": "olağan",
-   "not": "MLSA’ya göre savcı, CHP İstanbul İl Başkanlığına kayyım atanmasına karşı protestolarla ilgili paylaşımlar nedeniyle gazeteci Fatoş Erdoğan dâhil 20 sanığın suç işlemeye tahrikten cezalandırılmasını istedi. Mahkeme mütalaaya yanıt için süre verdi. Duruşma 31 Aralık 2026 saat 09.30’a ertelendi. [12971eae4a] [ba18338451]",
+   "not": "Bianet kaydında yalnızca başlık düzeyinde bilgi var. Ayrıntılı habere göre Danıştay 13. Dairesi 5 Ekim’de RTÜK’ün temyiz taleplerini reddetti. Böylece Halk TV ve TELE1’in 10 Şubat 2025 tarihli Sinan Ateş dosyası yayınları için verilen toplam 625.738 TL idari para cezasının iptali kesinleşti. Haber 25 Aralık’ta yayımlandı. [5cbc1d803c] [40c712e0e2]",
    "kayitlar": [
-    "12971eae4a",
-    "ba18338451"
+    "5cbc1d803c",
+    "40c712e0e2"
    ]
   },
   {
-   "alan": "AYM kararlarının uygulanması",
+   "alan": "Adli kontrol",
    "durum": "olağan",
-   "not": "Uluslararası Af Örgütü, Tayfun Kahraman’ın yeniden yargılanması talebinin reddi üzerine derhal serbest bırakılmasını istedi. 23 Aralık çağrısı hakkında yayımlanan haberde itirazın sonucu yer almıyor. [53bfe1004c]",
+   "not": "ANKA Merdan Yanardağ’ın tahliye sonrasındaki açıklamasını yayımladı. Ev hapsi ve yurt dışına çıkış yasağının kaldırıldığına ilişkin bilgi görülmedi. [da3a3e6a4a]",
    "kayitlar": [
-    "53bfe1004c"
-   ]
-  },
-  {
-   "alan": "Avukat hakları",
-   "durum": "olağan",
-   "not": "Lawyers for Lawyers ve diğer kuruluşlara göre İran’da Amirsalar Davoudi’nin avukatı 17 Aralık’ta müvekkilinin tecritten genel koğuşa geçtiğini duyurdu. Ortak açıklamada avukatın dosya ve delillere erişiminin hâlâ engellendiği bildiriliyor. Koğuş değişikliği tahliye anlamına gelmiyor. [fa2f574843]",
-   "kayitlar": [
-    "fa2f574843"
+    "da3a3e6a4a"
    ]
   },
   {
    "alan": "Kaynak denetimi",
    "durum": "olağan",
-   "not": "Yaklaşık 24 saatlik pencerede son seçkideki 45 kaydın 34’ü yeni olarak işaretlendi. Seçki dışından bir haber ve beş doğrulama kaynağı eklendi. İlk taramada 44 kaynak hata verdi. Tekrarda bu sayı 17’ye indi. EUAA, FIDH Türkiye, Justice Square, Anadolu Ajansı ve Belçika Ulusal Önleme Mekanizması erişim sorunu yaşanan kaynaklar arasında. Hareket saptanmayan dosyalar için sonuç incelenebilen kayıtlarla sınırlı. [0f34dbebcc] [41ae32433c] [927ddd495e]",
+   "not": "Yaklaşık 24 saatlik pencerede seçilen 45 kaydın 18’i yeni olarak işaretlendi. Seçki dışındaki Resmî Gazete özetinin tam metni, önceki sayı kaydı ve yedi ek kaynak kontrol edildi. EUAA İçtihat Veri Tabanı, ByLock/Yalçınkaya kararlarının uygulama takibi, Justice Square ve Belçika Federal Adalet Servisi dahil 20 kaynakta tarama hatası vardı. Takip sonuçları erişilebilen belgelerle sınırlı. [e85984dfa8] [818ec3b184] [381b73287a] [ae1aa7c2a9]",
    "kayitlar": [
-    "0f34dbebcc",
-    "41ae32433c",
-    "927ddd495e"
+    "e85984dfa8",
+    "818ec3b184",
+    "381b73287a",
+    "ae1aa7c2a9"
    ]
   }
  ],
@@ -123,11 +110,9 @@
   },
   {
    "id": "t3",
-   "durum": "hareket var",
-   "kayitlar": [
-    "41ae32433c"
-   ],
-   "not": "20 Aralık’a kadarki derleme darbe sonrası dosyalarda 153 ihlal kararı bildiriyor. Bu veri Yalçınkaya grubunun veya Türkiye aleyhine derdest başvuruların güncel toplamını vermiyor. [41ae32433c]"
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t4",
@@ -179,9 +164,12 @@
   },
   {
    "id": "t19",
-   "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "durum": "hareket var",
+   "kayitlar": [
+    "ae1aa7c2a9",
+    "c8e51ff23a"
+   ],
+   "not": "Savcılık CMK 133 kapsamında 106 şirkete kayyım atandığını bildirdi. Son operasyonda 26 gözaltı, 14 tutuklama ve 12 adli kontrol açıklandı. İlk gruptaki 29 kişinin bireysel durumu netleşmedi. [ae1aa7c2a9] [c8e51ff23a]"
   },
   {
    "id": "t21",
@@ -1265,13 +1253,9 @@
   },
   {
    "id": "t263",
-   "durum": "hareket var",
-   "kayitlar": [
-    "dc2bb131cd",
-    "0f34dbebcc",
-    "4d9937bf83"
-   ],
-   "not": "M.V. kararının 79–84. paragraflarında Camara’dan fark, başvuru sırasında barınma yoksunluğunun sürmesi. Fedasil yeni kayıtlar için aynı gün yerleştirme açıkladı. Kararın icrasının tamamlandığı doğrulanmadı. [dc2bb131cd] [0f34dbebcc] [4d9937bf83]"
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t264",
@@ -1575,11 +1559,9 @@
   },
   {
    "id": "t315",
-   "durum": "hareket var",
-   "kayitlar": [
-    "53bfe1004c"
-   ],
-   "not": "Uluslararası Af Örgütü tahliye çağrısında bulundu. Yeni mahkeme kararı görülmedi. [53bfe1004c]"
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t316",
@@ -1655,12 +1637,32 @@
   },
   {
    "id": "t328",
+   "durum": "hareket var",
+   "kayitlar": [
+    "da3a3e6a4a"
+   ],
+   "not": "ANKA’nın 25 Aralık haberi Yanardağ’ın tahliye sonrası açıklamalarını aktardı. Adli kontrolün değiştiğine dair bilgi yok. [da3a3e6a4a]"
+  },
+  {
+   "id": "t329",
    "durum": "hareket yok",
    "kayitlar": [],
    "not": ""
   },
   {
-   "id": "t329",
+   "id": "t330",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t331",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t332",
    "durum": "hareket yok",
    "kayitlar": [],
    "not": ""
@@ -1668,27 +1670,28 @@
  ],
  "yeni_takip": [
   {
-   "baslik": "Ahmet Gümüş’ün ev hapsi ve ertelenen ilk duruşması",
-   "alan": "Adli kontrol",
-   "neden": "Yeni duruşma tarihi ile tedbirin devamı veya kaldırılması hakkındaki gerekçe izlenecek. [7e601805f6]",
+   "baslik": "2026/5 ve 2026/7 sayılı malvarlığı kararlarının uygulanması",
+   "alan": "Yaptırım listeleri",
+   "neden": "Kuruluşlar hakkında yargısal inceleme ve kaldırma kararının önceki altı listeye yansıtılması izlenecek. [e85984dfa8] [818ec3b184]",
    "kayitlar": [
-    "7e601805f6"
+    "e85984dfa8",
+    "818ec3b184"
    ]
   },
   {
-   "baslik": "Fatoş Erdoğan ve diğer sanıkların 31 Aralık 2026 duruşması",
-   "alan": "Basın özgürlüğü",
-   "neden": "Mütalaaya karşı savunmalar ve haber aktarma ile suç işlemeye çağrı arasındaki ayrım izlenecek. [12971eae4a]",
+   "baslik": "Fransa’da yakalandığı bildirilen M.K. hakkında olası iade süreci",
+   "alan": "İade ve adli yardım",
+   "neden": "Yakalamanın hukuki dayanağı ve Türkiye’den iade talebi olup olmadığı belirsiz. [b5835f5a73]",
    "kayitlar": [
-    "12971eae4a"
+    "b5835f5a73"
    ]
   },
   {
-   "baslik": "6 Şubat depremlerinde kamu görevlileri için soruşturma izni bekleyen dosyalar",
-   "alan": "Etkili soruşturma",
-   "neden": "İzin taleplerinin süresi, kararlar ve itirazların sonucu ayrı izlenecek. [4f7c6ee61f]",
+   "baslik": "İBB bağlantılı kripto varlık soruşturmasında tutuklama ve adli kontrol kararları",
+   "alan": "Mali suçlar",
+   "neden": "İtirazlar ve isnat edilen transferler hakkındaki yargısal değerlendirme izlenecek. [38104aa5f0]",
    "kayitlar": [
-    "4f7c6ee61f"
+    "38104aa5f0"
    ]
   }
  ],
@@ -1702,7 +1705,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı 30 başvurucuda madde 5/1 ihlali buldu. Kalan madde 5 şikâyetleri ayrıca incelenmedi. 46580/20 hariç her başvurucuya manevi zarar ve giderler için birlikte 5.000 avro üç ay içinde, maddi zarar talepleri reddedildi.",
    "merkez_icin": "§§13–16, ByLock ve diğer dolaylı unsurları ek somut delil ve ilk tutukluluk anı üzerinden değerlendiriyor, sonraki mahkûmiyetin esası hakkında hüküm değil.",
-   "haberle_fark": "25 Aralık seçkisinde bu karara özgü yeni bir bildirim yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "26 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-254037",
@@ -1713,7 +1716,7 @@
    ],
    "ne_dedi": "15 Aralık tarihli kesin komite kararında 17 başvuruda 8. maddenin ihlali tespit edildi. Manevi zarar için ihlal tespiti yeterli görüldü. Üç ay içinde ödenecek giderler 41424/21 ve 60974/21 için birlikte 300 avro, 40444/22 için 250 avro, 51542/21 için 4 avro.",
    "merkez_icin": "§§30–34 somut içerik, güvenlik riski ve menfaat dengesi istiyor. OHAL’den önceki olağan hukuk pratiğiyle OHAL arasında yeterli bağlantı kurulmadı.",
-   "haberle_fark": "25 Aralık seçkisinde bu karara özgü yeni bir bildirim yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "26 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-254043",
@@ -1725,7 +1728,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı madde 6/1 ihlali buldu, madde 8 ayrıca incelenmedi. 1.500 avro manevi tazminat üç ay içinde, maddi zarar ve gider talepleri reddedildi.",
    "merkez_icin": "§§22–23, ceza dosyalarının tarihleri ve fesihle ilişkisini açıklamadan sıralanmasını yeterli bulmuyor, kapatılmış derneğe üyelik bireyselleştirilmeli.",
-   "haberle_fark": "25 Aralık seçkisinde bu karara özgü yeni bir bildirim yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "26 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-253938",
@@ -1736,7 +1739,7 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararı, HSK kararına karşı yargı yolu yokluğu nedeniyle madde 6/1 ihlali buldu. Başvurucuya 2.000 avro manevi tazminat üç ay içinde ödenecek. Önceki ihraç ile sonraki kınama iki ayrı idari işlem olarak değerlendirildi.",
    "merkez_icin": "§§8–9, hâkimlik statüsündeki kişinin daha önce ihraç edilmiş olmasını sonraki disiplin uyuşmazlığının yargısal denetim dışı bırakılması için yeterli görmüyor.",
-   "haberle_fark": "25 Aralık seçkisinde bu karara özgü yeni bir bildirim yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "26 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
   },
   {
    "itemid": "001-253937",
@@ -1748,23 +1751,27 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararında beş başvurucu için madde 3 ihlali bulundu, 15602/19 ve 6305/21’in diğer dönem şikâyetleri kabul edilemez. Manevi tazminatlar sırasıyla İnam 1.000, Demirtaş 5.000, Avcı 1.000, Tekelioğlu 1.000, Tosuner 3.000 avro, Demirtaş ve Avcı için 250’şer avro gider. Ödeme süresi üç ay.",
    "merkez_icin": "§9’daki kişi başına alan ve sürenin ağırlığı testi, ülke genelindeki kapasite istatistiğinden farklıdır. Karar başvurucuların tüm tutma dönemlerini kapsamaz.",
-   "haberle_fark": "25 Aralık seçkisinde bu karara özgü yeni bir bildirim yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "26 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
   }
  ],
  "kronoloji": [],
  "dosya_derinlesmesi": [],
  "izlenecekler": [
-  "Fedasil aynı gün yer tahsisi ile fiilî kabulü ayrı gösteren veri yayımladı mı? [0f34dbebcc]",
-  "Gümüş’ün adli kontrol tedbiri yeniden incelendi mi? [7e601805f6]",
-  "31 Aralık duruşmasında savunmalar sonrasında hangi karar verildi? [12971eae4a]",
-  "Deprem dosyalarında bekleyen izin taleplerinden kaçı karara bağlandı? [4f7c6ee61f]"
+  "2026/5 sayılı karar 48 saat içinde mahkemeye sunuldu mu, onay sonucu açıklandı mı? [e85984dfa8]",
+  "106 şirketin listesi ve şirket bazında kayyım yetkileri açıklandı mı? [ae1aa7c2a9]",
+  "Fransız makamları M.K. hakkında bir iade talebi aldıklarını doğruladı mı? [b5835f5a73]"
  ],
- "gun": "2026-12-25",
- "olusturma": "2026-12-25T07:49+00:00",
+ "gun": "2026-12-26",
+ "olusturma": "2026-12-26T07:51+00:00",
  "model": "Codex",
  "arka_uc": "codex-sohbet",
- "kayit_sayisi": 51,
+ "kayit_sayisi": 54,
  "kullanilan_kayitlar": [
+  "245efdc1aa",
+  "c8e51ff23a",
+  "e7d3bb972e",
+  "f9fc0b3505",
+  "b6a349895a",
   "52b3af30af",
   "8d60d875b6",
   "53bfe1004c",
@@ -1775,20 +1782,21 @@
   "30e41f303d",
   "3bb908c078",
   "32cc703755",
-  "d55b33906f",
-  "53413bed5a",
-  "bffde53db9",
-  "f95e0afcab",
-  "26c844ad7d",
-  "a583bc9861",
-  "e20b7ab4da",
-  "f0c25ec06b",
-  "84dd43b0c2",
-  "e92cfef39b",
-  "de76907afa",
-  "be63259d5e",
+  "673dd445f6",
+  "4b99f4b603",
+  "a30bb95a0d",
+  "5cbc1d803c",
+  "9578c5d2e9",
+  "b5835f5a73",
+  "a6e369eb4d",
+  "214db17e16",
+  "37753ca0e0",
+  "df519b57b3",
+  "3dc8dd7ebd",
+  "63edac1947",
+  "f50a5a1cc5",
+  "576f4a65a9",
   "2df6518d4d",
-  "35ac255e8e",
   "61810a1835",
   "903c7af149",
   "bbe8f1cca5",
@@ -1799,23 +1807,20 @@
   "f7f3c1196b",
   "1a20fa2b60",
   "b9a93e1ffa",
-  "a4ae2a410b",
-  "5f095be83e",
-  "4df2a3a595",
+  "8b12b89cf2",
+  "71ffd44c8b",
+  "83f51a0be3",
   "69bc1575d1",
-  "646910f41c",
-  "211230ed7f",
-  "5546b06b8c",
-  "cee003fa31",
-  "e5cc9cb764",
-  "de96ac8f8e",
-  "0b68d6b4fc",
-  "4d9937bf83",
-  "0f34dbebcc",
-  "dc2bb131cd",
-  "7e601805f6",
-  "4f7c6ee61f",
-  "12971eae4a"
+  "ed14c20b85",
+  "381b73287a",
+  "f0c25ec06b",
+  "e85984dfa8",
+  "818ec3b184",
+  "65e075d6fd",
+  "ae1aa7c2a9",
+  "38104aa5f0",
+  "40c712e0e2",
+  "da3a3e6a4a"
  ],
  "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
  "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
@@ -1913,8 +1918,8 @@
    "baslik": "Süleymanlılar soruşturması: 23 şirkete atanan kayyımların dayanağı ve gözaltına alınan 29 kişinin akıbeti",
    "alan": "Yaptırım listeleri ve malvarlığı dondurma",
    "acildi": "2026-09-20",
-   "son_hareket": "2026-12-24",
-   "hareket_sayisi": 6
+   "son_hareket": "2026-12-26",
+   "hareket_sayisi": 7
   },
   {
    "id": "t21",
@@ -3873,8 +3878,8 @@
    "baslik": "İstanbul 25. Ağır Ceza Mahkemesindeki siyasal casusluk davası ve 16 Mart 2027 duruşması",
    "alan": "Özgürlük ve güvenlik",
    "acildi": "2026-12-24",
-   "son_hareket": "2026-12-24",
-   "hareket_sayisi": 0
+   "son_hareket": "2026-12-26",
+   "hareket_sayisi": 1
   },
   {
    "id": "t329",
@@ -3906,6 +3911,30 @@
    "alan": "Etkili soruşturma",
    "acildi": "2026-12-25",
    "son_hareket": "2026-12-25",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t333",
+   "baslik": "2026/5 ve 2026/7 sayılı malvarlığı kararlarının uygulanması",
+   "alan": "Yaptırım listeleri",
+   "acildi": "2026-12-26",
+   "son_hareket": "2026-12-26",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t334",
+   "baslik": "Fransa’da yakalandığı bildirilen M.K. hakkında olası iade süreci",
+   "alan": "İade ve adli yardım",
+   "acildi": "2026-12-26",
+   "son_hareket": "2026-12-26",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t335",
+   "baslik": "İBB bağlantılı kripto varlık soruşturmasında tutuklama ve adli kontrol kararları",
+   "alan": "Mali suçlar",
+   "acildi": "2026-12-26",
+   "son_hareket": "2026-12-26",
    "hareket_sayisi": 0
   }
  ]
