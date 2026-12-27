@@ -4229,7 +4229,7 @@
    "neden": "Seçilmiş görevlilerin görevden uzaklaştırılması ve kayyım atamaları, merkezin kayyım/el koyma dosyalarıyla aynı mekanizmayı kullanıyor; sayı tek kaynağa dayandığı için doğrulanması gerekiyor.",
    "acildi": "2026-10-10",
    "durum": "açık",
-   "son_hareket": "2026-12-21",
+   "son_hareket": "2026-12-27",
    "kayitlar": [
     "1768a5c012"
    ],
@@ -4344,6 +4344,13 @@
      "not": "Tüzün farklı nedenlerle yönetimi değişen kentler için nüfus tahmini açıkladı. Tutuklanan belediye başkanlarının sayısına ilişkin güncelleme yok. [d0b67f166c]",
      "kayitlar": [
       "d0b67f166c"
+     ]
+    },
+    {
+     "gun": "2026-12-27",
+     "not": "156 belediyelik çalışma parti geçişleri ve kayyım atamalarını ayrı sayıyor. 40 tutuklama güncel cezaevi mevcudu değil. [5555bb28f7]",
+     "kayitlar": [
+      "5555bb28f7"
      ]
     }
    ]
@@ -4603,7 +4610,9 @@
       "53d15f3fff"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t100",
@@ -9120,11 +9129,19 @@
    "neden": "Mektuptaki gecikme anlatımının tıbbi ve resmî belgelerle doğrulanması gerekiyor; nedensellik henüz belirlenmiş değil.",
    "acildi": "2026-12-10",
    "durum": "açık",
-   "son_hareket": "2026-12-10",
+   "son_hareket": "2026-12-27",
    "kayitlar": [
     "f4663ffe4d"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-27",
+     "not": "Raporda 19 ve 20 Kasım sevklerinin gerçekleşmediği iddiası aktarıldı. Hastane kayıtları görülmedi. [ddfd6e3553]",
+     "kayitlar": [
+      "ddfd6e3553"
+     ]
+    }
+   ]
   },
   {
    "id": "t290",
@@ -9562,11 +9579,19 @@
    "neden": "Adli soruşturma ve sağlık hizmetine erişim iddialarına ilişkin resmî bulgular bilinmiyor. [76fc9c9ec6]",
    "acildi": "2026-12-19",
    "durum": "açık",
-   "son_hareket": "2026-12-19",
+   "son_hareket": "2026-12-27",
    "kayitlar": [
     "76fc9c9ec6"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-27",
+     "not": "Gergerlioğlu tedaviye erişilemediğini ileri sürdü. Ölüm incelemesinin sonucu açıklanmadı. [ddfd6e3553]",
+     "kayitlar": [
+      "ddfd6e3553"
+     ]
+    }
+   ]
   },
   {
    "id": "t317",
@@ -9696,11 +9721,20 @@
    "neden": "Savunma takvimi ve her bir malvarlığına ilişkin karar izlenecek. [18a534edaa]",
    "acildi": "2026-12-23",
    "durum": "açık",
-   "son_hareket": "2026-12-23",
+   "son_hareket": "2026-12-27",
    "kayitlar": [
     "18a534edaa"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-27",
+     "not": "4 Ocak 2027 için DHA mütalaaya karşı savunma, diğer kaynak karar duruşması bildiriyor. Hüküm tarihi teyit edilemedi. [5555bb28f7] [de3b4d15bf]",
+     "kayitlar": [
+      "5555bb28f7",
+      "de3b4d15bf"
+     ]
+    }
+   ]
   },
   {
    "id": "t327",
@@ -9796,12 +9830,21 @@
    "neden": "Kuruluşlar hakkında yargısal inceleme ve kaldırma kararının önceki altı listeye yansıtılması izlenecek. [e85984dfa8] [818ec3b184]",
    "acildi": "2026-12-26",
    "durum": "açık",
-   "son_hareket": "2026-12-26",
+   "son_hareket": "2026-12-27",
    "kayitlar": [
     "e85984dfa8",
     "818ec3b184"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-27",
+     "not": "Önceki vakalardaki banka kontrolleri haberleştirildi. Bu listeye özgü banka işlemi veya mahkeme onayı doğrulanmadı. [50a32be20e] [e85984dfa8]",
+     "kayitlar": [
+      "50a32be20e",
+      "e85984dfa8"
+     ]
+    }
+   ]
   },
   {
    "id": "t334",
@@ -9828,8 +9871,48 @@
     "38104aa5f0"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t336",
+   "baslik": "Hollanda’da geciken iltica kararlarında zorlayıcı ödeme konusunda görüş ayrılığı",
+   "alan": "İltica",
+   "neden": "Üst yargının inceleme takvimi ve belirlenen sürelerin uygulanması izlenecek. [619e3ce98d] [86eac70a56]",
+   "acildi": "2026-12-27",
+   "durum": "açık",
+   "son_hareket": "2026-12-27",
+   "kayitlar": [
+    "619e3ce98d",
+    "86eac70a56"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t337",
+   "baslik": "Sedat ve Şiyar Akpınar ile Hasan Kaya’nın kötü muamele iddiaları",
+   "alan": "Kötü muamele yasağı",
+   "neden": "Muayene kayıtları ve suç duyurularının akıbeti belirsiz. [91928e4aef]",
+   "acildi": "2026-12-27",
+   "durum": "açık",
+   "son_hareket": "2026-12-27",
+   "kayitlar": [
+    "91928e4aef"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t338",
+   "baslik": "Fatma Aydın Ataş’ın X hesabına erişim engeli",
+   "alan": "İfade özgürlüğü",
+   "neden": "Mahkeme kararı ve duyurulan itirazın sonucu izlenecek. [0f98a826c5]",
+   "acildi": "2026-12-27",
+   "durum": "açık",
+   "son_hareket": "2026-12-27",
+   "kayitlar": [
+    "0f98a826c5"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-26T07:51+00:00",
- "acik": 264
+ "guncelleme": "2026-12-27T07:49+00:00",
+ "acik": 267
 }
