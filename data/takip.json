@@ -7,7 +7,7 @@
    "neden": "Kaynaklar aynı gün için 53 ve 62 gibi farklı tutuklu sayıları veriyor; kapatma girişimi ve engel listeleri günlük güncelleniyor. Sayıların ve idari/yargısal adımların seyri, olası AİHM ve BM başvuruları açısından izlenmeli.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-12-10",
+   "son_hareket": "2026-12-28",
    "kayitlar": [
     "164e080299",
     "6aa16a463f",
@@ -171,6 +171,13 @@
      "not": "HEVİ dosyasında üç kurucu üye tahliye edildi; sonraki duruşma 12 Mayıs 2027. Diğer dosyaların sonucu ve toplam sayı bu kayıttan çıkarılmadı [8991f40d46].",
      "kayitlar": [
       "8991f40d46"
+     ]
+    },
+    {
+     "gun": "2026-12-28",
+     "not": "Kaos GL dosyasındaki beş tutuklu sanık hakkında tahliye kararı verildi. Diğer dosyaların sonucu belirsiz. [fb37354668]",
+     "kayitlar": [
+      "fb37354668"
      ]
     }
    ]
@@ -674,7 +681,7 @@
    "neden": "Gazetecinin iki yıl önce yayımlanmış bir yazı üzerinden tutuklanması ve bakanlık genelgesinin yargıya müdahale olarak nitelenmesi, 10. madde ve yargı bağımsızlığı dosyalarında ayrı bir izleme başlığı gerektiriyor.",
    "acildi": "2026-09-17",
    "durum": "açık",
-   "son_hareket": "2026-12-09",
+   "son_hareket": "2026-12-28",
    "kayitlar": [
     "89ee1abf99",
     "fd403aaaec"
@@ -751,6 +758,14 @@
      "not": "Tuğba Tekerek’in Kaos GL dosyasında tutukluluğunun sürdüğü ve duruşmanın 24 Aralık olduğu bildiriliyor [65d8e7c001].",
      "kayitlar": [
       "65d8e7c001"
+     ]
+    },
+    {
+     "gun": "2026-12-28",
+     "not": "Tekerek hakkında 24 Aralık’ta tahliye kararı verildi. Sonraki duruşma 20 Nisan 2027. [fb37354668] [219866d694]",
+     "kayitlar": [
+      "fb37354668",
+      "219866d694"
      ]
     }
    ]
@@ -1178,7 +1193,7 @@
    "neden": "Kayyım kararlarının bireyselleştirilmiş gerekçe taşıyıp taşımadığı, Bakanlar Komitesi'nin Uzan grubunda açık tuttuğu \"bireysel yargısal denetim olmaksızın otomatik dondurma\" başlığıyla doğrudan kesişiyor.",
    "acildi": "2026-09-20",
    "durum": "açık",
-   "son_hareket": "2026-12-26",
+   "son_hareket": "2026-12-28",
    "kayitlar": [
     "34948cbe40",
     "001-252500"
@@ -1233,6 +1248,13 @@
      "kayitlar": [
       "ae1aa7c2a9",
       "c8e51ff23a"
+     ]
+    },
+    {
+     "gun": "2026-12-28",
+     "not": "Almanya’dan adli yardım istendiği aktarılıyor. İşlemin tarihi ve Almanya’nın yanıtı doğrulanamadı. Tutuklu ve şirket sayılarında yeni veri yok. [0e2fd5d162]",
+     "kayitlar": [
+      "0e2fd5d162"
      ]
     }
    ]
@@ -7515,7 +7537,9 @@
    "kayitlar": [
     "94e96a6941"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t207",
@@ -9524,7 +9548,7 @@
    "neden": "Ret gerekçesi, tebliğ ve olası itirazın sonucu açık. [02c875deb8] [7f57a55670]",
    "acildi": "2026-12-19",
    "durum": "açık",
-   "son_hareket": "2026-12-25",
+   "son_hareket": "2026-12-28",
    "kayitlar": [
     "02c875deb8",
     "7f57a55670"
@@ -9568,6 +9592,13 @@
      "not": "Uluslararası Af Örgütü tahliye çağrısında bulundu. Yeni mahkeme kararı görülmedi. [53bfe1004c]",
      "kayitlar": [
       "53bfe1004c"
+     ]
+    },
+    {
+     "gun": "2026-12-28",
+     "not": "İlkiz ek kararın gerekçesini eleştirdi. Yeni bir yargısal işlem görülmedi. [72f2dc6783]",
+     "kayitlar": [
+      "72f2dc6783"
      ]
     }
    ]
@@ -9911,8 +9942,34 @@
     "0f98a826c5"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t339",
+   "baslik": "Somali’ye dönüş riskinde EUAA rehberi ve sağlık kayıtları, NL25.640",
+   "alan": "İltica ve geri göndermeme",
+   "neden": "İptal sonrası yeni gerekçe ve olası üst başvuru izlenecek. [ea9a061a29]",
+   "acildi": "2026-12-28",
+   "durum": "açık",
+   "son_hareket": "2026-12-28",
+   "kayitlar": [
+    "ea9a061a29"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t340",
+   "baslik": "Index on Censorship hesabı ve anketi hakkındaki 2026/19993 sayılı erişim engeli",
+   "alan": "İfade özgürlüğü",
+   "neden": "Hesap ile anketin aynı kararla engellenmesinin gerekçesi ve itiraz sonucu belirsiz. [26c844ad7d]",
+   "acildi": "2026-12-28",
+   "durum": "açık",
+   "son_hareket": "2026-12-28",
+   "kayitlar": [
+    "26c844ad7d"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-27T07:49+00:00",
- "acik": 267
+ "guncelleme": "2026-12-28T07:56+00:00",
+ "acik": 269
 }
