@@ -1,117 +1,121 @@
 {
- "baslik": "Lahey Mahkemesi Mogadişu’ya dönüş riskine ilişkin gerekçeyi yetersiz buldu",
- "brifing": "Lahey Mahkemesi, Somalili bir başvurucunun sağlık kayıtlarının ve Mogadişu’daki şiddete ilişkin güncel ülke bilgisinin nasıl değerlendirildiğinin açıklanmadığını saptadı [ea9a061a29]. İdare, kararın gönderilmesini izleyen altı hafta içinde yeniden karar vermekle yükümlü [ea9a061a29]. Ankara’da gazeteci Tuğba Tekerek ile dört Kaos GL yöneticisi hakkında 24 Aralık’ta tahliye kararı verildi [fb37354668]. Index on Censorship’in hesabı ve anketi için bildirilen erişim engelinin karar numarası da doğrulandı [26c844ad7d].",
+ "baslik": "Vande Lanotte’nin 39 karar incelemesi: Ataykaya ve Hasan Köse dosyalarında cezasızlık",
+ "brifing": "Johan Vande Lanotte’nin Aralık raporu, AİHM kararlarının uygulanmasında iki ayrı sorunu gösteriyor. Ataykaya dosyasında ateş eden görevli belirlenemedi. Hasan Köse dosyasında ise mahkemenin verdiği ceza hükmün açıklanmasının geri bırakılması nedeniyle sonuç doğurmadı. [0b94327667] [1a8dc5e8ae]\n\nIğdır’da bir ölüm soruşturmasında kamera kayıtlarının silindiği iddiası, delillerin nasıl korunduğu sorusunu gündeme getiriyor. İddia bağımsız olarak doğrulanamadı. [8b49013808] [14e714a397]",
  "one_cikanlar": [
   {
-   "baslik": "Somali dosyasında sağlık kayıtları ve güncel ülke bilgisi yeniden değerlendirilecek",
-   "alan": "İltica ve geri göndermeme",
-   "yenilik": "İlk kez bu brifingde Lahey Mahkemesinin Amsterdam’da verdiği 23 Aralık tarihli NL25.640 sayılı kararın tam metni incelendi.",
-   "neden_onemli": "Mahkeme, başvurucunun sağlık sorunlarıyla iltica anlatısı arasındaki bağlantının hem görüşmede hem de beyanların inandırıcılığı değerlendirilirken nasıl ele alındığının karardan anlaşılamadığını belirtti. Ayrıca idare, Nisan 2025 tarihli ülke raporundan sonra yayımlanan AB İltica Ajansı rehberini dikkate almadan Mogadişu’daki ayrım gözetmeyen şiddeti görece düşük saymıştı. Mahkeme, ciddi zarar riski bulunmadığı sonucunu bu nedenle de yetersiz gerekçelendirilmiş buldu. [b632118f33] [ea9a061a29]",
+   "baslik": "Kolluk dosyalarında failin tespiti ve yaptırımın etkisi",
+   "alan": "AİHM kararlarının icrası",
+   "yenilik": "28 Aralık tarihli haber, 10 Aralık sunumunda incelenen 39 öncü karardan kolluk kuvvetlerine ilişkin örnekleri gündeme taşıdı.",
+   "neden_onemli": "Ataykaya’da görevlinin kimliğinin belirlenememesi soruşturmayı sınırladı. Hasan Köse’de görevli saptandığı halde yaptırımın caydırıcılığı tartışıldı. Bu ayrım, icra denetiminde soruşturma kayıtları ile hükmün fiilî sonuçlarının ayrı incelenmesini gerektiriyor. [0b94327667] [1a8dc5e8ae]",
    "ayrintilar": [
-    "ECLI:NL:RBDHA:2026:38545 sayılı kararda mahkeme, 2021/2303 sayılı AB Tüzüğü’nün 11. maddesinin 1. ve 3. fıkralarına atıf yaptı.",
-    "Hükümdeki altı haftalık yeniden karar süresi ve dört haftalık üst başvuru süresi kararın gönderildiği gün esas alınarak hesaplanıyor. Gönderim tarihi ayrıca doğrulanmadı.",
-    "İdarenin başvurucuya 1.868 avro yargılama gideri ödemesine karar verildi."
+    "Raporun Kasım 2026’da belirlediği 39 öncü karar farklı konuları kapsıyor. Sayı, kolluk kaynaklı ölüm sayısını göstermiyor.",
+    "Ataykaya (50275/08) dosyasında rapor, maskeli görevlilerin ayırt edilememesini ve 2. maddenin usul yönünden ihlalini aktarıyor.",
+    "Hasan Köse (15014/11) için rapor, haberdeki erteleme ifadesini somutlaştırıyor. Beş aylık hapis cezası hakkında CMK 231 uyarınca hükmün açıklanması geri bırakıldı."
    ],
-   "mekanizma": "İnandırıcılık değerlendirmesi ve ülke bilgisinin güncelliği",
-   "karsi_okuma": "Mahkeme anlatının geri kalanı hakkında sonuca varmadı. İptal hükmü doğrudan koruma statüsü vermiyor ve Mogadişu’ya her dönüşün aynı riski taşıdığını saptamıyor.",
+   "mekanizma": "Avrupa Konseyi Bakanlar Komitesi icra denetimi",
+   "karsi_okuma": "İnceleme yazara ait. Bu dönemde Komitenin yeni bir karar aldığı doğrulanmadı.",
    "kayitlar": [
-    "b632118f33",
-    "ea9a061a29"
-   ],
-   "guven": "yüksek"
-  },
-  {
-   "baslik": "Geçici koruma altındaki Suriyeli çocukların yüzde 77,6’sı okula kayıtlıydı",
-   "alan": "Geçici koruma ve eğitim hakkı",
-   "yenilik": "İlk kez bu brifingde okul dışındaki çocuk sayısı ile raporun veri dönemi karşılaştırıldı.",
-   "neden_onemli": "Eğitim Reformu Girişiminin 2026 raporu, MEB’in Aralık 2025 itibarıyla derlediği verileri kullanıyor. Geçici koruma altındaki okul çağındaki Suriyeli çocuk sayısı önceki öğretim yılına göre 1.071.604’ten 870.037’ye düşerken okullulaşma oranı yüzde 77,9’dan 77,6’ya geriledi. Dolayısıyla öğrenci sayısındaki değişimi yorumlarken okul çağındaki nüfusun da küçüldüğü hesaba katılmalı. [56a1870702] [d974b0c2cd]",
-   "ayrintilar": [
-    "SCF’nin aktardığı 675.521 kayıtlı öğrenci sayısı 870.037’den çıkarıldığında 194.516 çocuk kalıyor. Bu fark haberdeki yaklaşık 195 bin ifadesiyle uyumlu.",
-    "Ortaöğretimde geçici koruma altındaki Suriyeli çocukların okullulaşma oranı yüzde 45,4, Türkiye Cumhuriyeti vatandaşı çocuklarınki yüzde 82,8.",
-    "Rapordaki yüzde 79,6 oranı tüm yabancı uyruklu çocuklara, yüzde 77,6 ise geçici koruma altındaki Suriyeli çocuklara ait."
-   ],
-   "mekanizma": "Eğitime erişimin ölçülmesi",
-   "karsi_okuma": "2025–26 öğretim yılı verileri Aralık 2026’daki güncel kayıt sayısını veya okul dışında kalmanın bireysel nedenlerini göstermiyor.",
-   "kayitlar": [
-    "56a1870702",
-    "d974b0c2cd"
+    "0b94327667",
+    "1a8dc5e8ae"
    ],
    "guven": "orta"
   },
   {
-   "baslik": "Tuğba Tekerek ile dört Kaos GL yöneticisi hakkında ilk duruşmada tahliye kararı verildi",
-   "alan": "Basın özgürlüğü ve tutukluluk",
-   "yenilik": "9 Aralık takibinde beklenen 24 Aralık duruşmasının sonucu, bugün incelenen haberin ardından duruşma kaynağından doğrulandı.",
-   "neden_onemli": "Ankara 27. Asliye Ceza Mahkemesi 17 sanıklı davada tutuklu beş sanığın tahliyesine karar verdi. Bu sonuç, Ailem Güvende operasyonu kapsamında izlenen dosyalardan birindeki tutukluluk durumunu açıklığa kavuşturuyor. Operasyon genelinde kaç kişinin hâlen tutuklu olduğu bu karardan çıkarılamıyor. [fb37354668] [219866d694]",
+   "baslik": "Iğdır’da bir ölüm soruşturmasında kamera kaydı iddiası",
+   "alan": "Yaşam hakkı",
+   "yenilik": "Şaziye Cantepe’nin T24’e aktardığı iddialar, uluslararası izleme kaydına girdi.",
+   "neden_onemli": "Avukat, ailenin itirazından sonra bir dosyadan görüntülerin silindiğini öne sürüyor. Dosyaya hangi kayıtların girdiğini ve ailenin hangi delillere erişebildiğini belirlemek için teslim ve inceleme tutanakları önem taşıyor. [8b49013808] [14e714a397]",
    "ayrintilar": [
-    "Savcılık tahliye istedi. Karar gazeteci Tuğba Tekerek ile Nedime Erdoğan, Janset Kalan, Umut Derin ve Baran Çağlar Çetinkaya’yı kapsıyor.",
-    "Yargılama 20 Nisan 2027’ye ertelendi."
+    "Cantepe, 2020’den bu yana intihar olarak bildirilen altı ölümden söz ediyor.",
+    "SCF’nin TİHEK raporundan aktardığı dört ölüm, Ekim 2025 ziyaretinden önceki on iki ayı kapsıyor. Dönemler kesiştiği için sayılar toplanamaz."
    ],
-   "mekanizma": "İlk duruşmada tutukluluğun incelenmesi",
-   "karsi_okuma": "Tahliye kararı suçlamaların esası veya derneklerin kapatılması talepleri hakkında bir sonuç içermiyor.",
+   "mekanizma": "Ölüm soruşturması ve ulusal önleme mekanizması",
+   "karsi_okuma": "SCF aynı T24 beyanına dayanıyor. Kayıtların silindiği veya ölümlerin nedeni hakkında bağımsız tespit görülmedi.",
    "kayitlar": [
-    "fb37354668",
-    "219866d694"
+    "8b49013808",
+    "14e714a397"
+   ],
+   "guven": "düşük"
+  },
+  {
+   "baslik": "Index on Censorship kararında bildirim ve X’in uygulaması",
+   "alan": "İfade özgürlüğü",
+   "yenilik": "Dünkü karar bilgisine bugün incelenen bültende dört saatlik uyum bildirimi ve X’in Türkiye’de hesabı gizlediği bilgisi eklendi.",
+   "neden_onemli": "Ankara 1. Sulh Ceza Hâkimliğinin 2026/19993 sayılı kararı için bülten uygulama bilgisi veriyor. EngelliWeb ise başka kararlara konu dört hesabın Türkiye’de görünür kaldığını bildiriyor. Bu fark, her hesap için erişim durumunun ayrıca kaydedilmesinin önemini gösteriyor. [3c1e427a57] [85fd32d78f]",
+   "ayrintilar": [
+    "Bültene göre 23 Aralık’ta kuruluşa e-postayla dört saat süre verildi.",
+    "EngelliWeb’in görünür kaldığını bildirdiği hesaplar Steve Hanke, AFP, Fabrizio Romano ve Mike Pompeo’ya ait."
+   ],
+   "mekanizma": "5651 sayılı Kanun m. 8/A ve platform uygulaması",
+   "karsi_okuma": "Hesaplara erişim bağımsız olarak ölçülmedi. Uygulama farkının nedeni ve itiraz sonucu bilinmiyor.",
+   "kayitlar": [
+    "3c1e427a57",
+    "85fd32d78f"
    ],
    "guven": "orta"
   }
  ],
  "alan_notlari": [
   {
-   "alan": "İfade özgürlüğü",
+   "alan": "Tutuklama",
    "durum": "olağan",
-   "not": "İFÖD, Index on Censorship’in X hesabı ile anket sayfasını aynı engelleme kararına bağlıyor. Ankara 1. Sulh Ceza Hâkimliğinin 23 Aralık tarihli 2026/19993 sayılı kararı için 5651 sayılı Kanun’un 8/A maddesi gösteriliyor. Kararın tam gerekçesi ve itiraz sonucu görülmedi. [219866d694] [26c844ad7d]",
+   "not": "Medyascope’un 24 Aralık haberinde toplam dokuz kişi, Solidarity with OTHERS başlığında yedi müzisyen yer alıyor. SCF’ye göre yedi grup üyesi dokuz kişinin içinde. Kitap ve konserlerle ilgili savcılık iddialarının her kişi için nasıl değerlendirildiği karar metni olmadan belirlenemiyor. [9eaf8d7935] [d3dae5a7b6] [f79327b5ae]",
    "kayitlar": [
-    "219866d694",
-    "26c844ad7d"
+    "9eaf8d7935",
+    "d3dae5a7b6",
+    "f79327b5ae"
    ]
   },
   {
-   "alan": "Süleymanlılar soruşturması",
+   "alan": "Savunma hakkı",
    "durum": "olağan",
-   "not": "26 Aralık brifingindeki 14 tutuklama ve 106 şirkete kayyım atanması aynı operasyonun sonuçları. Haberde Türkiye’nin Almanya’dan para transferleri hakkında adli yardım istediği de aktarılıyor. Talebin tarihi, kapsamı ve yanıtı doğrulanamadı. [0e2fd5d162]",
+   "not": "25 kuruluşun ortak açıklamasına göre İran’da Amirsalar Davoudi’nin avukatı 17 Aralık’ta müvekkilinin tek kişilik hücreden koğuşa geçtiğini bildirdi. Kuruluşlar, yetkili avukatın dosya ve delillere erişiminin hâlâ engellendiğini belirtiyor. [a7a2a77665]",
    "kayitlar": [
-    "0e2fd5d162"
+    "a7a2a77665"
    ]
   },
   {
-   "alan": "Malvarlığı dondurma",
+   "alan": "Yaptırımlar",
    "durum": "olağan",
-   "not": "11 kuruluşla ilgili haber 26 Aralık tarihli kararı yeniden aktarıyor. Ankara ağır ceza mahkemesine sunulduğuna veya onaylandığına dair yeni belge görülmedi. Bu eksiklikten süre aşımı sonucu çıkarılamaz. [0d12a21b00]",
+   "not": "2026/5 sayılı kararın ardından Avrupa’daki on bir kuruluş açısından banka ilişkilerinin kısıtlanması riskine dikkat çekiliyor. Yeni bir banka işlemi veya yargısal onay belgesi görülmedi. [b3744351d4]",
    "kayitlar": [
-    "0d12a21b00"
+    "b3744351d4"
    ]
   },
   {
-   "alan": "AYM kararlarının uygulanması",
+   "alan": "KHK ve infaz",
    "durum": "olağan",
-   "not": "Fikret İlkiz, Tayfun Kahraman dosyasındaki 18 Aralık ek kararının önceki hükmü savunmakla yetindiğini ve ihlali gidermediğini savunuyor. 28 Aralık tarihli bu değerlendirme itiraz üzerine verilmiş bir karar içermiyor. [72f2dc6783] [5fa31adb99]",
+   "not": "Lokman Hekim Cinan’ın ölümüne ilişkin yeni derleme, 23 Aralık’ta açılan takipte aranan sevk saatlerini veya bağımsız inceleme sonucunu içermiyor. [cd846047ff]",
    "kayitlar": [
-    "72f2dc6783",
-    "5fa31adb99"
+    "cd846047ff"
+   ]
+  },
+  {
+   "alan": "AİHM",
+   "durum": "olağan",
+   "not": "Çamurşen kaydında yalnızca başlık düzeyinde bilgi var. Başlık Türkçe çeviriye işaret ediyor. Yeni hüküm tarihi veya ihlal sonucu çıkarılamıyor. [24ae9a6ffe]",
+   "kayitlar": [
+    "24ae9a6ffe"
    ]
   },
   {
    "alan": "Kaynak denetimi",
    "durum": "olağan",
-   "not": "Son seçkideki 20 kaydın 11’i yaklaşık 24 saatlik pencerede yeni olarak işaretlendi. Beş ek kaynak ve seçki dışındaki Resmî Gazete özeti kontrol edildi. İlk taramada 128, tekrarda 34 kaynak hata verdi. Son turda TİHV, CİSST, Caritas International Belgium ve BM Zorla Kaybetmeler Çalışma Grubu bunlar arasındaydı. Takip sonuçları erişilebilen kaynaklarla sınırlı. [ea9a061a29] [d974b0c2cd] [26c844ad7d] [fb37354668] [72f2dc6783]",
+   "not": "45 kaydın 43’ü son brifingden beri yeni. Seçki dışındaki altı güncel kayıt ve üç ek kaynak kontrol edildi. 16 kaynak hata verdi. Turkey Tribunal taramasındaki hataya rağmen raporun aslına doğrudan erişildi. OFAC, FIDH Türkiye ve Belçika Ulusal Önleme Mekanizması da hata verenler arasında. Takip sonuçları erişilebilen kayıtlarla sınırlı. [0b94327667] [14e714a397] [f79327b5ae] [cd846047ff]",
    "kayitlar": [
-    "ea9a061a29",
-    "d974b0c2cd",
-    "26c844ad7d",
-    "fb37354668",
-    "72f2dc6783"
+    "0b94327667",
+    "14e714a397",
+    "f79327b5ae",
+    "cd846047ff"
    ]
   }
  ],
  "sureklilik": [
   {
    "id": "t1",
-   "durum": "hareket var",
-   "kayitlar": [
-    "fb37354668"
-   ],
-   "not": "Kaos GL dosyasındaki beş tutuklu sanık hakkında tahliye kararı verildi. Diğer dosyaların sonucu belirsiz. [fb37354668]"
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t2",
@@ -139,12 +143,9 @@
   },
   {
    "id": "t7",
-   "durum": "hareket var",
-   "kayitlar": [
-    "fb37354668",
-    "219866d694"
-   ],
-   "not": "Tekerek hakkında 24 Aralık’ta tahliye kararı verildi. Sonraki duruşma 20 Nisan 2027. [fb37354668] [219866d694]"
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t11",
@@ -178,11 +179,9 @@
   },
   {
    "id": "t19",
-   "durum": "hareket var",
-   "kayitlar": [
-    "0e2fd5d162"
-   ],
-   "not": "Almanya’dan adli yardım istendiği aktarılıyor. İşlemin tarihi ve Almanya’nın yanıtı doğrulanamadı. Tutuklu ve şirket sayılarında yeni veri yok. [0e2fd5d162]"
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t21",
@@ -1572,11 +1571,9 @@
   },
   {
    "id": "t315",
-   "durum": "hareket var",
-   "kayitlar": [
-    "72f2dc6783"
-   ],
-   "not": "İlkiz ek kararın gerekçesini eleştirdi. Yeni bir yargısal işlem görülmedi. [72f2dc6783]"
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t316",
@@ -1715,23 +1712,47 @@
    "durum": "hareket yok",
    "kayitlar": [],
    "not": ""
+  },
+  {
+   "id": "t339",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t340",
+   "durum": "hareket var",
+   "kayitlar": [
+    "3c1e427a57"
+   ],
+   "not": "Bültene göre kuruluşa 23 Aralık’ta dört saatlik uyum süresi bildirildi ve X hesabı Türkiye’de gizledi. İtiraz sonucu görülmedi. [3c1e427a57]"
   }
  ],
  "yeni_takip": [
   {
-   "baslik": "Somali’ye dönüş riskinde EUAA rehberi ve sağlık kayıtları, NL25.640",
-   "alan": "İltica ve geri göndermeme",
-   "neden": "İptal sonrası yeni gerekçe ve olası üst başvuru izlenecek. [ea9a061a29]",
+   "baslik": "Iğdır S Tipi Cezaevi’nde ölüm soruşturmasındaki görüntülerin akıbeti",
+   "alan": "Yaşam hakkı",
+   "neden": "Teslim tutanağı ve ailenin itirazına ilişkin karar, eksik delil iddiasını sınamaya elverişli. [8b49013808] [14e714a397]",
    "kayitlar": [
-    "ea9a061a29"
+    "8b49013808",
+    "14e714a397"
    ]
   },
   {
-   "baslik": "Index on Censorship hesabı ve anketi hakkındaki 2026/19993 sayılı erişim engeli",
-   "alan": "İfade özgürlüğü",
-   "neden": "Hesap ile anketin aynı kararla engellenmesinin gerekçesi ve itiraz sonucu belirsiz. [26c844ad7d]",
+   "baslik": "Grup Yorum üyelerinin de bulunduğu dokuz kişinin tutuklanması",
+   "alan": "Tutuklama",
+   "neden": "Kişi bazında gerekçeler ve varsa itiraz kararı izlenecek. [9eaf8d7935] [f79327b5ae]",
    "kayitlar": [
-    "26c844ad7d"
+    "9eaf8d7935",
+    "f79327b5ae"
+   ]
+  },
+  {
+   "baslik": "Amirsalar Davoudi’nin avukatının soruşturma dosyasına erişimi",
+   "alan": "Savunma hakkı",
+   "neden": "Koğuş değişiminden sonra savunmanın delillere erişip erişemediği belirsiz. [a7a2a77665]",
+   "kayitlar": [
+    "a7a2a77665"
    ]
   }
  ],
@@ -1745,7 +1766,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı 30 başvurucuda madde 5/1 ihlali buldu. Kalan madde 5 şikâyetleri ayrıca incelenmedi. 46580/20 hariç her başvurucuya manevi zarar ve giderler için birlikte 5.000 avro üç ay içinde, maddi zarar talepleri reddedildi.",
    "merkez_icin": "§§13–16, ByLock ve diğer dolaylı unsurları ek somut delil ve ilk tutukluluk anı üzerinden değerlendiriyor, sonraki mahkûmiyetin esası hakkında hüküm değil.",
-   "haberle_fark": "28 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "29 Aralık seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
   },
   {
    "itemid": "001-254037",
@@ -1756,7 +1777,7 @@
    ],
    "ne_dedi": "15 Aralık tarihli kesin komite kararında 17 başvuruda 8. maddenin ihlali tespit edildi. Manevi zarar için ihlal tespiti yeterli görüldü. Üç ay içinde ödenecek giderler 41424/21 ve 60974/21 için birlikte 300 avro, 40444/22 için 250 avro, 51542/21 için 4 avro.",
    "merkez_icin": "§§30–34 somut içerik, güvenlik riski ve menfaat dengesi istiyor. OHAL’den önceki olağan hukuk pratiğiyle OHAL arasında yeterli bağlantı kurulmadı.",
-   "haberle_fark": "28 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "29 Aralık seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
   },
   {
    "itemid": "001-254043",
@@ -1768,7 +1789,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı madde 6/1 ihlali buldu, madde 8 ayrıca incelenmedi. 1.500 avro manevi tazminat üç ay içinde, maddi zarar ve gider talepleri reddedildi.",
    "merkez_icin": "§§22–23, ceza dosyalarının tarihleri ve fesihle ilişkisini açıklamadan sıralanmasını yeterli bulmuyor, kapatılmış derneğe üyelik bireyselleştirilmeli.",
-   "haberle_fark": "28 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "29 Aralık seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
   },
   {
    "itemid": "001-253938",
@@ -1779,7 +1800,7 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararı, HSK kararına karşı yargı yolu yokluğu nedeniyle madde 6/1 ihlali buldu. Başvurucuya 2.000 avro manevi tazminat üç ay içinde ödenecek. Önceki ihraç ile sonraki kınama iki ayrı idari işlem olarak değerlendirildi.",
    "merkez_icin": "§§8–9, hâkimlik statüsündeki kişinin daha önce ihraç edilmiş olmasını sonraki disiplin uyuşmazlığının yargısal denetim dışı bırakılması için yeterli görmüyor.",
-   "haberle_fark": "28 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "29 Aralık seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
   },
   {
    "itemid": "001-253937",
@@ -1791,48 +1812,71 @@
    ],
    "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararında beş başvurucu için madde 3 ihlali bulundu, 15602/19 ve 6305/21’in diğer dönem şikâyetleri kabul edilemez. Manevi tazminatlar sırasıyla İnam 1.000, Demirtaş 5.000, Avcı 1.000, Tekelioğlu 1.000, Tosuner 3.000 avro, Demirtaş ve Avcı için 250’şer avro gider. Ödeme süresi üç ay.",
    "merkez_icin": "§9’daki kişi başına alan ve sürenin ağırlığı testi, ülke genelindeki kapasite istatistiğinden farklıdır. Karar başvurucuların tüm tutma dönemlerini kapsamaz.",
-   "haberle_fark": "28 Aralık seçkisinde bu karara özgü yeni kayıt yok. Önceki HUDOC metni değişmedi."
+   "haberle_fark": "29 Aralık seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
   }
  ],
  "kronoloji": [],
  "dosya_derinlesmesi": [],
  "izlenecekler": [
-  "NL25.640 dosyasında kararın gönderim tarihi ve üst başvuru durumu açıklandı mı? [ea9a061a29]",
-  "Kaos GL dosyasında 20 Nisan 2027 öncesinde gerekçeli ara karar yayımlandı mı? [fb37354668]",
-  "2026/19993 sayılı karara karşı itiraz hakkında bir karar var mı? [26c844ad7d]",
-  "Almanya’ya yöneltilen adli yardım talebinin tarihi ve kapsamı doğrulandı mı? [0e2fd5d162]"
+  "Bakanlar Komitesi Ataykaya ve Hasan Köse bakımından hangi bireysel tedbirleri kayda geçirdi? [0b94327667]",
+  "Iğdır’da görüntülerin teslim ve inceleme tutanakları aileye açıldı mı? [8b49013808]",
+  "Index on Censorship hesabı ile anket sayfasına ilişkin itiraz kararı yayımlandı mı? [3c1e427a57]"
  ],
- "gun": "2026-12-28",
- "olusturma": "2026-12-28T07:56+00:00",
+ "gun": "2026-12-29",
+ "olusturma": "2026-12-29T07:53+00:00",
  "model": "Codex",
  "arka_uc": "codex-sohbet",
- "kayit_sayisi": 25,
+ "kayit_sayisi": 49,
  "kullanilan_kayitlar": [
-  "b632118f33",
-  "56a1870702",
-  "219866d694",
-  "0e2fd5d162",
-  "0d12a21b00",
-  "0f98a826c5",
-  "91928e4aef",
-  "f1fec15033",
-  "5555bb28f7",
-  "ddfd6e3553",
+  "24ae9a6ffe",
+  "1a8dc5e8ae",
+  "8b49013808",
+  "5f2b887baf",
+  "2784f1811a",
+  "aa7f4f9c7e",
+  "9eaf8d7935",
+  "d3dae5a7b6",
+  "b721019738",
+  "20f8e9c765",
+  "3c84ffebe5",
+  "080366dd68",
+  "b3744351d4",
   "673dd445f6",
+  "85fd32d78f",
   "4b99f4b603",
+  "a7a2a77665",
+  "3c1e427a57",
+  "ff86124d94",
+  "20069ec287",
+  "850dc24508",
+  "15681dd0f6",
+  "38f2afd6fe",
+  "0fedcdb14e",
+  "8daaee4ae9",
+  "b142739a32",
+  "3ca1f1e4c8",
+  "0ee6104759",
+  "da441fd194",
+  "10316b29b0",
+  "3f8e42dd9f",
+  "fe859bc728",
+  "21a20ce784",
+  "e0e0b86ce4",
+  "a113f41853",
+  "f1b0a90675",
+  "efe3c2c118",
+  "44b01d442d",
+  "07786b3595",
+  "78bda1343e",
+  "74aec455a1",
+  "f64c2bfee2",
+  "ac53342486",
   "a4798082a9",
   "3dda0ca8ac",
-  "5fa31adb99",
-  "57bf01a161",
-  "dab3eed8e1",
-  "12c6f03f46",
-  "18b09758eb",
-  "576f4a65a9",
-  "ea9a061a29",
-  "d974b0c2cd",
-  "26c844ad7d",
-  "fb37354668",
-  "72f2dc6783"
+  "0b94327667",
+  "14e714a397",
+  "f79327b5ae",
+  "cd846047ff"
  ],
  "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
  "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
@@ -3986,7 +4030,31 @@
    "baslik": "Index on Censorship hesabı ve anketi hakkındaki 2026/19993 sayılı erişim engeli",
    "alan": "İfade özgürlüğü",
    "acildi": "2026-12-28",
-   "son_hareket": "2026-12-28",
+   "son_hareket": "2026-12-29",
+   "hareket_sayisi": 1
+  },
+  {
+   "id": "t341",
+   "baslik": "Iğdır S Tipi Cezaevi’nde ölüm soruşturmasındaki görüntülerin akıbeti",
+   "alan": "Yaşam hakkı",
+   "acildi": "2026-12-29",
+   "son_hareket": "2026-12-29",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t342",
+   "baslik": "Grup Yorum üyelerinin de bulunduğu dokuz kişinin tutuklanması",
+   "alan": "Tutuklama",
+   "acildi": "2026-12-29",
+   "son_hareket": "2026-12-29",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t343",
+   "baslik": "Amirsalar Davoudi’nin avukatının soruşturma dosyasına erişimi",
+   "alan": "Savunma hakkı",
+   "acildi": "2026-12-29",
+   "son_hareket": "2026-12-29",
    "hareket_sayisi": 0
   }
  ]

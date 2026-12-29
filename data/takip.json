@@ -6184,7 +6184,9 @@
       "bfc651ced1"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t159",
@@ -7622,7 +7624,9 @@
    "kayitlar": [
     "dc66f00a6e"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t210",
@@ -7635,7 +7639,9 @@
    "kayitlar": [
     "e9bcf28b87"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t211",
@@ -9963,13 +9969,62 @@
    "neden": "Hesap ile anketin aynı kararla engellenmesinin gerekçesi ve itiraz sonucu belirsiz. [26c844ad7d]",
    "acildi": "2026-12-28",
    "durum": "açık",
-   "son_hareket": "2026-12-28",
+   "son_hareket": "2026-12-29",
    "kayitlar": [
     "26c844ad7d"
+   ],
+   "gelismeler": [
+    {
+     "gun": "2026-12-29",
+     "not": "Bültene göre kuruluşa 23 Aralık’ta dört saatlik uyum süresi bildirildi ve X hesabı Türkiye’de gizledi. İtiraz sonucu görülmedi. [3c1e427a57]",
+     "kayitlar": [
+      "3c1e427a57"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t341",
+   "baslik": "Iğdır S Tipi Cezaevi’nde ölüm soruşturmasındaki görüntülerin akıbeti",
+   "alan": "Yaşam hakkı",
+   "neden": "Teslim tutanağı ve ailenin itirazına ilişkin karar, eksik delil iddiasını sınamaya elverişli. [8b49013808] [14e714a397]",
+   "acildi": "2026-12-29",
+   "durum": "açık",
+   "son_hareket": "2026-12-29",
+   "kayitlar": [
+    "8b49013808",
+    "14e714a397"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t342",
+   "baslik": "Grup Yorum üyelerinin de bulunduğu dokuz kişinin tutuklanması",
+   "alan": "Tutuklama",
+   "neden": "Kişi bazında gerekçeler ve varsa itiraz kararı izlenecek. [9eaf8d7935] [f79327b5ae]",
+   "acildi": "2026-12-29",
+   "durum": "açık",
+   "son_hareket": "2026-12-29",
+   "kayitlar": [
+    "9eaf8d7935",
+    "f79327b5ae"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t343",
+   "baslik": "Amirsalar Davoudi’nin avukatının soruşturma dosyasına erişimi",
+   "alan": "Savunma hakkı",
+   "neden": "Koğuş değişiminden sonra savunmanın delillere erişip erişemediği belirsiz. [a7a2a77665]",
+   "acildi": "2026-12-29",
+   "durum": "açık",
+   "son_hareket": "2026-12-29",
+   "kayitlar": [
+    "a7a2a77665"
    ],
    "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-28T07:56+00:00",
- "acik": 269
+ "guncelleme": "2026-12-29T07:53+00:00",
+ "acik": 272
 }
