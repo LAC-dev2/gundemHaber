@@ -1115,6 +1115,10 @@
 "checked": "2026-12-23T09:26:00+00:00",
 "img": ""
 },
+"https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBMNE:2026:10393&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": ""
+},
 "https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBMNE:2026:5230&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken": {
 "checked": "2026-12-29T10:18:23+00:00",
 "img": ""
@@ -2987,6 +2991,26 @@
 "checked": "2026-12-29T13:15:33+00:00",
 "img": ""
 },
+"https://digitallibrary.un.org/record/4137703": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": ""
+},
+"https://digitallibrary.un.org/record/4137738": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": ""
+},
+"https://digitallibrary.un.org/record/4137740": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": ""
+},
+"https://digitallibrary.un.org/record/4137741": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": ""
+},
+"https://digitallibrary.un.org/record/4137761": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": ""
+},
 "https://echrblog.com/call-for-papers-the-european-yearbook-on-human-rights-eyhr-2027/?utm_source=rss&utm_medium=rss&utm_campaign=call-for-papers-the-european-yearbook-on-human-rights-eyhr-2027": {
 "checked": "2026-12-08T15:11:37+00:00",
 "img": ""
@@ -3907,6 +3931,10 @@
 "checked": "2026-12-16T00:52:58+00:00",
 "img": "https://d2qu5xmcgmzxnb.cloudfront.net/ewogICAgICAgICAgICAgICAgICAgICAgICAiYnVja2V0IjogImZpbGVzLmxici5jbG91ZCIsCiAgICAgICAgICAgICAgICAgICAgICAgICJrZXkiOiAicHVibGljLzIwMjEtMDQvU2NyZWVuIFNob3QgMjAyMS0wNC0yNyBhdCA2LjQ0LjE4IFBNLnBuZyIsCiAgICAgICAgICAgICAgICAgICAgICAgICJlZGl0cyI6IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAicmVzaXplIjogewogICAgICAgICAgICAgICAgICAgICAgICAgICAgIndpZHRoIjogOTQ1LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgImhlaWdodCI6IDUyNiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJmaXQiOiAiY292ZXIiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgInBvc2l0aW9uIjogImNlbnRlciIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiYmFja2dyb3VuZCI6IHsgInIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQ=="
 },
+"https://globalinvestigationsreview.com/just-anti-corruption/article/fcpa-docket-doj-accuses-rovirosa-of-muddying-matters": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": "https://d2qu5xmcgmzxnb.cloudfront.net/ewogICAgICAgICAgICAgICAgICAgICAgICAiYnVja2V0IjogImZpbGVzLmxici5jbG91ZCIsCiAgICAgICAgICAgICAgICAgICAgICAgICJrZXkiOiAicHVibGljLzIwMjMtMDgvVVMgZ2F2ZWwuanBnIiwKICAgICAgICAgICAgICAgICAgICAgICAgImVkaXRzIjogewogICAgICAgICAgICAgICAgICAgICAgICAgICJyZXNpemUiOiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAid2lkdGgiOiA5NDUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiaGVpZ2h0IjogNTI2LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgImZpdCI6ICJjb3ZlciIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAicG9zaXRpb24iOiAiY2VudGVyIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJiYWNrZ3JvdW5kIjogeyAiciI6IDI1NSwgImciOiAyNTUsICJiIjogMjU1LCAiYWxwaGEiOiAxIH0KICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9"
+},
 "https://globalinvestigationsreview.com/just-anti-corruption/article/fcpa-docket-ex-vitol-trader-fights-sentence-alleging-quinn-emanuel-conflict": {
 "checked": "2026-12-09T07:50:45+00:00",
 "img": "https://d2qu5xmcgmzxnb.cloudfront.net/ewogICAgICAgICAgICAgICAgICAgICAgICAiYnVja2V0IjogImZpbGVzLmxici5jbG91ZCIsCiAgICAgICAgICAgICAgICAgICAgICAgICJrZXkiOiAicHVibGljLzIwMjMtMDgvVVMgZ2F2ZWwuanBnIiwKICAgICAgICAgICAgICAgICAgICAgICAgImVkaXRzIjogewogICAgICAgICAgICAgICAgICAgICAgICAgICJyZXNpemUiOiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAid2lkdGgiOiA5NDUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiaGVpZ2h0IjogNTI2LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgImZpdCI6ICJjb3ZlciIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAicG9zaXRpb24iOiAiY2VudGVyIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJiYWNrZ3JvdW5kIjogeyAiciI6IDI1NSwgImciOiAyNTUsICJiIjogMjU1LCAiYWxwaGEiOiAxIH0KICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9"
@@ -4633,6 +4661,10 @@
 },
 "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMHNvVHpMNVkzVzRVQzlfc1RLY0FXNXE1bWdKWEtJNkpLQ1g1bWRTUk5PRVRqYlZaYlBETy1SYUZQd3I0U3NsTUpsMjNwR0ZtOWhZUVJEUTgzUGFHSFFoaUg2UGJsVm1SS0ZNY2ZjaUdPTm5tMXFSODBRaEJmaXVFNzRpdFQ5MDd5cjBud1l1RjhiVEgwdTd5QWNnNzZ6N1MzTzVuRmtQaGhTMGVVdFlsQkZ4SEQ5bi1LYW5XbFJRM1pfTGt5RlQ5TGFraDhndWMxdnFHOExkc3ItMFVUclZSbGs1c3ZlY3NLYUJpLWxxRQ?oc=5": {
 "checked": "2026-12-06T09:48:55+00:00",
+"img": ""
+},
+"https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNFBBQzctdUhkTE00eWFwRkVYel93QVJUY19GU0J1cTd4SWFUQ2NkcVh3RjB6MFJIbUZGX01qc1E3WktvOThsUU92OEFNR2RnWXhjSVpyTzFSNkxOUjNYWVZFb2R0WW5wRU1QaGZsZ2YxYmh6UEtMdEZ0YVl1dFM5UWV2T083dy1pWURJZmVQMkd1akUwUFhuWEVrVkhNSUpEbVR0Xy1NZ0tXZ081X2s0V0w1TEc2SEE0WVNvb2c1SnhWcjd2TXh6ZEhhVVNvc3pjd05EZmdqRGVFUno0bmFEcUdOd1pBQ3dJS1oxX2tjQQ?oc=5": {
+"checked": "2026-12-30T07:45:27+00:00",
 "img": ""
 },
 "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaDIwWDRXbXRic3Bsd2lxRzVnNjZyOFJhQ3pJQVRWR2pURm1GcjB6RmI1SWNjbFZoZTB2ZkIxTTUwX3pBWFFITFRZUkh4WHhPX040ZTd1NkZzSDJfeTZ6Mk4tQzRBX3FFYUZHN3czdFowSnI2dENod0NnRTc2Smg0RHZCTVF5bjduUGJpdEFCZVhvT1diUGhiNVVwNlRzNkhwSkFSX1FLZUhoNnJHVXVtRzRwU2hoVV9NR3BQY3BjckVrMnNyUDB5SWhqNVd5Vl90UjZnMndHcjRDcWU0LWhGX3BwYVRfRVhJQkg3UmVtdw?oc=5": {
@@ -8775,6 +8807,10 @@
 "checked": "2026-11-23T11:36:12+00:00",
 "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/23/thumbs_b_c_115f747db5ed5748812c29c191fe4572.jpg"
 },
+"https://www.aa.com.tr/tr/dunya/demokrat-senatorlerden-trumpa-kubaya-yonelik-yeni-askeri-mudahalelerden-kacinma-cagrisi/4175311": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": ""
+},
 "https://www.aa.com.tr/tr/dunya/gazzede-israil-saldirilarinda-oldurulen-sinir-tanimayan-doktorlar-personeli-sayisi-17ye-yukseldi/4141337": {
 "checked": "2026-11-28T13:49:09+00:00",
 "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_c881c783ba1bcd5ae1abfc433cf7ae82.jpg"
@@ -11547,6 +11583,10 @@
 "checked": "2026-11-30T10:57:45+00:00",
 "img": "https://www.jubel.be/wp-content/uploads/2026/11/rethink-success_0926db041b77e7a9b85d7c6bf6760139_2000.jpg"
 },
+"https://www.jubel.be/springlevende-discussie-over-justitie/": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": "https://www.jubel.be/wp-content/uploads/2026/04/Lamon-op-woensdag.png"
+},
 "https://www.jubel.be/staat-een-minister-nog-boven-het-gewoel/": {
 "checked": "2026-12-09T07:50:45+00:00",
 "img": "https://www.jubel.be/wp-content/uploads/2026/04/Lamon-op-woensdag.png"
@@ -11570,6 +11610,14 @@
 "https://www.jubel.be/uw-bedrijfskrediet-vroeger-terugbetalen-wat-mag-de-bank-aanrekenen/": {
 "checked": "2026-12-03T13:01:35+00:00",
 "img": "https://www.jubel.be/wp-content/uploads/2026/12/pexels-gabby-k-5849580_46b7318f3e7ad8310520174572e7b034_2000.jpg"
+},
+"https://www.jubel.be/van-clientgesprek-naar-dossiernota-hoeveel-administratie-kan-ai-vandaag-al-overnemen/": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": "https://www.jubel.be/wp-content/uploads/2026/12/pexels-tara-winstead-8386681_87b30d2b7cbec93a740aec5946cafe72_2000.jpg"
+},
+"https://www.jubel.be/van-waardering-naar-verdedigbaar-dossier/": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": "https://www.jubel.be/wp-content/uploads/2026/12/pexels-jakubzerdzicki-17284804_a82b6f5e3fa4f8fe08af3e5b5e2fc4f2_2000.jpg"
 },
 "https://www.jubel.be/vertrouwen-opbouwen-als-bedrijfsjurist-expertise-alleen-volstaat-niet/": {
 "checked": "2026-11-23T10:12:37+00:00",
@@ -12507,6 +12555,10 @@
 "checked": "2026-11-21T12:08:10+00:00",
 "img": "https://media.tr724.com/wp-content/uploads/2026/11/21/PHOTO-2026-11-21-09-37-40.webp"
 },
+"https://www.turkinfo.nl/11-yildir-manavgatta-yasayan-hollandali-bianca-musluman-oldu-zeynep-adini-aldi/45962": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": "https://images.turkinfo.nl/media/2026/12/11-yildir-manavgatta-yasayan-hollandali-bianca-musluman-oldu-zeynep-adini-aldi-okdlmy.jpg"
+},
 "https://www.turkinfo.nl/1997-mercedes-s600-740-bin-euroya-satildi/45906": {
 "checked": "2026-12-22T10:59:54+00:00",
 "img": "https://images.turkinfo.nl/media/2026/12/1997-model-mercedes-740-bin-euroya-satildi-fiyatin-arkasindaki-gercek-ortaya-cik_6b2a47c545a2b_h.jpg"
@@ -12682,6 +12734,10 @@
 "https://www.turkinfo.nl/google-2026-arama-trendleri-hollanda-turkiye/45803": {
 "checked": "2026-12-11T17:33:33+00:00",
 "img": "https://images.turkinfo.nl/media/2026/12/google-2026-arama-trendleri-hollanda-turkiye_6b1bf97b56f17_h.jpg"
+},
+"https://www.turkinfo.nl/gurbetciler-araclarini-turkiyede-yakinlari-adina-tescil-ettirebilecek-mi-teklif-mecliste/45961": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": "https://images.turkinfo.nl/media/2026/12/gurbetciler-araclarini-turkiyede-yakinlari-adina-tescil-ettirebilecek-mi-teklif-mecliste-6qsqq7.jpg"
 },
 "https://www.turkinfo.nl/hizli-trenin-disinda-150-km-yolculuk/45920": {
 "checked": "2026-12-24T09:42:40+00:00",
@@ -13374,6 +13430,10 @@
 "https://www.turkinfo.nl/hollandada-450-konutluk-projede-tartismali-sart-ev-alacaksaniz-sikayet-etmeyeceksiniz/45864": {
 "checked": "2026-12-18T07:41:49+00:00",
 "img": "https://images.turkinfo.nl/media/2026/12/hollandada-450-konutluk-projede-tartismali-sart-ev-alacaksaniz-sikayet-etmeyecek_6b24d73da87cd_sc.jpg"
+},
+"https://www.turkinfo.nl/hollandada-5-bankada-islemler-aksadi-bazi-belediyelerde-sosyal-yardim-odemeleri-gecikti/45963": {
+"checked": "2026-12-30T07:45:27+00:00",
+"img": "https://images.turkinfo.nl/media/2026/12/hollandada-5-bankada-islemler-aksadi-bazi-belediyelerde-sosyal-yardim-odemeleri-gecikti-dwiuez.jpg"
 },
 "https://www.turkinfo.nl/hollandada-54-yasindaki-bisikletlinin-oldugu-kazada-iki-gozalti/45574": {
 "checked": "2026-11-17T14:03:20+00:00",
