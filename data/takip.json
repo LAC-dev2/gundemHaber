@@ -1920,7 +1920,9 @@
       "48dbd3a8c2"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t33",
@@ -5050,7 +5052,9 @@
       "406a6c9593"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t112",
@@ -7526,7 +7530,9 @@
       "7d4641cca7"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t206",
@@ -7662,7 +7668,9 @@
       "5e3a0c42c6"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t212",
@@ -7696,7 +7704,9 @@
    "kayitlar": [
     "59ff44aa43"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t214",
@@ -7709,7 +7719,9 @@
    "kayitlar": [
     "9b0acf5ebc"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t215",
@@ -7722,7 +7734,9 @@
    "kayitlar": [
     "75e4350548"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t216",
@@ -9990,12 +10004,20 @@
    "neden": "Teslim tutanağı ve ailenin itirazına ilişkin karar, eksik delil iddiasını sınamaya elverişli. [8b49013808] [14e714a397]",
    "acildi": "2026-12-29",
    "durum": "açık",
-   "son_hareket": "2026-12-29",
+   "son_hareket": "2026-12-30",
    "kayitlar": [
     "8b49013808",
     "14e714a397"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2026-12-30",
+     "not": "Avukatın anlatımına göre avlu görüntüleri önce kendilerine verildi, sonra geri alındı. Teslim belgeleri ve silme iddiasına ilişkin teknik tespit görülmedi. [a7adebc39f]",
+     "kayitlar": [
+      "a7adebc39f"
+     ]
+    }
+   ]
   },
   {
    "id": "t342",
@@ -10023,8 +10045,64 @@
     "a7a2a77665"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t344",
+   "baslik": "AL TUR 1/2026 kapsamında Onaran ve diğer savunuculara ilişkin ek yanıt",
+   "alan": "BM özel usulleri",
+   "neden": "Kastın somut dayanağı ve diğer savunucuların durumuna ilişkin ek yazışma izlenecek. [183c77cfd2] [5b3e273ac5]",
+   "acildi": "2026-12-30",
+   "durum": "açık",
+   "son_hareket": "2026-12-30",
+   "kayitlar": [
+    "183c77cfd2",
+    "5b3e273ac5"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t345",
+   "baslik": "Adana 12. Ağır Ceza Mahkemesinde eski polis İ.Ö. hakkındaki 28 Aralık hükmü",
+   "alan": "Gülen/KHK",
+   "neden": "Gerekçeli kararda delillerin kişiyle bağlantısı ve kanun yolu sonucu belirsiz. [797caad68a] [0a9b77646b]",
+   "acildi": "2026-12-30",
+   "durum": "açık",
+   "son_hareket": "2026-12-30",
+   "kayitlar": [
+    "797caad68a",
+    "0a9b77646b"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t346",
+   "baslik": "Abdullah Yılmaz’ın 25 Aralık tarihli infaz erteleme başvurusu",
+   "alan": "Mahpus sağlığı",
+   "neden": "Ameliyat sonrası bakım, refakat ve savcılık kararı izlenecek. [dded1a5047] [f8fed9cb93]",
+   "acildi": "2026-12-30",
+   "durum": "açık",
+   "son_hareket": "2026-12-30",
+   "kayitlar": [
+    "dded1a5047",
+    "f8fed9cb93"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t347",
+   "baslik": "Gazeteci Sabahattin İsmail’in Ankara’da tutuklanması",
+   "alan": "Basın özgürlüğü",
+   "neden": "Tutuklama gerekçesi ve varsa itiraz kararı izlenecek. [7c01858114] [5a43f7ebae]",
+   "acildi": "2026-12-30",
+   "durum": "açık",
+   "son_hareket": "2026-12-30",
+   "kayitlar": [
+    "7c01858114",
+    "5a43f7ebae"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-29T07:53+00:00",
- "acik": 272
+ "guncelleme": "2026-12-30T07:48+00:00",
+ "acik": 276
 }
