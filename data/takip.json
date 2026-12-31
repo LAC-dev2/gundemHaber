@@ -7749,7 +7749,9 @@
    "kayitlar": [
     "574ccc8768"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t217",
@@ -8935,7 +8937,7 @@
    "neden": "Görevden uzaklaştırılmış belediye başkanlarına ilişkin tutuklama–kayyım zincirinde (t92) ilk kez istinaf onaması aşamasına geçilmiş bir dosya; kesinleşmenin görevden düşme sonuçları izlenmeli.",
    "acildi": "2026-12-01",
    "durum": "açık",
-   "son_hareket": "2026-12-12",
+   "son_hareket": "2026-12-31",
    "kayitlar": [
     "6d1221cd8e"
    ],
@@ -8945,6 +8947,14 @@
      "not": "11 Aralık tarihli 10Haber, avukatların 8 Aralıkta mahkûmiyeti Yargıtay’a taşıdıklarını açıkladığını bildiriyor. Temyiz dilekçesi ve kayıt numarası görülmedi; göreve iade veya bozma kararı olarak değerlendirilmedi [46cf3b9538].",
      "kayitlar": [
       "46cf3b9538"
+     ]
+    },
+    {
+     "gun": "2026-12-31",
+     "not": "Görevden uzaklaştırmanın iki ay uzatıldığı bildirildi. Temyiz sonucuna ilişkin yeni bilgi yok. [50abecd27b] [0fd7818214]",
+     "kayitlar": [
+      "50abecd27b",
+      "0fd7818214"
      ]
     }
    ]
@@ -9173,7 +9183,7 @@
    "neden": "Mektuptaki gecikme anlatımının tıbbi ve resmî belgelerle doğrulanması gerekiyor; nedensellik henüz belirlenmiş değil.",
    "acildi": "2026-12-10",
    "durum": "açık",
-   "son_hareket": "2026-12-27",
+   "son_hareket": "2026-12-31",
    "kayitlar": [
     "f4663ffe4d"
    ],
@@ -9183,6 +9193,13 @@
      "not": "Raporda 19 ve 20 Kasım sevklerinin gerçekleşmediği iddiası aktarıldı. Hastane kayıtları görülmedi. [ddfd6e3553]",
      "kayitlar": [
       "ddfd6e3553"
+     ]
+    },
+    {
+     "gun": "2026-12-31",
+     "not": "Önceki iki sevkin ardından üçüncü acil sevk düzenlendiği aktarılıyor. Tıbbi belgeler ve idari inceleme sonucu görülmedi. [5e043f6afd]",
+     "kayitlar": [
+      "5e043f6afd"
      ]
     }
    ]
@@ -10101,8 +10118,35 @@
     "5a43f7ebae"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t348",
+   "baslik": "Afyonkarahisar Kadın Açık Cezaevi’nde TİHEK’in 84 ve 95. paragraflardaki tavsiyelerinin uygulanması",
+   "alan": "Cezaevi koşulları",
+   "neden": "Güncel doluluk, ayrı çocuk yatakları ve kurumun uygulama yanıtı izlenecek. [66ec9d2526]",
+   "acildi": "2026-12-31",
+   "durum": "açık",
+   "son_hareket": "2026-12-31",
+   "kayitlar": [
+    "66ec9d2526"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t349",
+   "baslik": "Turkey Unfolding ve Neşe İdil hesapları ile haber hakkındaki 2026/18532 sayılı karar",
+   "alan": "İfade özgürlüğü",
+   "neden": "Hesap ve haber düzeyindeki tedbirlerin gerekçeleri ile varsa itiraz sonucu belirsiz. [fd3f6418fc] [334fbda60c]",
+   "acildi": "2026-12-31",
+   "durum": "açık",
+   "son_hareket": "2026-12-31",
+   "kayitlar": [
+    "fd3f6418fc",
+    "334fbda60c"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-30T07:48+00:00",
- "acik": 276
+ "guncelleme": "2026-12-31T07:52+00:00",
+ "acik": 278
 }
