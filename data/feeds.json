@@ -192,7 +192,7 @@
 "feed": null
 },
 "https://digitallibrary.un.org/": {
-"checked": "2026-11-30T10:57:45+00:00",
+"checked": "2026-12-31T11:56:37+00:00",
 "feed": "https://digitallibrary.un.org/rss"
 },
 "https://diplomatie.belgium.be/": {
@@ -1224,7 +1224,7 @@
 "feed": null
 },
 "https://www.euractiv.com/": {
-"checked": "2026-11-30T10:57:45+00:00",
+"checked": "2026-12-31T11:56:37+00:00",
 "feed": "https://www.euractiv.com/feed/"
 },
 "https://www.eurojust.europa.eu/": {
@@ -1272,7 +1272,7 @@
 "feed": null
 },
 "https://www.fbi.gov/investigate/counterintelligence/transnational-repression": {
-"checked": "2026-11-30T10:57:45+00:00",
+"checked": "2026-12-31T11:56:37+00:00",
 "feed": "https://www.fbi.gov/rss.xml"
 },
 "https://www.fca.org.uk/": {
@@ -1312,7 +1312,7 @@
 "feed": null
 },
 "https://www.fincen.gov/": {
-"checked": "2026-11-30T10:57:45+00:00",
+"checked": "2026-12-31T11:56:37+00:00",
 "feed": "https://www.fincen.gov/index.xml"
 },
 "https://www.finma.ch/en/": {
