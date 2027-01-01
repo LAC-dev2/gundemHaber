@@ -1,105 +1,101 @@
 {
- "baslik": "TİHEK Afyonkarahisar’da 352 kişilik cezaevinde 434 mahpus tespit etti, çocuklara ayrı yatak istedi",
- "brifing": "TİHEK’in 17 Aralık 2025 ziyaretinde Afyonkarahisar Kadın Açık Cezaevi artırılmış kapasitesini 82 kişi aşmıştı. Annelerinin yanında kalan 22 çocuk için ayrı yatak veya beşik sağlanmadığı kayda geçti. 5 Kasım 2026’da kabul edilen rapordaki tavsiyelerin uygulanıp uygulanmadığı bilinmiyor. [66ec9d2526] [06b0ec8807]\n\nTurkey Unfolding, iki X hesabı ile bir haber için aynı karara dayanan bildirimler aldığını ve haberi kaldırdığını açıkladı. Ahmet Özer’in görevden uzaklaştırılması ise iki ay uzatıldı. Temyiz sonucuna ilişkin yeni belge görülmedi. [fd3f6418fc] [50abecd27b] [0fd7818214]",
+ "baslik": "AİHM, EngelliWeb dosyasında AYM kararının nasıl uygulanacağını sordu",
+ "brifing": "İFÖD’ün beş duyurusu üzerindeki kısıtlamalar, AYM’nin ihlal kararı sonrasında da sürdü. AİHM, başvurucunun tedbirleri kaldırmak için kullanabileceği yolları ve kararın uygulanmamasının bu yolların etkililiğine etkisini soruyor. 31 Aralık’ta haber olan sorular 14 Aralık’ta yayımlandı. [1a73fb9aac] [52e5ed0dc5] [268fafeb7b]\n\nNiğde Ömer Halisdemir Üniversitesinin iki yeni ilanında irtibat ve iltisak koşulu yer alıyor. Fatoş Erdoğan’ın yargılandığı davada ise 17 kişi hakkında hapis cezalarının ertelendiği bildirildi. Kaynaklar sürede ayrışıyor. [3806d1eeb8] [7bc83b86b3] [e874269d08] [c6c73a296a]",
  "one_cikanlar": [
   {
-   "baslik": "Afyonkarahisar’da kapasite aşımı ve çocukların yatak güvenliği",
-   "alan": "Cezaevi koşulları",
-   "yenilik": "30 Aralık haberiyle seçkiye giren 2026/69 sayılı rapor, yer yatağında uyuyan mahpusları ve çocuklara ayrı yatak verilmediğini belgeliyor.",
-   "neden_onemli": "Kurul iki ayrı önlem istiyor. Mahpus sayısının düşmesi, çocuklara ayrı yatak sağlandığını tek başına göstermez. Uygulama takibinde güncel doluluk ile çocukların barınma koşulları ayrı ölçülmeli. [66ec9d2526] [06b0ec8807]",
+   "baslik": "EngelliWeb başvurusunda kısıtlamaların dayanağı ve giderim yolu",
+   "alan": "AİHM ve ifade özgürlüğü",
+   "yenilik": "31 Aralık haberiyle seçkiye giren 9226/25 sayılı başvuruda AİHM’in taraflara yönelttiği iki soru grubu HUDOC üzerinden doğrulandı.",
+   "neden_onemli": "AİHM, 5651 sayılı Kanun’un eski 9. maddesinin iptalden önceki uygulamasını 10. madde kapsamında sorguluyor. İkinci soru, derneğin 6 ve 13. maddelere dayanan şikâyetleri üzerinden iç hukuk yolunun etkisini ele alıyor. Burada belirleyici olgu, tazminat ve yeniden yargılama kararının ardından bazı hâkimliklerin tedbirleri kaldırmayı reddetmesi. [1a73fb9aac] [52e5ed0dc5] [268fafeb7b]",
    "ayrintilar": [
-    "Raporun 13. paragrafında ilk kapasite 232, artırılmış kapasite 352, ziyaret günündeki mahpus sayısı 434 olarak veriliyor. Çocuklar ayrıca sayılıyor.",
-    "84. paragrafta çocuklar için ayrı yatak veya beşik ve merdivenlerde güvenlik önlemleri öneriliyor.",
-    "95. paragrafta yerde yatmaya neden olan kalabalığın giderilmesi isteniyor."
+    "HUDOC başvuru tarihini 1 Mart 2025, bildirim tarihini 26 Kasım 2026 olarak veriyor. İFÖD sayfasında sırasıyla 3 Ocak 2025 ve 3 Aralık 2026 yazıyor. Esas alınan belge HUDOC.",
+    "Olay özetinde Abdullah Kaya ve diğerleri kararı 22 Kasım 2023 tarihli. Norm iptali 11 Ekim 2023 tarihli. İkinci sorunun sonunda da 11 Ekim tarihine atıf var.",
+    "İFÖD başvuruyu beş EngelliWeb duyurusuyla ilişkilendiriyor. Bu dosya beş X hesabına ilişkin AYM takibinden ayrı."
    ],
-   "mekanizma": "Ulusal önleme mekanizması ziyaret raporu",
-   "karsi_okuma": "Tespitler 17 Aralık 2025’e ait. Kurulun 5 Kasım 2026 tarihli kabul kararı güncel doluluğu veya tavsiyelere uyumu göstermiyor.",
+   "mekanizma": "AİHS m. 10 ve 13 kapsamında taraflara sorular",
+   "karsi_okuma": "Sorular ihlal sonucunu göstermiyor. Tarih farklarının nedeni ve hükümetin yanıtı incelenen belgelerde açıklanmıyor.",
    "kayitlar": [
-    "66ec9d2526",
-    "06b0ec8807"
+    "1a73fb9aac",
+    "52e5ed0dc5",
+    "268fafeb7b"
    ],
    "guven": "yüksek"
   },
   {
-   "baslik": "Turkey Unfolding, iki hesap ve bir haber için aynı kararı bildirdi",
-   "alan": "İfade özgürlüğü",
-   "yenilik": "Yayıncı 29 Aralık tarihli 2026/18532 sayılı bildirimlerin ardından 21 Aralık haberini sitesinden kaldırdığını açıkladı.",
-   "neden_onemli": "Yayıncıya göre Ankara 2. Sulh Ceza Hâkimliğinin kararı yayın organının ve Neşe İdil’in X hesaplarını da kapsıyor. Tek bir içeriğe karşı alınan önlem ile hesapların tamamına getirilen kısıtlamanın kapsamı farklı. Her iki tedbirin gerekçesi ancak kararın tam metniyle karşılaştırılabilir. [fd3f6418fc] [334fbda60c] [354d3157c0]",
+   "baslik": "Niğde’de iki akademik alım ilanında irtibat ve iltisak koşulu",
+   "alan": "Gülen hareketi/KHK dosyaları",
+   "yenilik": "31 Aralık’ta açılan öğretim üyesi ve araştırma görevlisi ilanlarının her ikisinde de bağlantı koşulu yer alıyor.",
+   "neden_onemli": "Öğretim üyesi ilanında irtibat veya iltisak, araştırma görevlisi ilanında irtibat ve iltisak ifadeleri kullanılıyor. İkinci ilanın F bendi, şartların taşınmadığı sonradan anlaşılırsa yapılmış atamanın iptalini de öngörüyor. Metin farklılığının inceleme ölçütlerine yansıyıp yansımadığı bilinmiyor. [3806d1eeb8] [7bc83b86b3] [4b3206790a]",
    "ayrintilar": [
-    "Yayıncı, e-postayla en fazla dört saat süre verildiğini ve haberin kaldırıldığını bildirdi.",
-    "EngelliWeb’in Neslihan Mumcu haberleri için aktardığı karar aynı gün aynı hâkimlikten çıktı ancak numarası 2026/18546. İki işlem ayrı tutuldu."
+    "İki metinde de FETÖ/PDY, PKK ve DAEŞ sayılıyor. Koşul diğer terör örgütlerini de kapsıyor.",
+    "İki ilan için son başvuru tarihi 18 Ocak 2027. Araştırma görevlisi ön değerlendirme sonuçları 25 Ocak’ta açıklanacak."
    ],
-   "mekanizma": "5651 sayılı Kanun m. 8/A",
-   "karsi_okuma": "Yayıncı açıklaması ve haber özeti mevcut. Kararın tamamı, itiraz sonucu ve erişimin güncel durumu doğrulanamadı.",
+   "mekanizma": "Akademik kadroya başvuru ve atamanın iptali",
+   "karsi_okuma": "İlanlar koşulu belgeliyor. Bu gerekçeyle reddedilmiş bir aday veya merkezi bir talimat tespit edilmedi.",
    "kayitlar": [
-    "fd3f6418fc",
-    "334fbda60c",
-    "354d3157c0"
+    "3806d1eeb8",
+    "7bc83b86b3",
+    "4b3206790a"
    ],
-   "guven": "orta"
+   "guven": "yüksek"
   },
   {
-   "baslik": "Ahmet Özer’in görevden uzaklaştırılması iki ay uzatıldı",
-   "alan": "Seçilmişlerin görevden uzaklaştırılması",
-   "yenilik": "12 Aralık takibindeki temyiz bildiriminden sonra bu kez İçişleri Bakanlığının uzaklaştırmayı sürdürdüğü bildirildi.",
-   "neden_onemli": "Yeni işlem Özer’in belediye başkanlığı görevine dönüşünü etkiliyor. Ceza yargılamasındaki kesinleşme sorusu açık kalıyor. Bu nedenle idari işlemin süresi ile Yargıtay incelemesi ayrı izlenmeli. [50abecd27b] [0fd7818214]",
+   "baslik": "Fatoş Erdoğan ve diğer sanıkların davasında 17 kişiye ertelenmiş hapis cezası",
+   "alan": "Basın özgürlüğü",
+   "yenilik": "25 Aralık’ta savunmalar için izlemeye alınan dosyada 31 Aralık duruşmasında karar verildi.",
+   "neden_onemli": "Savcılık paylaşımların suç işlemeye tahrik oluşturduğunu ileri sürdü. Erdoğan’ın savunması il binası çevresindeki gelişmelerin haberleştirildiğine dayanıyor. Mahkemenin her paylaşımda bu ayrımı nasıl kurduğu gerekçeli karar olmadan değerlendirilemiyor. [e874269d08] [c6c73a296a] [05c507a2cb]",
    "ayrintilar": [
-    "Agos, MHP Genel Başkan Yardımcısı Feti Yıldız’ın yargılamanın öncelikle sonuçlanması veya Özer’in göreve dönmesi çağrısını aktardı."
+    "Medyascope 17 kişi için 1 yıl 6 ay, ayrıca iki beraat bildiriyor. [e874269d08]",
+    "Evrensel 17 kişi için 1 yıl 6 ay 22 gün bildiriyor. [c6c73a296a]"
    ],
-   "mekanizma": "İdari uzaklaştırma ve ceza yargılaması",
-   "karsi_okuma": "Bakanlık işleminin tam metni ve tebliğ tarihi görülmedi. İki aylık sürenin bitiş tarihi hesaplanmadı.",
+   "mekanizma": "Ceza yargılaması ve hükmün gerekçesi",
+   "karsi_okuma": "Hüküm fıkrası görülmedi. Süre farkı, diğer sanığın durumu ve kanun yolu sonucu açık.",
    "kayitlar": [
-    "50abecd27b",
-    "0fd7818214"
+    "e874269d08",
+    "c6c73a296a",
+    "05c507a2cb"
    ],
    "guven": "orta"
   }
  ],
  "alan_notlari": [
   {
-   "alan": "İltica",
-   "durum": "olağan",
-   "not": "Lahey Mahkemesinin NL25.47183 dosyasında reddettiği talep yargılama giderlerine ilişkin. İdare 28 Ocak 2026’da ilticayı kabul etmişti. Mahkeme, ilk davada zaten süre verildiğinden ikinci gecikme davasının başvurucuya ek yarar sağlayamayacağını belirtti. Karar zorlayıcı ödeme hakkındaki görüş ayrılığını çözmüyor. [b79342929b] [58049e6d20]",
-   "kayitlar": [
-    "b79342929b",
-    "58049e6d20"
-   ]
-  },
-  {
    "alan": "Basın özgürlüğü",
    "durum": "olağan",
-   "not": "Aziz Oruç haberindeki erteleme ifadesini savunmayı üstlenen MLSA açıklığa kavuşturuyor. Mahkeme 2016’daki yayınlar nedeniyle beş ay hapis cezası belirleyip hükmün açıklanmasını geri bıraktı. Gerekçeli karar görülmedi. [d0bb4da46d] [17468b2417]",
+   "not": "Kayhan Ayhan’ın İmamoğlu duruşmasına ilişkin iki paylaşımı hakkında iddianamenin kabul edildiği bildirildi. BirGün ilk duruşma tarihini 6 Nisan 2027 olarak veriyor. Üç yıl, haberde aktarılan ceza isteminin üst sınırı. [22a8538291] [dd046dd293]",
    "kayitlar": [
-    "d0bb4da46d",
-    "17468b2417"
+    "22a8538291",
+    "dd046dd293"
    ]
   },
   {
-   "alan": "Mahpus sağlığı",
+   "alan": "İnfaz ve sağlık",
    "durum": "olağan",
-   "not": "Karaca dosyasında 27 Aralık’ta aktarılan iki sevke ek olarak Solidarity with OTHERS, kampüs hastanesinde üçüncü acil sevk düzenlendiğini aktarıyor. Sevk formu, hastaneye giriş saatleri ve inceleme sonucu görülmedi. Düşüğün nedeni belirlenemiyor. [5e043f6afd]",
+   "not": "Cumhuriyet’e göre Nuri Kurtcebe’nin yaşı ve kronik hastalıkları nedeniyle yapılan konutta infaz talebi reddedildi. Kararın tamamı, itiraz sonucu ve cezaevine giriş bilgisi görülmedi. [b9c54f53cc] [f6ada87a72]",
    "kayitlar": [
-    "5e043f6afd"
+    "b9c54f53cc",
+    "f6ada87a72"
    ]
   },
   {
-   "alan": "Mali denetim",
+   "alan": "İnternet özgürlüğü",
    "durum": "olağan",
-   "not": "Hollanda Mali İstihbarat Birimi, AMLA’nın risk faktörleri ve şüpheli faaliyet göstergelerine ilişkin taslakları için görüş çağrısını aktarıyor. Bu aşamada belirli bir kuruluşa yönelik yaptırım veya banka işlemi bildirilmedi. [eaa9672016]",
+   "not": "EngelliWeb’in Steam için bildirdiği 1.408 sayısı erişimi engellenen oyun sayfalarını gösteriyor. SCF aynı araştırmayı aktarıyor. Bu veriden bağımsız mahkeme kararı sayısı çıkarılamıyor. [45241b8811] [a24f932760]",
    "kayitlar": [
-    "eaa9672016"
+    "45241b8811",
+    "a24f932760"
    ]
   },
   {
    "alan": "Kaynak denetimi",
    "durum": "olağan",
-   "not": "45 kaydın 37’si son brifingden beri yeni. Seçki dışındaki 15 güncel kayıt da açık dosyalarla karşılaştırıldı. Beş ek kaynak incelendi. 19 kaynakta erişim hatası görüldü. OFAC, Birleşik Krallık yaptırım listesi ve Belçika Ulusal Önleme Mekanizması bunlar arasında. Hareket saptanmayan dosyalarda sonuç erişilebilen kaynaklarla sınırlı. [66ec9d2526] [fd3f6418fc] [17468b2417] [0fd7818214] [58049e6d20]",
+   "not": "45 kaydın 34’ü son brifingden beri yeni. Seçki dışındaki 16 güncel kayıt kontrol edildi. İki haber ve sekiz ek kaynak pakete eklendi. 16 kaynakta erişim hatası vardı. OFAC, BM Türkiye İnsan Hakları Belgeleri ve Belçika Ulusal Önleme Mekanizması bunlar arasında. Takip sonuçları erişilebilen kayıtlarla sınırlı. [1a73fb9aac] [3806d1eeb8] [7bc83b86b3] [e874269d08] [c6c73a296a]",
    "kayitlar": [
-    "66ec9d2526",
-    "fd3f6418fc",
-    "17468b2417",
-    "0fd7818214",
-    "58049e6d20"
+    "1a73fb9aac",
+    "3806d1eeb8",
+    "7bc83b86b3",
+    "e874269d08",
+    "c6c73a296a"
    ]
   }
  ],
@@ -1306,12 +1302,9 @@
   },
   {
    "id": "t272",
-   "durum": "hareket var",
-   "kayitlar": [
-    "50abecd27b",
-    "0fd7818214"
-   ],
-   "not": "Görevden uzaklaştırmanın iki ay uzatıldığı bildirildi. Temyiz sonucuna ilişkin yeni bilgi yok. [50abecd27b] [0fd7818214]"
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t273",
@@ -1411,11 +1404,9 @@
   },
   {
    "id": "t289",
-   "durum": "hareket var",
-   "kayitlar": [
-    "5e043f6afd"
-   ],
-   "not": "Önceki iki sevkin ardından üçüncü acil sevk düzenlendiği aktarılıyor. Tıbbi belgeler ve idari inceleme sonucu görülmedi. [5e043f6afd]"
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   },
   {
    "id": "t290",
@@ -1665,9 +1656,13 @@
   },
   {
    "id": "t331",
-   "durum": "hareket yok",
-   "kayitlar": [],
-   "not": ""
+   "durum": "hareket var",
+   "kayitlar": [
+    "e874269d08",
+    "c6c73a296a",
+    "05c507a2cb"
+   ],
+   "not": "31 Aralık’ta Erdoğan dahil 17 kişi için ertelenmiş hapis bildirildi. Medyascope 1 yıl 6 ay, Evrensel 1 yıl 6 ay 22 gün aktarıyor. Hüküm fıkrası ve kanun yolu sonucu bekleniyor. [e874269d08] [c6c73a296a] [05c507a2cb]"
   },
   {
    "id": "t332",
@@ -1764,24 +1759,55 @@
    "durum": "hareket yok",
    "kayitlar": [],
    "not": ""
+  },
+  {
+   "id": "t348",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
+  },
+  {
+   "id": "t349",
+   "durum": "hareket yok",
+   "kayitlar": [],
+   "not": ""
   }
  ],
  "yeni_takip": [
   {
-   "baslik": "Afyonkarahisar Kadın Açık Cezaevi’nde TİHEK’in 84 ve 95. paragraflardaki tavsiyelerinin uygulanması",
-   "alan": "Cezaevi koşulları",
-   "neden": "Güncel doluluk, ayrı çocuk yatakları ve kurumun uygulama yanıtı izlenecek. [66ec9d2526]",
+   "baslik": "AİHM 9226/25 başvurusunda beş EngelliWeb duyurusu ve AYM kararının uygulanması",
+   "alan": "AİHM",
+   "neden": "Hükümetin yanıtı ve erişim tedbirlerinin akıbeti izlenecek. [1a73fb9aac] [52e5ed0dc5]",
    "kayitlar": [
-    "66ec9d2526"
+    "1a73fb9aac",
+    "52e5ed0dc5"
    ]
   },
   {
-   "baslik": "Turkey Unfolding ve Neşe İdil hesapları ile haber hakkındaki 2026/18532 sayılı karar",
-   "alan": "İfade özgürlüğü",
-   "neden": "Hesap ve haber düzeyindeki tedbirlerin gerekçeleri ile varsa itiraz sonucu belirsiz. [fd3f6418fc] [334fbda60c]",
+   "baslik": "Niğde Ömer Halisdemir Üniversitesinin 31 Aralık ilanlarında irtibat ve iltisak koşulu",
+   "alan": "Gülen/KHK",
+   "neden": "Ön değerlendirme ve varsa bireysel ret gerekçeleri izlenecek. [3806d1eeb8] [7bc83b86b3]",
    "kayitlar": [
-    "fd3f6418fc",
-    "334fbda60c"
+    "3806d1eeb8",
+    "7bc83b86b3"
+   ]
+  },
+  {
+   "baslik": "Kayhan Ayhan’ın iki paylaşımı hakkında 6 Nisan 2027 duruşması",
+   "alan": "Basın özgürlüğü",
+   "neden": "İddianameye karşı savunma ve duruşma sonucu izlenecek. [dd046dd293] [22a8538291]",
+   "kayitlar": [
+    "dd046dd293",
+    "22a8538291"
+   ]
+  },
+  {
+   "baslik": "Nuri Kurtcebe’nin konutta infaz talebinin reddi",
+   "alan": "İnfaz ve sağlık",
+   "neden": "Sağlık değerlendirmesi ve olası itirazın sonucu belirsiz. [f6ada87a72] [b9c54f53cc]",
+   "kayitlar": [
+    "f6ada87a72",
+    "b9c54f53cc"
    ]
   }
  ],
@@ -1795,7 +1821,7 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı 30 başvurucuda madde 5/1 ihlali buldu. Kalan madde 5 şikâyetleri ayrıca incelenmedi. 46580/20 hariç her başvurucuya manevi zarar ve giderler için birlikte 5.000 avro üç ay içinde, maddi zarar talepleri reddedildi.",
    "merkez_icin": "§§13–16, ByLock ve diğer dolaylı unsurları ek somut delil ve ilk tutukluluk anı üzerinden değerlendiriyor, sonraki mahkûmiyetin esası hakkında hüküm değil.",
-   "haberle_fark": "31 Aralık seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
+   "haberle_fark": "1 Ocak seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
   },
   {
    "itemid": "001-254037",
@@ -1806,7 +1832,7 @@
    ],
    "ne_dedi": "15 Aralık tarihli kesin komite kararında 17 başvuruda 8. maddenin ihlali tespit edildi. Manevi zarar için ihlal tespiti yeterli görüldü. Üç ay içinde ödenecek giderler 41424/21 ve 60974/21 için birlikte 300 avro, 40444/22 için 250 avro, 51542/21 için 4 avro.",
    "merkez_icin": "§§30–34 somut içerik, güvenlik riski ve menfaat dengesi istiyor. OHAL’den önceki olağan hukuk pratiğiyle OHAL arasında yeterli bağlantı kurulmadı.",
-   "haberle_fark": "31 Aralık seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
+   "haberle_fark": "1 Ocak seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
   },
   {
    "itemid": "001-254043",
@@ -1818,96 +1844,77 @@
    ],
    "ne_dedi": "15 Aralık kesin komite kararı madde 6/1 ihlali buldu, madde 8 ayrıca incelenmedi. 1.500 avro manevi tazminat üç ay içinde, maddi zarar ve gider talepleri reddedildi.",
    "merkez_icin": "§§22–23, ceza dosyalarının tarihleri ve fesihle ilişkisini açıklamadan sıralanmasını yeterli bulmuyor, kapatılmış derneğe üyelik bireyselleştirilmeli.",
-   "haberle_fark": "31 Aralık seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
-  },
-  {
-   "itemid": "001-253938",
-   "baslik": "Giden — kınama işlemi bakımından mahkemeye erişim",
-   "maddeler": [
-    "6/1",
-    "41"
-   ],
-   "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararı, HSK kararına karşı yargı yolu yokluğu nedeniyle madde 6/1 ihlali buldu. Başvurucuya 2.000 avro manevi tazminat üç ay içinde ödenecek. Önceki ihraç ile sonraki kınama iki ayrı idari işlem olarak değerlendirildi.",
-   "merkez_icin": "§§8–9, hâkimlik statüsündeki kişinin daha önce ihraç edilmiş olmasını sonraki disiplin uyuşmazlığının yargısal denetim dışı bırakılması için yeterli görmüyor.",
-   "haberle_fark": "31 Aralık seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
-  },
-  {
-   "itemid": "001-253937",
-   "baslik": "İnam ve diğerleri — belirli tutma dönemlerinde maddi koşullar",
-   "maddeler": [
-    "3",
-    "35",
-    "41"
-   ],
-   "ne_dedi": "10 Aralık 2026 tarihli kesin komite kararında beş başvurucu için madde 3 ihlali bulundu, 15602/19 ve 6305/21’in diğer dönem şikâyetleri kabul edilemez. Manevi tazminatlar sırasıyla İnam 1.000, Demirtaş 5.000, Avcı 1.000, Tekelioğlu 1.000, Tosuner 3.000 avro, Demirtaş ve Avcı için 250’şer avro gider. Ödeme süresi üç ay.",
-   "merkez_icin": "§9’daki kişi başına alan ve sürenin ağırlığı testi, ülke genelindeki kapasite istatistiğinden farklıdır. Karar başvurucuların tüm tutma dönemlerini kapsamaz.",
-   "haberle_fark": "31 Aralık seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
+   "haberle_fark": "1 Ocak seçkisinde bu karara özgü yeni kayıt görülmedi. HUDOC metni önceki paketle aynı."
   }
  ],
  "kronoloji": [],
  "dosya_derinlesmesi": [],
  "izlenecekler": [
-  "Afyonkarahisar’da çocuklara ayrı yatak sağlandığına ve güncel doluluğa ilişkin kurum yanıtı yayımlandı mı? [66ec9d2526]",
-  "2026/18532 sayılı karar iki hesabın tamamına yönelik tedbiri nasıl gerekçelendiriyor? [fd3f6418fc]",
-  "Özer’in temyiz incelemesi sonuçlandı mı? [50abecd27b]",
-  "Karaca’nın üçüncü sevk belgesi ve hastaneye kabul saati doğrulandı mı? [5e043f6afd]"
+  "9226/25 dosyasında AYM kararının uygulanmasına ilişkin hükümet görüşü yayımlandı mı? [1a73fb9aac]",
+  "25 Ocak ön değerlendirmesinde irtibat koşuluna dayalı ret gerekçesi açıklanacak mı? [7bc83b86b3]",
+  "Fatoş Erdoğan dosyasında hüküm fıkrası süre farkını açıklıyor mu? [e874269d08] [c6c73a296a]"
  ],
- "gun": "2026-12-31",
- "olusturma": "2026-12-31T07:52+00:00",
+ "gun": "2027-01-01",
+ "olusturma": "2027-01-01T07:46+00:00",
  "model": "Codex",
  "arka_uc": "codex-sohbet",
- "kayit_sayisi": 50,
+ "kayit_sayisi": 55,
  "kullanilan_kayitlar": [
-  "b79342929b",
-  "06b0ec8807",
+  "45d2e3d83b",
+  "268fafeb7b",
+  "4b3206790a",
+  "b9c54f53cc",
+  "2da930ba32",
+  "13969e458e",
+  "a24f932760",
   "71c745fc8e",
   "5a82793e44",
-  "2568e136f6",
-  "334fbda60c",
-  "d0bb4da46d",
-  "50abecd27b",
-  "a75791ea6a",
   "5e043f6afd",
-  "01f442b721",
-  "2f9444e516",
-  "7a9b9b2d03",
-  "d8a6ffb8c8",
-  "6edd0bd1ed",
-  "a7adebc39f",
-  "e35e39cf84",
-  "d3dae5a7b6",
-  "581338bbc5",
+  "51b0c4798a",
+  "f3453b4004",
+  "32d743b8bf",
+  "2138e8e7af",
+  "dee9386f11",
+  "c83e517c2d",
+  "92ad6c3833",
+  "fb75f542f7",
+  "39998cdc2b",
+  "1bb7fa9c15",
+  "45241b8811",
+  "35baab7d69",
+  "51ffeb6cce",
+  "47b8f3f369",
+  "6d5d540500",
+  "9d8b28eeed",
+  "4fa1b19b10",
+  "f39102c3dd",
+  "f159317bf5",
+  "143bb7f4b9",
+  "bf9d920940",
+  "7927d2562c",
+  "6476e80845",
+  "21a6cf2853",
+  "68dbc8274a",
+  "78ec82d108",
+  "11d5ab1e54",
   "673dd445f6",
   "4b99f4b603",
-  "a5c9976b05",
-  "ff0eca810d",
-  "37b319c3fd",
-  "eb25a0292f",
-  "66f1375cf8",
   "eaa9672016",
-  "e21c654846",
   "e63711dc1c",
   "354d3157c0",
-  "f97247ee7f",
+  "feca7896bf",
   "5e84dde6d2",
   "94960572d7",
-  "530337c6b1",
-  "0852467048",
-  "50e4f1467a",
-  "ca9b20b1b7",
-  "7b26eda93a",
-  "8052613965",
-  "6c59941377",
-  "bbfc29268b",
-  "f7f0272e81",
-  "c4c1bd6cc8",
-  "01eca6df9c",
-  "0d4cca84df",
-  "66ec9d2526",
-  "fd3f6418fc",
-  "17468b2417",
-  "0fd7818214",
-  "58049e6d20"
+  "1a73fb9aac",
+  "52e5ed0dc5",
+  "3806d1eeb8",
+  "7bc83b86b3",
+  "e874269d08",
+  "c6c73a296a",
+  "dd046dd293",
+  "f6ada87a72",
+  "22a8538291",
+  "05c507a2cb"
  ],
  "uyari": "Kaynaklara dayalı yapay zekâ değerlendirmesidir; hukuki tavsiye değildir.",
  "denetim_yontemi": "Codex kaynak karsilastirmasi; bagimsiz ikinci model degil",
@@ -3989,8 +3996,8 @@
    "baslik": "Fatoş Erdoğan ve diğer sanıkların 31 Aralık 2026 duruşması",
    "alan": "Basın özgürlüğü",
    "acildi": "2026-12-25",
-   "son_hareket": "2026-12-25",
-   "hareket_sayisi": 0
+   "son_hareket": "2027-01-01",
+   "hareket_sayisi": 1
   },
   {
    "id": "t332",
@@ -4134,6 +4141,38 @@
    "alan": "İfade özgürlüğü",
    "acildi": "2026-12-31",
    "son_hareket": "2026-12-31",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t350",
+   "baslik": "AİHM 9226/25 başvurusunda beş EngelliWeb duyurusu ve AYM kararının uygulanması",
+   "alan": "AİHM",
+   "acildi": "2027-01-01",
+   "son_hareket": "2027-01-01",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t351",
+   "baslik": "Niğde Ömer Halisdemir Üniversitesinin 31 Aralık ilanlarında irtibat ve iltisak koşulu",
+   "alan": "Gülen/KHK",
+   "acildi": "2027-01-01",
+   "son_hareket": "2027-01-01",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t352",
+   "baslik": "Kayhan Ayhan’ın iki paylaşımı hakkında 6 Nisan 2027 duruşması",
+   "alan": "Basın özgürlüğü",
+   "acildi": "2027-01-01",
+   "son_hareket": "2027-01-01",
+   "hareket_sayisi": 0
+  },
+  {
+   "id": "t353",
+   "baslik": "Nuri Kurtcebe’nin konutta infaz talebinin reddi",
+   "alan": "İnfaz ve sağlık",
+   "acildi": "2027-01-01",
+   "son_hareket": "2027-01-01",
    "hareket_sayisi": 0
   }
  ]

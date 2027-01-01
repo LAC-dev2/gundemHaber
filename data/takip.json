@@ -7331,7 +7331,9 @@
       "79de103186"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t197",
@@ -7828,7 +7830,9 @@
    "kayitlar": [
     "79de103186"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t220",
@@ -7841,7 +7845,9 @@
    "kayitlar": [
     "405ce2b4a2"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t221",
@@ -7854,7 +7860,9 @@
    "kayitlar": [
     "0c3e40abfb"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t222",
@@ -9872,11 +9880,21 @@
    "neden": "Mütalaaya karşı savunmalar ve haber aktarma ile suç işlemeye çağrı arasındaki ayrım izlenecek. [12971eae4a]",
    "acildi": "2026-12-25",
    "durum": "açık",
-   "son_hareket": "2026-12-25",
+   "son_hareket": "2027-01-01",
    "kayitlar": [
     "12971eae4a"
    ],
-   "gelismeler": []
+   "gelismeler": [
+    {
+     "gun": "2027-01-01",
+     "not": "31 Aralık’ta Erdoğan dahil 17 kişi için ertelenmiş hapis bildirildi. Medyascope 1 yıl 6 ay, Evrensel 1 yıl 6 ay 22 gün aktarıyor. Hüküm fıkrası ve kanun yolu sonucu bekleniyor. [e874269d08] [c6c73a296a] [05c507a2cb]",
+     "kayitlar": [
+      "e874269d08",
+      "c6c73a296a",
+      "05c507a2cb"
+     ]
+    }
+   ]
   },
   {
    "id": "t332",
@@ -10145,8 +10163,64 @@
     "334fbda60c"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t350",
+   "baslik": "AİHM 9226/25 başvurusunda beş EngelliWeb duyurusu ve AYM kararının uygulanması",
+   "alan": "AİHM",
+   "neden": "Hükümetin yanıtı ve erişim tedbirlerinin akıbeti izlenecek. [1a73fb9aac] [52e5ed0dc5]",
+   "acildi": "2027-01-01",
+   "durum": "açık",
+   "son_hareket": "2027-01-01",
+   "kayitlar": [
+    "1a73fb9aac",
+    "52e5ed0dc5"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t351",
+   "baslik": "Niğde Ömer Halisdemir Üniversitesinin 31 Aralık ilanlarında irtibat ve iltisak koşulu",
+   "alan": "Gülen/KHK",
+   "neden": "Ön değerlendirme ve varsa bireysel ret gerekçeleri izlenecek. [3806d1eeb8] [7bc83b86b3]",
+   "acildi": "2027-01-01",
+   "durum": "açık",
+   "son_hareket": "2027-01-01",
+   "kayitlar": [
+    "3806d1eeb8",
+    "7bc83b86b3"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t352",
+   "baslik": "Kayhan Ayhan’ın iki paylaşımı hakkında 6 Nisan 2027 duruşması",
+   "alan": "Basın özgürlüğü",
+   "neden": "İddianameye karşı savunma ve duruşma sonucu izlenecek. [dd046dd293] [22a8538291]",
+   "acildi": "2027-01-01",
+   "durum": "açık",
+   "son_hareket": "2027-01-01",
+   "kayitlar": [
+    "dd046dd293",
+    "22a8538291"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t353",
+   "baslik": "Nuri Kurtcebe’nin konutta infaz talebinin reddi",
+   "alan": "İnfaz ve sağlık",
+   "neden": "Sağlık değerlendirmesi ve olası itirazın sonucu belirsiz. [f6ada87a72] [b9c54f53cc]",
+   "acildi": "2027-01-01",
+   "durum": "açık",
+   "son_hareket": "2027-01-01",
+   "kayitlar": [
+    "f6ada87a72",
+    "b9c54f53cc"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2026-12-31T07:52+00:00",
- "acik": 278
+ "guncelleme": "2027-01-01T07:46+00:00",
+ "acik": 282
 }
