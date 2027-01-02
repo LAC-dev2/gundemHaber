@@ -3369,7 +3369,7 @@
    "neden": "Bir ulusal haber sitesinin bütünüyle engellenmesi, 8/A ve müstehcenlik gerekçeli engel pratiğinin tek tek hesaplardan yayın kuruluşuna genişlediğini gösteriyor. Karara karşı itirazın akıbeti ve engelin kapsamı izlenmeli.",
    "acildi": "2026-10-01",
    "durum": "açık",
-   "son_hareket": "2026-11-30",
+   "son_hareket": "2027-01-02",
    "kayitlar": [
     "49a4559fff",
     "ac0df84564"
@@ -3425,6 +3425,13 @@
      "kayitlar": [
       "cbc65cf7f7",
       "55c1c2a0e2"
+     ]
+    },
+    {
+     "gun": "2027-01-02",
+     "not": "İFÖD’ün 1 Ocak ölçümünde T24 sitesindeki engel 94 güne ulaştı. X hesabının güncel durumu ve AYM’de esasa ilişkin sonuç bu kayıttan belirlenemiyor. [8883278f11]",
+     "kayitlar": [
+      "8883278f11"
      ]
     }
    ]
@@ -4860,7 +4867,9 @@
       "4c95d40660"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t107",
@@ -6096,7 +6105,9 @@
       "2b6841eedd"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t155",
@@ -7117,7 +7128,9 @@
       "a915f7fa88"
      ]
     }
-   ]
+   ],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t189",
@@ -7898,7 +7911,9 @@
    "kayitlar": [
     "8f05703d38"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t224",
@@ -7911,7 +7926,9 @@
    "kayitlar": [
     "4a6edaf4f9"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t225",
@@ -7924,7 +7941,9 @@
    "kayitlar": [
     "466b725596"
    ],
-   "gelismeler": []
+   "gelismeler": [],
+   "kontrol_gerekli": true,
+   "kontrol_nedeni": "45 gündür yeni kayıt yok; kaynak kontrolü gerekli"
   },
   {
    "id": "t226",
@@ -10219,8 +10238,35 @@
     "b9c54f53cc"
    ],
    "gelismeler": []
+  },
+  {
+   "id": "t354",
+   "baslik": "Necdet Erik’in Siverek’te bakım ihtiyacı ve Adli Tıp değerlendirmesi",
+   "alan": "Mahpus sağlığı",
+   "neden": "Sağlık raporunun kuruma ulaşıp ulaşmadığı, bakım koşulları ve infaz kararı izlenecek. [5b1030c067]",
+   "acildi": "2027-01-02",
+   "durum": "açık",
+   "son_hareket": "2027-01-02",
+   "kayitlar": [
+    "5b1030c067"
+   ],
+   "gelismeler": []
+  },
+  {
+   "id": "t355",
+   "baslik": "Hüseyin Kılıç hakkında bildirilen imza yükümlülüğü ve yurt dışına çıkış yasağı",
+   "alan": "İfade özgürlüğü",
+   "neden": "Adli kontrolün dayanağı, süresi ve varsa itiraz sonucu belirsiz. [5d2a387dc4] [7bcda79fe9]",
+   "acildi": "2027-01-02",
+   "durum": "açık",
+   "son_hareket": "2027-01-02",
+   "kayitlar": [
+    "5d2a387dc4",
+    "7bcda79fe9"
+   ],
+   "gelismeler": []
   }
  ],
- "guncelleme": "2027-01-01T07:46+00:00",
- "acik": 282
+ "guncelleme": "2027-01-02T07:54+00:00",
+ "acik": 284
 }
